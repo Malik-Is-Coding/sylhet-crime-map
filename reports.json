@@ -11,6 +11,28 @@
   "status": "approved"
  },
  {
+  "id": "97d3cfa53958",
+  "u": "ha_baniachong",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-11-28",
+  "t": "Assault reported in Baniachong",
+  "src": "Daily Times Of Bangladesh",
+  "l": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPaXJJWWZkaHowbnRLLTFlUEc0eFdsbTdKRndReWY4Zlc3dnRNSVF0cHZ0ZTFiTl9Ga3kxdXFzWXptb0ZKZU1QWkwzY2VuZmxMNWgzWHFiMkFhTDdsdXNTaGdDVno2XzVjczRSdkZVZEFldU9jUnp0ZDVmQUNnbUFiN3J3TnFZYXJzWUVnelZ2NVNaTWNmOF9tdWNOcE9qUjZMd2FQR3BaOWtJNHZicXBUVndyLXBjWHpmaUlCUDI2Sl9sVWZzUmhwODcyb3dxOElqZ3FycUpnRUJsQ1N6WjlfWE9jWXF0a0xJWTlmcnItVmRKNDR3VTB6Ti1SX0lMTTNkSmNfMzRLeE0wb25rdHJBQU1jWVJTczNibjNNTm1jdnkyT29UQVUyNEFyQ3U0Sk1sMzc0RHo2NkJRUG1kaHVLdTFUNEtuN3k0?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "a588b6720af3",
+  "u": "ha_baniachong",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-11-28",
+  "t": "Assault reported in Baniachong",
+  "src": "Shyamal Sylhet",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3bWZOTHVfQ3Y3TzM2a19XbjR0OTlPUWRENHBiUVFMWDJvTlpFRi1aQjV1UllEX2g0MmlHRVZnaUx2aEZlTlM3WnB1eVctNVY5R3VZ?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "20d63ed152ae",
   "u": "ha_madhabpur",
   "sev": 2,
