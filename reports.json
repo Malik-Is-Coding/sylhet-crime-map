@@ -55,6 +55,17 @@
   "status": "approved"
  },
  {
+  "id": "2c9d9e772ce4",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-11-27",
+  "t": "Drugs reported in Madhabpur",
+  "src": "Risingbd.com",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93dm1wQTZnUXFxc1hjcU96Nm40cFFjb2Jpc3h4VmxTLThQZUpsUWF0dk85eDM3cDlSNW1vTUZvR1Q3cS1ORk9ZdTlCQnlMbU52YVHSAVJBVV95cUxPd3ZtcEE2Z1FxcXNYY3FPejZuNHBRY29iaXN4eFZsUy04UGVKbFFhdHZPOXgzN3A5UjVtb01Gb0dUN3EtTkZPWXU5QkJ5TG1OdmFR?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "a50b6a7d2fdd",
   "u": "ha_chunarughat",
   "sev": 2,
