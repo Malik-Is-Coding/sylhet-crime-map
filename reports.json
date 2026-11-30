@@ -1,5 +1,49 @@
 [
  {
+  "id": "5b6ddcdb33d5",
+  "u": "su_sullah",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-11-30",
+  "t": "Murder reported in Sullah",
+  "src": "Shyamal Sylhet",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hc3lrdmE5SkhyM1RlV2owSmtvZlNrbE5GNWhaWGgyMkI5NGNPb3VWZFJ4MmY2QzU1dS1ieFBENjBnN3JDZENrbUhqYXRLQ0stOG0w?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "a6b4b1604e46",
+  "u": "ha_lakhai",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-11-30",
+  "t": "Drugs reported in Lakhai",
+  "src": "Habiganj ExPress |",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jNmFibnlqRVZIeERKX2pnQ3RhdkcydXFIUHlTR3ZzUkR1a0NQZVQzR2hEdldGaGVBbkplWUVoUlhIYjJHajdCczJ6d0lxVURPbXI0?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "17a7c77c374a",
+  "u": "ha_bahubal",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-11-30",
+  "t": "Rape reported in Bahubal",
+  "src": "Habiganj ExPress |",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvWGp1X3oxNVR2OHRKOHp0UVlSUnRXMEppQ0Y0cnVhM19PcTBnU2tzQTNxSUZpbTREWXVfRGF0MmZwTFBNRTlXa3MtQnlMYTlnZXZV?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "cd9eeb507f98",
+  "u": "mo_barlekha",
+  "sev": 3,
+  "cat": "Arson",
+  "d": "2026-11-30",
+  "t": "Arson reported in Barlekha",
+  "src": "https://www.dainiksokal.com/",
+  "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CSEtHR2dFYjRfQlozUFVQMmN3bUVtcjR6Z3BlcVZRSTViT0YzblVsR0dFdlRQMTNyRDhFc1NsTkFxOWF6czlwaWJZczRhTnZyU3RTUnh1eWJvNk5Z?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "a477beb8762f",
   "u": "companiganj",
   "sev": 3,
@@ -52,6 +96,17 @@
   "t": "Rape reported in Bahubal",
   "src": "Dhaka Today",
   "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZbjlpQjZQNTZYVWJIaE52MVdzLUtiQ2Y4ay1tWTQyNG1FeUpLMXgwdWV2V3gzbDVEaUZhS0ZyZmFGMkpaVDJuV1I3WnQ3T2Q0?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "5854e331a494",
+  "u": "mo_barlekha",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-11-29",
+  "t": "Murder reported in Barlekha",
+  "src": "Ekushey Sangbad",
+  "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KaFFnZG95WHdNWENPSldkTHBla2JfcEJmMVhwb2NraGptY0MydXI3eEtNZ0VQNmVfamFEWDhfaHlhRW5oSXFUSDQ4ZWE4T1hFdzlpTzlHU3ozM0o0Y1pj?oc=5",
   "status": "approved"
  },
  {
