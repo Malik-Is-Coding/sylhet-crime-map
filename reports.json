@@ -44,6 +44,17 @@
   "status": "approved"
  },
  {
+  "id": "070404c8e337",
+  "u": "ha_bahubal",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-11-29",
+  "t": "Rape reported in Bahubal",
+  "src": "Dhaka Today",
+  "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZbjlpQjZQNTZYVWJIaE52MVdzLUtiQ2Y4ay1tWTQyNG1FeUpLMXgwdWV2V3gzbDVEaUZhS0ZyZmFGMkpaVDJuV1I3WnQ3T2Q0?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "6d6ab5fb7f81",
   "u": "su_derai",
   "sev": 2,
