@@ -1,5 +1,27 @@
 [
  {
+  "id": "a776d2b63ff6",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-01",
+  "t": "Drugs reported in Chunarughat",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1MHRUNXVIcFpFRTViekNZMHo3eGFxNjZManQ4elhXWEplTWRmallwTndDU3BZMGNPMEYtZkRES2hrdTVMcG4yVTNaWTdsMXppQVE?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "809e62bfec7e",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-01",
+  "t": "Drugs reported in Chunarughat",
+  "src": "বাংলাদেশ বুলেটিন",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXQnd3bkRlZXVDNUw5aGZWblF4VDd1NmlJTnBjaTNWNUowQTNkMGZQMTdvbE55YXM4UVY0aFAtMkNHLXFZT3NqNnp2N2RYYkZYMk04?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "5b6ddcdb33d5",
   "u": "su_sullah",
   "sev": 4,
@@ -41,6 +63,17 @@
   "t": "Arson reported in Barlekha",
   "src": "https://www.dainiksokal.com/",
   "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CSEtHR2dFYjRfQlozUFVQMmN3bUVtcjR6Z3BlcVZRSTViT0YzblVsR0dFdlRQMTNyRDhFc1NsTkFxOWF6czlwaWJZczRhTnZyU3RTUnh1eWJvNk5Z?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "d9008fc21012",
+  "u": "bishwanath",
+  "sev": 1,
+  "cat": "Theft",
+  "d": "2026-11-30",
+  "t": "Theft reported in Bishwanath",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtaGd3dEhpWUtXMVpDYjdlQ0s2MWsxY0s5bmx4OVJ4SGFBaEJ1bXZBT0xMZXVPc3d5cGlHM1hFWGJ3aXF0ejZwX2hUNDMxTXVDbXdz?oc=5",
   "status": "approved"
  },
  {
