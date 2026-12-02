@@ -1,5 +1,16 @@
 [
  {
+  "id": "c4be2673509a",
+  "u": "ha_nabiganj",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-12-02",
+  "t": "Rape reported in Nabiganj",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBubFZsUzdjNzl2czJHbC00Q2JBZnFkRVVaVXp6bjBQckhPSm5qaVpiT1RMZVYyckhtS0F2TU1ZTTVBM0JTUm1rMDcyY0xRNDNuSlE?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "a776d2b63ff6",
   "u": "ha_chunarughat",
   "sev": 2,
@@ -19,6 +30,50 @@
   "t": "Drugs reported in Chunarughat",
   "src": "বাংলাদেশ বুলেটিন",
   "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXQnd3bkRlZXVDNUw5aGZWblF4VDd1NmlJTnBjaTNWNUowQTNkMGZQMTdvbE55YXM4UVY0aFAtMkNHLXFZT3NqNnp2N2RYYkZYMk04?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "46df18b2e62d",
+  "u": "ha_nabiganj",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-12-01",
+  "t": "Rape reported in Nabiganj",
+  "src": "সকালের সময়",
+  "l": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lYVF4WTRkVzlOdkNsUGk4QmxlOVcyVDNocU81TFZMV0JodG1FNUV6UVJ2ajU3eGRiQkYtUkdEQnJ6ckJmcEZ3alRPTmhnV1hGbDVZSWtISzI?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "940c85722d05",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-01",
+  "t": "Drugs reported in Chunarughat",
+  "src": "Jaijaidin",
+  "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pTlVwUDY1MTh6Nmpfb2Nad2paYXdSeHZRZ3dScmQ1UjUxNVNtcndyRGx1amF2cTd4YmhUejNCM3RTeTVfM0E0T3RDSmNycGs?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "845201228337",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-01",
+  "t": "Drugs reported in Chunarughat",
+  "src": "Shironam",
+  "l": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU0RvS21VU3d3NmFZckxRSHVGd1Qxb0t6MERnY0RhMnJCam16X3FISThJUWhLMFFfZE83aVItcms3UmNPUGJOTERjN3JHdy0wcW5lVGJlUDlIdnlYSkVEaTQ0VndPb1ZMRFJ1bGx1MFB4OV9FRXFwSE1HblFkX09fNnFyc2lxSHd4?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "9d1481f17e65",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-01",
+  "t": "Drugs reported in Chunarughat",
+  "src": "Dhaka Mail",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NQi1wMEVEMkZZOFEyankzcG5VT0dTcmhubHprMnJDMWVCMi1LdUhoU3pLYUxnVFZ6VUV5VEV2RzJUa3MzU1dCYkxkWHE1YllDcVHSAVJBVV95cUxOTUItcDBFRDJGWThRMmp5M3BuVU9HU3Jobmx6azJyQzFlQjItS3VIaFN6S2FMZ1RWelVFeVRFdkcyVGtzM1NXQmJMZFhxNWJZQ3FR?oc=5",
   "status": "approved"
  },
  {
@@ -140,6 +195,17 @@
   "t": "Murder reported in Barlekha",
   "src": "Ekushey Sangbad",
   "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KaFFnZG95WHdNWENPSldkTHBla2JfcEJmMVhwb2NraGptY0MydXI3eEtNZ0VQNmVfamFEWDhfaHlhRW5oSXFUSDQ4ZWE4T1hFdzlpTzlHU3ozM0o0Y1pj?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "f44d4e012ade",
+  "u": "companiganj",
+  "sev": 3,
+  "cat": "Arson",
+  "d": "2026-11-29",
+  "t": "Arson reported in Companiganj",
+  "src": "Bangladesh Journal",
+  "l": "https://news.google.com/rss/articles/CBMirgdBVV95cUxQby1mQXhlSm5ZZGszbEpCRjN2elFyVjVCU29Tb2t6V2lSbXgySUV5VXV1TWROLVhLaE4xODRFazV6YkZoT1FaM1NEZFBOT1FFbGdOVDU4RF9DUVVzbGZ5SUlyRnc2em5USzEzaDdBZkRFQ0FDTVZ2TWhUVEpMeUlXTzBVM2VnLWd5ZVN6Ym04RjFTZnFuclM4NXdXemo0NEVCYlhMZE0yVUhhNDRhbUV2WUl1d21jckxOaEdjaHV1cE9zdmJuRDJmX1hfLVd3a1BEa3ZDaFphOUlrVTVndDV1UEs5VTkySERJMENpMXhEUFRoSy1RdE0zcEVEdVllSTZvMkxmWkFYSi1XVUl0UDZ6dXhQLUFXMTNjc2I4SlhqbDVGcUw0SUV3QS1kT3VyOHdGRmFoOW9pcVNIbzZGeWd3QmtvcWZid3N5NEl0QXhfNURleFhRa282NHRwZmFuaTJZamc2NlB0RW5xVXVWYWhxSUFPa01aY195aTJhem5IWVlOSjJWV0F5eHpqYVA5TTNodjRhNXFjTkI5NVRVbF9FcmpDWEVtM3ZUSG9ocGQwZ1hDa2hGX29LS0s5Ni1kWHR0VTl1bnd2UVFUaG1JZzc5QlJIVjRRVlFFRzJuOUgtQk9CcXVEMmZ6bEFVajhBVzVfY0tudUU5UUVQeWh0N1lZMzd2ZGtFNjNteWR2TzRMQVZqRFNiWEZIcGkzaWdZcktxd3pQSFJuSmY3d0llXzJEcGRhRGYzZW1SOWxERFN2WlZjM2hJdW1Vb0RQbWZaY2JaM0RsWXhSdlFuVHktWWxMTnNuUzZCNVp2MG9pUkxFVzVJbW9NX0FiMEc5MGtpV2lCSm5zYVA3MURoZWc2QmlQbDc0Q0pOUXNkMlc5TjlCR1ZBc2RPNmxXbXNNS2M0WFhEc2V5RG1TLWhlWENrblR2V29lZWdlTGVBejU3Ylp5dlFKRXhKVXBXVXBvTHhnUUlTeXNhTjBlY1QxMmpCZEl4RExkaGlXdGp4OV9yLVl6N3JmVGQ0REJ6VnM4bVNCdlRsOVhZX2JmWF8xTGRUdzBWM2R4VnYyMThfR0hUQUhDcHpxTFB1MWNLYWVLbXgxVWxsdVZUZzRCX3Q4MVljYVRmQ3hBQ3RPdm4tTmJkc2wweEpxQ0ZYZ3VNdE1idGNlUVcwVVMwY0kxeWxMSG1sSnBLa2NnRGNGLTM1Q3RCWHczdUJFNDJVbmxvMmI0dXpleTVhSHFLOXctUEJRTkM3SFE?oc=5",
   "status": "approved"
  },
  {
