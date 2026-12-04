@@ -66,6 +66,28 @@
   "status": "approved"
  },
  {
+  "id": "e064121dfa28",
+  "u": "ha_nabiganj",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-04",
+  "t": "Drugs reported in Nabiganj",
+  "src": "Habiganj ExPress |",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tRGJNamFVZ1laMlhhNVE4aEtDd0RsdG9GMmhQRkpXUHFNM2pqR0NUVkZqYnkwWkNEbnBqazlVSjYyaUUzR0t0NFFtel9SWmVSYU5n?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "0500fcfd7be2",
+  "u": "mo_barlekha",
+  "sev": 2,
+  "cat": "Fraud",
+  "d": "2026-12-04",
+  "t": "Fraud reported in Barlekha",
+  "src": "SAMAKAL",
+  "l": "https://news.google.com/rss/articles/CBMiswVBVV95cUxON0FNUVZ4NkdrSUJLTmVPZmgxeV9iVWZnRENfUkpZeGZKMzN2X3JrTVd4VUVtaVZpTXNTeC1aRENjRjJvWnhoWTkwQllLb1Vrd3RjbFVIMDVCOUdVclB3ZmlwLXFLSjlwZHRraDNUUzBaRzl6REtLUG5oUDdJSVNPVmFnc3FYanhBNGRPR25Za1JWMXRyVHVqVDlrZXFha191VUVuS0cyNHZCWGRRcGxZdkFHLXlhQkFvdTdmYjB4aXc1UzBrdHFzQVpSR2pDSS1BNVRtcVdFTkpoY2F0UGQ3NkdrRF84TGNac19EcDVxaEJNdVE0UXBHLVg2WE53U0VzTENveU5TWDVPWm5MeFpzZWNpTlpwdnNFZVlGZWZPYzlEX2pFeHhLaEhVY2VtMkc2dVhMeERqc19paU15SUpGbnVySy1LY0s4QXpSakV6d01YSkdvU1RYelpmVEg4bkVCa1d6NUZIekdxbFVLbmx4MnN3VGpnSTR4VnBEdGFBOTR1TFlLbkRCN3lWRnh5TVFZOHNTQXdvTTM2LUppN0Jxbm0zZ2dLLWlTeVVYRXJMYU04eWF6TWFfdFdybkh4cGZhM2NCeFRuTUpzRXpPTkRGQVNleXVQMzFGdUsza0V2MzdGckp5ZG1yTXNURThUMU81VVJvNEpvamJyTTA5SkRTRmUtQUpCRmhyRzlSMWtuNUlLUENEbzdGMjRyczNwN1VlSnczSnJPdkdrRGdfNmtKX1c0OV9aMXB5aWpKc2pKRUt0dWNMYkVKYWplaGo2R0VYMmh2NUVoTFo1Mm5fTnFjNXE3aU41OXdDLS1zNm5GWHlOYkVUeG1ZQzRWWGo1dEtRNlBmcTIxS3U4Rm8ydG9fRzlteFJUVk5Jd3FZWWdvemlOc3daVWtLTzU1eUgzYTB4LUI4?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "7a9e107d44dd",
   "u": "gowainghat",
   "sev": 2,
