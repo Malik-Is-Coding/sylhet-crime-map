@@ -33,6 +33,39 @@
   "status": "approved"
  },
  {
+  "id": "db14b0073a95",
+  "u": "ha_bahubal",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-04",
+  "t": "Murder reported in Bahubal",
+  "src": "Kolkata24x7",
+  "l": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iNlZSTmZzaG1RRnV1d1ppTVprSWYwbmZad04yUU5YdmxoUV9mY2NVb2laYm1VbzNCREdYaWZDdVItVk9pWTZwbGJuRlc0SHM4c0pVVm1hRXEwckRaTV8zSzNB?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "1503836477e1",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-04",
+  "t": "Drugs reported in Madhabpur",
+  "src": "Daily Bhorer Dak",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lN3lfZElDYkpQanZ1SnIxNTFVdERvMVlONlhOZE9jdlJoOUNkMWg3VWhabDc1Q2hFLTZTQUhPQUtfMDBUMC12eE4zMDdFM1ZwckVXcA?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "f6d31486480a",
+  "u": "ha_madhabpur",
+  "sev": 1,
+  "cat": "Theft",
+  "d": "2026-12-04",
+  "t": "Theft reported in Madhabpur",
+  "src": "SAMAKAL",
+  "l": "https://news.google.com/rss/articles/CBMi5AZBVV95cUxPdEotSFR0Tlk2YUpYV2N2Z1M1OWpkbmNKaXZwVUtqOE9hT0VIYnF6T2F6WGxHckN4UXl5bzFoRnNvVW5EN2dLR20yUXVZXy1CMk5XQkF2ZXpsQlJHYW0tWV9fQkNXZkMxSDVGd1FBTGM5YktFQ1ZWd0lOcTNiTTFIQ2tyNGdsODNSNzAtLWFZaXMtMGJISDd0TnJqOXBFbl8tUVNZbDMtYUlMZFQ4TVFQRGROaGtWOWVHZlJSN1lUVHNwOGJQRndNbjRCLVdoSlJaWG9yRjQtN0hUeDcxN1VNanY0SktfQWFRZlRpUXRqQmtWc0VXRjlmQ2FsR2hSWlVKUnZVcTdjN3pMN1F5dVRObkI3X3hVdXhFX0ZfcWdaaHprdWNzZm1uRkxIdlBBZVpTMmxrVnlHcXdoTWo4Z01ScU04ckFIMy1SQS12SURiS2F3UnlIcDRsQ0xkT2NhZVNGVHJfMUFpdzBySzhNVmh1dUJzQVBCaEFibDRfbEN5QW1heE5aaG1JaHhDelB4UDBza3pZZ0JUWldlekI4Z29YbXZheHB4UnFlN2ttbmNDWVJsaWJleXVWQThBZGpXUW5rTmdOSWlCUEp1MTlSRWxmblp4T0I0QTJZbEZ5WHBsa19BV29yYkZFTG5vMWZfQUtVbDVvdkplQ2QxUkNGOUlJaWdld0JJNU1rNENKbDdxUEJMWDZmNlF4dXZNd1h6NE4yRnRURzJiZ2d1X1VwSTZFTmVwMUdqM2kxMTVZRGhQLXV6OUJ2SXY2c3ZpR2hEVkYxMjVlQ0FULTRkTlM0R0hOTUw3S1ZWdGlHZ256eDkwRzJnaUJiVnVqWS1nc1NERlkzcFZodk5odklFM1pQdEFfQ25nNVJyaTJRTlRFSjdqdWRDN0ZJRE1ReVZIUE5zTGw5S21iM0lTa0prTXBkQlp5aC0ybHNSQllubGtYVFlDajNqVkJwb0VuLW1kQmxfS0lxMHgwQjVGQ0huTDk0QU5rblpwNzI4bDhmVGtlVEdvbG4wSUxta1REMm03V3gzZV9LQTBTdE05LTJidVg3Y2pwcXFYMGFjS2VlNUtRcEZiUnlDRmI4TWZ4eHU1ZjMtWmZ5OGwtWGZDLXZ4Vzk5MG9fSjFWdlQ4N0tPQzVRQ19XR2tpcHdC?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "7a9e107d44dd",
   "u": "gowainghat",
   "sev": 2,
@@ -272,6 +305,17 @@
   "t": "Arson reported in Kulaura",
   "src": "Moulvibazar Pratidin",
   "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJMF9waGRucU5nY182RWdrS3Q2S2Q0RFpSUEdfWGpqT3ptVHk3MkI0ZGw1SktueW1zS010d1RtRHYzdnpDbXVha1pFNHQwLXNP?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "bf4de806c72f",
+  "u": "ha_baniachong",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-02",
+  "t": "Assault reported in Baniachong",
+  "src": "SAMAKAL",
+  "l": "https://news.google.com/rss/articles/CBMi3AZBVV95cUxQeEwwNnNPejFweDZkaXpYUW5OS0F3cW1YeV9kLWJKRGJhOXFKYThEVFFCWGU0djdwTUhJQ1U4SmZsRlpwamNQS0liYnFqbV9uR1FaOXhwWWlKLWl6X1R0RU43LWwzQUFfeTdkaV8yT3UzME1qNzBEYlY2RUVKWEpaWGlob01FNWJzZzRkcGtud2xVX0RYVzc5NWNjbWNVWDYtQzBsd2tZUUFwWXFRdnNwMENOelItVDh6R1JMcTcxTWRCWjhZenE5dnRYRDdzX1NGaXNrenhGTGEyVHNSb0diTEpmNmlYRHFDYnpuSDhNaEtxRXk5VWFRNHlIZTl2Z3BodEplSWxoUlpURnNUanQxc1NpdHR2Ri05WnBXY3daQTY3MERwWW90R3hBT3lEQzBQclVxMXlRZHZockN0NHZUVzhYcWJsRmgtMkR3TlVFUkdDT296ZXBzSFNCa3J1N3BiSTZscVdlNlJJdm9NdmhtMXRHQ05GNG9HYWNTQlFpX2M5cmVWdjR6dU93RmtHcm4xVnJRSXdud2NTVnZabmdzdkZNbXJWZjlEWGgwbkFEcHpIazdMaFc2LUVleVFOdXhhREJzam9RWU8zNUpHdVA1bVM4SnotR3VldDJUTzFnYWl1X0tOd1k4RGQxQWd3R1JjNnZDbHBjWktJVUQ2Q1UyX0t6bVhTWjdlbFAzdUxxd3cwUjk2cFFZQXRaTThmdFlLWWYxbTFzS1J5MFJIdDBkTXU0bkVIdHJHSVg5YkFtM3JLSjIzUFk5SkdGUEJuZG5lMEFpVmg5VFNySWxENnR6MFhGbldfQTZyaElCdVRiN29fbjVDSHdzN1cyZnNyR2YyUzNnQk5mMHpHbXlYU0FzUTMwZ3N4b3lCSTJEc3RaOHA2WjZSdXEwOUt3VE9DUW9VVFAzVzlTbU50emFhYVZCQU1JV3N6dTRsZVJGRG5qcDdkcWNPamJoQjdjcmpNbmxmT2JVZlV3SnoxOG9idGtwSWpkekhLSHZ5TEd1bjh6cXBBdWZ4MFhVc0Z6a210ZkdKSmFDblRSdmE5X3ZMczlFallIOWZJSDlJMDhCakpDN0lVWU80cXRHWGxzRVlDWTBGWXZadTY4MERDVkJ0aEI2c2tCaGhaSEdRSE1fUw?oc=5",
   "status": "approved"
  },
  {
