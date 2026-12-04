@@ -1,5 +1,126 @@
 [
  {
+  "id": "13f1f6fbc196",
+  "u": "ha_baniachong",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-04",
+  "t": "Assault reported in Baniachong",
+  "src": "SAMAKAL",
+  "l": "https://news.google.com/rss/articles/CBMi0wZBVV95cUxPbVRqLWp0X3JETE1sSzFmX1dQSWk2Zy1nT0lOemhUYnNiZzI4bzM5VV9WbzlUSjFXU0FZWHNXOHoyeVdkYmpkOC1fRU43RmoxSTRJVGxKQW9qd0FUc09HS2ZkcnEzRndGeFJmMkNKcDNBdU1LLTBlLWQ1M3hDdjhVRE9ialh6YUZ5Vk93SEZSQ2ZPYXhvRFRiS1F4Yzl0NU81aEN0Y2w3QkE5cjhKbWVxSWtDaFhvSWJUbklxWm02T1ZNTW10WmZER1d4WEJXemlYMFN1OWZQdGJSVHZ6QzZONl9lWTdCLXpGaUVoV1NFZkhRMmZ1dExGQkt4a29JWW1TTkVPbklLV0RSbTNoWE9YekFucHdIZmtvQnRzc0Q3c3JKd19FNEJ0R19QcWdTWmp0cklSU2JESlA5OGpwRFhOTl8xdTVFVFB3ckFnN1RSdE50eWdLUkRLamJtT3FEeHNYUC1hQ1dlNGQ3THI4ZklGckFLVF9nR0l4ZE9fdFBqV3laSC1RS1g4RUttTkNsRTRNSFhhSTBOOElTM29ueUhqakQwUS1tdkJQMzFaN3lMUEtXeVRjbnV4dDUwVzN4V0hSWDdZbk9yMUVyRzNrQURNV3Z3SzlwYkVLXzJkVWhzV05IYVlncXlKNEIyMi1mbXZ1MFJEWkM2ZzFPQ2hmc3VwRVlhSlpuUlhCYlhwTUg2RGZfQUFnQjhNM29OY2x5dGhodDk2Z1NYc2dVNUdhUnpocl8xczJMMWxKWXFSVVktaDZrRFgxNXp4bEJLeV9OS25Bc19Td1pxRlBOOEkwNm8tNm0tNG1tOG9RVHVsZ0ViSTR1Y1pvQ3pHMkVhZ3hJRlROS2JpbXIwOG4yOGJ2NXZVcW15aGFhVmNuYnFCdXZOeENSLW90ZFBsSWlMWHFEQ0lkamlSdm1PbngxWWM0SlVxWFFpYjVaZVlnWnZyMDI1S1l1QTNnaGctc0FraEZQaFFiamNNMHlHV2phTjRyMlFGUnpYRW9tckJMNkdnQ1Q3VllSc3hKdzBPdlYxS2ZyRFZnZndia25iRkZOVXJsc1ZwNk81N0RsekpRVlZoMGx2T1JqZUo1ejd1Vk5fY29VT2o4N1pYbHppNjJqa05tVnJVT21sRQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "6478bc8e2ef5",
+  "u": "ha_bahubal",
+  "sev": 2,
+  "cat": "Robbery",
+  "d": "2026-12-04",
+  "t": "Robbery reported in Bahubal",
+  "src": "দৈনিক ইনকিলাব",
+  "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSX3JaTEkxeFJzY2JDU3ZxWkEzYW9ydXBRelV1dFFLT0ppLXhJd1RJcUpXc0lVdVdFaHA0S1BkRnhIZUlsNTN5SFJwOGNIUGt3VWkwWnF3bmt3OEk?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "01ca3ebcc21c",
+  "u": "ha_bahubal",
+  "sev": 2,
+  "cat": "Robbery",
+  "d": "2026-12-04",
+  "t": "Robbery reported in Bahubal",
+  "src": "Talash BD",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NaGx1c0ItdmZtVFVlaVpvODZWMmVSTXVoZ1BDeWFROUhGZnBVNFpwU3M0MFp5ejQ2OHo3bXVEZjFsSmxZR2M5ZE0xUDN6RUlEOVA4?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "7a9e107d44dd",
+  "u": "gowainghat",
+  "sev": 2,
+  "cat": "Smuggling",
+  "d": "2026-12-03",
+  "t": "Smuggling reported in Gowainghat",
+  "src": "Shyamal Sylhet",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zWUpCWmtoT04wdWwwLVo1R295ei1sWV9FS1pXNlo1ZGZxRzR1S2NobF9XZHZSVGJic0hpX09VRlFmdUdtOWx6S3M0dEZuLWJneHE0?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "7c5f7f99f77b",
+  "u": "companiganj",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-03",
+  "t": "Drugs reported in Companiganj",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PQkN4QXZaN2twWjhJVmpFOHVmRnhuQWU3YVFkN210OXVTbTdSZUZDeDhaOC1QUVMtWDZWZ01xTXBZTHIxcHJqWmlwUHVvX2dWeGc?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "c8002749878f",
+  "u": "ha_baniachong",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-03",
+  "t": "Assault reported in Baniachong",
+  "src": "Daily Bhorer Dak",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41MU9YOVZXcXczejRwVWtEVWNEMkVBNDM4UUI0R0NWa0s5Z2h3UXkzNVctTjR4N1RCRGRzZWFsYkx1ZGdHNU9DcVR3TVNEaVRKMkpGQg?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "c39dffc23ad3",
+  "u": "ha_bahubal",
+  "sev": 2,
+  "cat": "Robbery",
+  "d": "2026-12-03",
+  "t": "Robbery reported in Bahubal",
+  "src": "Dhaka Today",
+  "l": "https://news.google.com/rss/articles/CBMi7wVBVV95cUxON0RwOGl1RUtXZG5RU0xvT3JJTGktSUlHbHFXdGo0UmU5bUFrUkpSUG5keTdWYVJDTEZ1UG0wQ0FvSmxLS0Z6aWJWMnQtS1c1SHltN25LWk1pc3NWenU4YjFkMWJHTnl5THhPNURTeS1uLTJ5V1JYb0RpaE1lSEF2cFFvVzdhWS13NGo4aFNwMGdYVzY5SFZGM2o3ZUgzQkhRbDYxU3diNXYzaUl6UTNVUnY4UXBlcndfa2dMZGRlQ2JfMW82bUVGYkE3TlNoNVlicEpILVV6LVZkZy1nZ2tVbnZzZlFzY1RocEhxUTQzNk40dUtFRjBuMHdMeUdZUkpDTEZkbXRlcFdjVmx0dmtyN2NMUWlCY0JxaVVmMWtQdWtIZDZOemdadWtDR2pBNFJYaEdMM2RrZFZvb0psaFlEZG1FWjE2NkdnTEtIcFVFSDVzSDNGbnp4V1ZhVlJrTF9fYldtMENRTFRqUjdRbHRZMzVab3BLUkpTb3QxekUtbjRCOWp2elZsclhFTjA5U3JOVXFnak9ZSzFXTV84bUlxaExRUjI1QUQ1N1A2cE9EWi1fUmMxU1dEdWo2LVRwQ1NwdW4xZkdGeWNFOWV6RlJyQkQxVk5aMk83UFJjWjZLYmh5MXlUWks5YnFJUnN0cktnemhHY08zVUVUT2Y1WWZxUmEtT1Z5bWNLcGc5Ulc4cl9YMGdyVy13SkQ1Ui11WGd4ajE5Z21xMXJneUtEZUhoUmY4ZlpBUEYxU3VFdGs4dUoySVBWdW1yVUR3TmsxRkk4Q01scmhUeFItcWlELWNnRkRDRE9UYjZKV0FiQklZSUsySG1pczNwQUczT0NjNHNBbE4zZkJBR2cySGxtczJlSXRON20tSGkzbEFVQ0NEZFpNTHhwWk11d1E0YVlCM1J1M29hOGZFZmlXeHVqVnJQUkhDLWR0emtrVnU5dTFzSkdrN3Q4OW9LUW81NzUwTzNtWGdPcUNsN01hYUVjTmRv?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "4f1941eeb798",
+  "u": "mo_kulaura",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-03",
+  "t": "Assault reported in Kulaura",
+  "src": "Daily Naya Diganta",
+  "l": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lMGZka0dtVDg1RGRCM3lwM1ktLXpwLWxGaWllaWN2aDRjUEFWSWRHSC1LQXRvb1pmY21hRzBGYnVOX3ZicVlWZWRkUnNTSmRyR0pIcDFaa1dQWGhLY3c?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "d89f4f95ffe5",
+  "u": "mo_kulaura",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-03",
+  "t": "Assault reported in Kulaura",
+  "src": "Shyamal Sylhet",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ROXY4bjhTejlSWlozUUFEaWVZMnROcFlqbWVJUFI2ZWFtYzVuU3NBRi1WSmxxSUVXWnRMU2RXY2NvTTVyaUVTWTJyQnY5LWNYYXA4?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "7eb433a4aad7",
+  "u": "mo_kulaura",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-12-03",
+  "t": "Rape reported in Kulaura",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Vb2FnRUdzb1ZCaFlUaUctX2hjNTRpTzhIaC1qS21rLUI3dXd1a0MycDJpeWZpdVZfNG01eE5ZcHNzUDZkOHB4dFNrSV92U0lkRFlr?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "0b6cb4cd6b78",
+  "u": "mo_kamalganj",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-12-03",
+  "t": "Rape reported in Kamalganj",
+  "src": "Daily Tritiya Matra",
+  "l": "https://news.google.com/rss/articles/CBMi8AdBVV95cUxQcWdmdDRSUmpWRnNIVFVNRVRwSGwwNG1HMzY2VWUzekZRUFc1TjJtRUNCNWk1R3VMdTRVa3NacXo4ak5RTksyUnUzZDRDd1dpUGtQQWZPbmpQdE52WUtGSVFpeHI1SW1ZWExoLTlFSlVIRHFpckpmSmtXVzhuZ2xremR2ZzhkZUV6NzIwcU9IUEZLWHVMVGJPOGNpZ1dueUxGaHEyNGdSQmdYODBpaENuYlcyUHg1bTlQWTNWVHRIYkQ3V1I3WWdXT0hSYkhxTy1BYWhJdHRSTzRsN3MxWGpIZVRqVzEyTlZIVkU0ZmFfN3Y0cFdPZFVQTm41WHpTb21fZVl6Z2FremM2LXdZMjdTUkN4VWtQOWZhaG9MdnhqR0dkYVFsR21GM1lRLUE1aFFRUlJmQ2ZQSjNkbFp0UGlVdUd5UjdxeFdfLTAxMGx4a1dvZjhQS3JjbG8zTElRMnpVTHU2bkM0TVNrYkVWeXpGbmprTXM2Yk54clJGOGt5c0VGOV9NdzQxVFVIV3JjcWswd3AzdUlYOEc1OFBuVDUwX0RfVlVOMW1ScEZ5VTdMcEVGNzZUdU13R2dMamJyZTlGb29McjhURzZ2a2NZcnV1dUFNYzlyOWl5M3A4R3J2elc2VWh5Z2RwcnVFX21ScWJzNDhxVGVrd0RnVmEwWFItcFljYWdFc0FQQ3g0cXNLd0hCNUR3V002OGhqa05QSUtHM0FxT2JlU2wyTG1MWVEzYjNhOHIzUHdtMkU4OXFsZ3IyckpTV1VvbzJ1b0MybXRlamN4Y3p3NHdxdkpkSmxXZVdYU2JvdmZqS0ktMGZCeEFFZ3dMNG12X0xIdUFPM1ZiRmRaaDZMSUlTWmhzVmc3dEFyaC1xWWdYa3EyZHBveGltNVEydFJkeXFjOC15ZFVBc2ktV2pNd1Vfamc3S0xDZk9fUDRFNDNaQWpKTjloVDhSSldHVzR4SDN2NGw2akM2WHVQS0tVVkgyUGNQM3VhZW9SaDlSdC15QzF2aWhBNnM1Q2NXVGhBVlRWbEgxak1HeU1kYVAxa05SbUZTU20tZ2VpYjltWnVsMXhKSFdTajlrS0NNZDlCeDV0MHdpVWFvSU5Nc1c5VnZpMHcyNE1kNTFaSDhSdS02OTV1ZlNpSmVCeGR3MW1pWWJPUmJFdGdqUURmVk1FNGhCeU5Fems2M19CVXRGUk9fS2NYSWc1YjMxOU1IbjZUSW1PLVdWMWllRnZfcWpJWjFCdURJVXVfZk1XWXBuVUl1dE9zOEU2ZGNEdkE5bFV3QWM4ZVdzUXp5dkRad1A0Ml9Hb2F5UGc3NXdTVHJZS2s2dTRqODhJRUY?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "c4be2673509a",
   "u": "ha_nabiganj",
   "sev": 3,
