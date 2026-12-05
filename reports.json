@@ -1,5 +1,38 @@
 [
  {
+  "id": "1ce1f604bc71",
+  "u": "mo_kamalganj",
+  "sev": 4,
+  "cat": "Kidnapping",
+  "d": "2026-12-05",
+  "t": "Kidnapping reported in Kamalganj",
+  "src": "Moulvibazar Pratidin",
+  "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0QnlwZUF6QU1WT1BuTUMzZUtmTVJjU1RYMm9wM0x4UElKOV9scElER3VUVmwwTDNRS1puNFk1V2M1cDVBc0luLVlkQnJnTUsz?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "c41f0be378b8",
+  "u": "ha_lakhai",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-05",
+  "t": "Drugs reported in Lakhai",
+  "src": "Daily Bhorer Dak",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFdjJHQnhTejJQU0p6cXpiNFdWT2NwakZ4UFM0TU5saVhSc0NRV2taRm9KZl8yMFc0X1RTRHJVdHhmSENmUnNUTWloSEJNcVNTVUZMcg?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "799d4839c57e",
+  "u": "mo_kamalganj",
+  "sev": 4,
+  "cat": "Kidnapping",
+  "d": "2026-12-05",
+  "t": "Kidnapping reported in Kamalganj",
+  "src": "Daily Bhorer Dak",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OVkd4Zk5Pa1EzRkE5Z1F4MzRxSDk2MnotQ0VoNmhLU3BSc3ZjWjNnSTdEQktIRXAyR2lUOWRMRDRWM2xXb08zMFlyS0lJcjlUOXBxSw?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "13f1f6fbc196",
   "u": "ha_baniachong",
   "sev": 2,
