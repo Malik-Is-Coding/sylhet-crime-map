@@ -33,6 +33,28 @@
   "status": "approved"
  },
  {
+  "id": "db410e1e1f73",
+  "u": "ha_bahubal",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-05",
+  "t": "Murder reported in Bahubal",
+  "src": "Habiganj ExPress |",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TRnBYY2V6ZnJEdllRZDJHZ3l2bnFLcl9VM0gyUmh1d1FDNXpxemo1d29hMDg5ekNjUXNRaVBXZnAza2s2Mk1OeWwyMTI5VE83UFhN?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "c9098c8d6abd",
+  "u": "mo_kamalganj",
+  "sev": 4,
+  "cat": "Kidnapping",
+  "d": "2026-12-05",
+  "t": "Kidnapping reported in Kamalganj",
+  "src": "Ekushey Sangbad",
+  "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83S2t4Q2RvdHQ3TnRZS1M0Q3RLbEJYZl9fbnduNzhxc3g4aWFrU0Z6UDVVS0M1TXBGbm15azVKdnlOaXYzdkhkemdkT0JrTjJHSGpEZ3FhT1Zja1FrcVh3?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "13f1f6fbc196",
   "u": "ha_baniachong",
   "sev": 2,
@@ -206,6 +228,17 @@
   "t": "Rape reported in Kamalganj",
   "src": "Daily Tritiya Matra",
   "l": "https://news.google.com/rss/articles/CBMi8AdBVV95cUxQcWdmdDRSUmpWRnNIVFVNRVRwSGwwNG1HMzY2VWUzekZRUFc1TjJtRUNCNWk1R3VMdTRVa3NacXo4ak5RTksyUnUzZDRDd1dpUGtQQWZPbmpQdE52WUtGSVFpeHI1SW1ZWExoLTlFSlVIRHFpckpmSmtXVzhuZ2xremR2ZzhkZUV6NzIwcU9IUEZLWHVMVGJPOGNpZ1dueUxGaHEyNGdSQmdYODBpaENuYlcyUHg1bTlQWTNWVHRIYkQ3V1I3WWdXT0hSYkhxTy1BYWhJdHRSTzRsN3MxWGpIZVRqVzEyTlZIVkU0ZmFfN3Y0cFdPZFVQTm41WHpTb21fZVl6Z2FremM2LXdZMjdTUkN4VWtQOWZhaG9MdnhqR0dkYVFsR21GM1lRLUE1aFFRUlJmQ2ZQSjNkbFp0UGlVdUd5UjdxeFdfLTAxMGx4a1dvZjhQS3JjbG8zTElRMnpVTHU2bkM0TVNrYkVWeXpGbmprTXM2Yk54clJGOGt5c0VGOV9NdzQxVFVIV3JjcWswd3AzdUlYOEc1OFBuVDUwX0RfVlVOMW1ScEZ5VTdMcEVGNzZUdU13R2dMamJyZTlGb29McjhURzZ2a2NZcnV1dUFNYzlyOWl5M3A4R3J2elc2VWh5Z2RwcnVFX21ScWJzNDhxVGVrd0RnVmEwWFItcFljYWdFc0FQQ3g0cXNLd0hCNUR3V002OGhqa05QSUtHM0FxT2JlU2wyTG1MWVEzYjNhOHIzUHdtMkU4OXFsZ3IyckpTV1VvbzJ1b0MybXRlamN4Y3p3NHdxdkpkSmxXZVdYU2JvdmZqS0ktMGZCeEFFZ3dMNG12X0xIdUFPM1ZiRmRaaDZMSUlTWmhzVmc3dEFyaC1xWWdYa3EyZHBveGltNVEydFJkeXFjOC15ZFVBc2ktV2pNd1Vfamc3S0xDZk9fUDRFNDNaQWpKTjloVDhSSldHVzR4SDN2NGw2akM2WHVQS0tVVkgyUGNQM3VhZW9SaDlSdC15QzF2aWhBNnM1Q2NXVGhBVlRWbEgxak1HeU1kYVAxa05SbUZTU20tZ2VpYjltWnVsMXhKSFdTajlrS0NNZDlCeDV0MHdpVWFvSU5Nc1c5VnZpMHcyNE1kNTFaSDhSdS02OTV1ZlNpSmVCeGR3MW1pWWJPUmJFdGdqUURmVk1FNGhCeU5Fems2M19CVXRGUk9fS2NYSWc1YjMxOU1IbjZUSW1PLVdWMWllRnZfcWpJWjFCdURJVXVfZk1XWXBuVUl1dE9zOEU2ZGNEdkE5bFV3QWM4ZVdzUXp5dkRad1A0Ml9Hb2F5UGc3NXdTVHJZS2s2dTRqODhJRUY?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "eeba49bd0c14",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-03",
+  "t": "Drugs reported in Madhabpur",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40TkFlVjVYMTFvRExMdGd2T01INGhKSFVnSkN2bjBqeHBwSjJ2UEhHNUVJZXo5MmZveHBJbHZwTlFWeDNqZlJHQ0RXdTZxUlB0cnc?oc=5",
   "status": "approved"
  },
  {
