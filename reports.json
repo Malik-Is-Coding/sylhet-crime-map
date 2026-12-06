@@ -33,6 +33,17 @@
   "status": "approved"
  },
  {
+  "id": "425bcb7b176d",
+  "u": "ha_shaistaganj",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-06",
+  "t": "Drugs reported in Shaistaganj",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Kd2NKVzBsN1Vnay02bG9NemNtcmVueFJEOEUtYk14bU80Z1JnRUNpaHVOdVFnVFpZNmk5dnFKaEpRTGdDT3hFOHlLWEdwTlBXRkE?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "1ce1f604bc71",
   "u": "mo_kamalganj",
   "sev": 4,
