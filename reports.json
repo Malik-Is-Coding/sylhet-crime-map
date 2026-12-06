@@ -1,5 +1,38 @@
 [
  {
+  "id": "1634a7b8a397",
+  "u": "ha_nabiganj",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-06",
+  "t": "Drugs reported in Nabiganj",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGMWJkU3BRYzlFaWR6STRHOHplUVFiZW1HWDhkSHpWRERJa3JrU2NrckFNRTg4SUg3Y0dLUFh0bUNiZm1DdXJUSDJlTWt1VjVnWEE?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "9317d8eb331a",
+  "u": "ha_madhabpur",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-06",
+  "t": "Murder reported in Madhabpur",
+  "src": "Dhaka Today",
+  "l": "https://news.google.com/rss/articles/CBMitwRBVV95cUxPdXJOMzhmdGVweW8tcEFmaXgzOEtnSUg1QWE5SWFMX21JT1JTUjRjUW5QWHFCSzlmNkloaWp0WkY0bUtPNmtrNTF1MmtrZi1ia3EzNC13ck1nNTlURTh3UjdsWUZvNkhyTjljUnEyY0swckNfZXpiM1drcDB4UXZORlM2c0ZLT0tBaXpZbGtfTjJ2Tm92Zzg1T3hCX0tXT005enplUWlNaXlmYTJOZTBCTEV4RWVtY21zWmx4RHVOcGxzT3E3UndGMFZ1LVdYeW9LbklCUkUyeDVSOUJ5eXJLeWVYbVNRM0s5LWhwU2EyaG9NQ09kTmd3S29TYzA3Y0JlQUhGNHZOMHNhNE1iTk1uOWcyV1NRM2wtZ012eGZ3b1FjN3RmbENreUUwdFB5M0pQOUVuVVJjeFFPV3ZmU3lYMFZuMXlHMTJoaE1lRU9RWlJ5VG56MENCMkstbUtnLUVWRFNxcHNxazNOT19xT2lDdHlSWFlmeWFTTmx1MHQ2aVFCbXRyTUpRQjFHTmFCYmZpaHJfczJ1a3k2N1FuWklzcWItTGhucWdTLTVKM0hpeGV5UzJrYjAtUGdzVWY1WjVzZEZ6NGNFUHo2cFZjeXFQOE13UHpZUnA5UEphYkQxa01LUUw2REs5VC1fbUV1SE5sSTM1b04zU2UzRDlMQ1lkR0FDcTVFZDJPWUh3dm9BQnVJU1NJenhxYUtJOFpRMFZWdTQ0VllESUZ0SEZ1UFlsUXFmSEZEME0?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "c2134c653dd1",
+  "u": "mo_juri",
+  "sev": 1,
+  "cat": "Theft",
+  "d": "2026-12-06",
+  "t": "Theft reported in Juri",
+  "src": "বাংলার আলো নিউজ",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fOW55V1VSdXpOYUxidHB0WDk1UTJUMENCQ1k5VVVydklDdjBIaWUzTXJQZUxZX29jTGt6MDE2N1NLdWFsQmR2Q2Y1ZGFKWlhZVmR4NA?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "1ce1f604bc71",
   "u": "mo_kamalganj",
   "sev": 4,
