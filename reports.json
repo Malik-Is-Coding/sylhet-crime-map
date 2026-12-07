@@ -44,6 +44,17 @@
   "status": "approved"
  },
  {
+  "id": "df4bbdac0bf4",
+  "u": "bishwanath",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-06",
+  "t": "Murder reported in Bishwanath",
+  "src": "দৈনিক এদিন",
+  "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rR1VMZXdvM3BKQlg1VFlTUnRQVzhjb09NblBvWUM5WkNuMTZ3VnM5TFJnTUpESV9YdE5uT1pzRHJUWlBZWENZVjNQR1RGX0Qz?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "1ce1f604bc71",
   "u": "mo_kamalganj",
   "sev": 4,
