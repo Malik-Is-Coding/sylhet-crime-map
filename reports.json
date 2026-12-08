@@ -1,5 +1,71 @@
 [
  {
+  "id": "de3aef5f3cba",
+  "u": "golapganj",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-12-07",
+  "t": "Rape reported in Golapganj",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qc2loeFlfbnBWTDRGLTFrV1lvM2ZRRExYcGRQQ3FTZEN1NTkwRWpzRVJ0QjljalJxdFczM1FDVTF3SFpuMDBzandfR01uYkVRd3c?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "8aa4248db9ec",
+  "u": "bishwanath",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-07",
+  "t": "Murder reported in Bishwanath",
+  "src": "nagorik tv",
+  "l": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9fTUd2LWNxbnFMS0FxTy1BM2RNS1BocklBZm9lOVl5aFVKb2M2d2ZuR0VXNmRFcEhlZ3ltT0RLd0c?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "8d693b67b66a",
+  "u": "bishwanath",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-07",
+  "t": "Murder reported in Bishwanath",
+  "src": "দৈনিক শ্যামল সিলেট",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56NUN3cTJ0b1RsVm05Rjl1d01RbE5oVmZha2hrdVZGVGF3TmU5N0cxUTJSV3FDNlNZaUg3c21PNHV6SUgwRGtLRHpDMlNkOHExRTdv?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "1c80ba4a411a",
+  "u": "su_jagannathpur",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-07",
+  "t": "Drugs reported in Jagannathpur",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZUDFsb2g0aU5LeFdYVVdvbTlXS2NWZEFKR3k0ZEU2Z0JpZzUtTW9aaFFNRTFkT0pNdEt6SzZCREpwamJ5UUZzTWNabm9OYUpCQkE?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "70ab0e76c772",
+  "u": "mo_kulaura",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-07",
+  "t": "Murder reported in Kulaura",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41bHh5dk11RGxVaUotakJ1UjgwcnVJV1ltNWR0Y3FnWVppOGt1NTlLN0dmRHdGcFBQZXFDdk9mQ0lDblRRVXZ5cGsxbXRaSEtET3c?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "0eae2cadee46",
+  "u": "mo_kamalganj",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-12-07",
+  "t": "Rape reported in Kamalganj",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tYXk5Nnl1RmJMaFBMcTNaaGdsNHd1Y3lqRk9FMjFzM0E1NUdQSUVPVUNPcERnUV95SS1fdmxIb0N1SHlPbWlBWll3NXE5TV9GTFE?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "1634a7b8a397",
   "u": "ha_nabiganj",
   "sev": 2,
@@ -52,6 +118,17 @@
   "t": "Murder reported in Bishwanath",
   "src": "দৈনিক এদিন",
   "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rR1VMZXdvM3BKQlg1VFlTUnRQVzhjb09NblBvWUM5WkNuMTZ3VnM5TFJnTUpESV9YdE5uT1pzRHJUWlBZWENZVjNQR1RGX0Qz?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "975e23dd525d",
+  "u": "bishwanath",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-06",
+  "t": "Murder reported in Bishwanath",
+  "src": "দৈনিক এদিন",
+  "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SOWYyaWJ5NHhwUHh5WXNxTDRJNDl4ZTZvdllJUGpHNFRjUUFrSzA5S2NKMlowT0FRZU1nN0V6dEtpMG41U0N3QUU3Zw?oc=5",
   "status": "approved"
  },
  {
