@@ -88,6 +88,127 @@
   "status": "approved"
  },
  {
+  "id": "232de4cddfdb",
+  "u": "gowainghat",
+  "sev": 2,
+  "cat": "Smuggling",
+  "d": "2026-12-08",
+  "t": "Smuggling reported in Gowainghat",
+  "src": "এইমাত্র",
+  "l": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4YWVxWHJfMUtmYXVEUzhKY19UaU1nTWdqU1BPRkp5Z2VtdU5MVmF6NlRPMmhZcm55MFBxRnd5UmxfOGhsNEhuLXl6OHk0YXE2MHZBSlBWSUlRZVgwWFI3MUNB?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "cbdfa599447f",
+  "u": "gowainghat",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-12-08",
+  "t": "Rape reported in Gowainghat",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LbkloTXI5V0ZxbVlxLXFmY1Q3VFpSTVhSTXJoLWF6Z2c2TFZMNk9rX0RWaVp4U1BfYVNid2NRTExuaFNIelZlUzFkUVZ0T3RCTmc?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "2fd6d983ddcc",
+  "u": "gowainghat",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-12-08",
+  "t": "Rape reported in Gowainghat",
+  "src": "Ajker Patrika",
+  "l": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yOTlOODQ4NzVzOHZMWHEwcE92YjZ4TmRZeHp3UG83emVLWExzRlBITC0xTk56UGtDS3hnQVNnZXBsVDl0cUdSZ25HTHVBLXZlZ3IwUkVBQjczZ2NKSmVIWHN6WVNyN0NqTXZEWGM1QUNXUdIBckFVX3lxTE1yOTlOODQ4NzVzOHZMWHEwcE92YjZ4TmRZeHp3UG83emVLWExzRlBITC0xTk56UGtDS3hnQVNnZXBsVDl0cUdSZ25HTHVBLXZlZ3IwUkVBQjczZ2NKSmVIWHN6WVNyN0NqTXZEWGM1QUNXUQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "20d923e7e4bc",
+  "u": "gowainghat",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-12-08",
+  "t": "Rape reported in Gowainghat",
+  "src": "দৈনিক সরেজমিন বার্তা",
+  "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NNm90Z3MzTUlmV3lKME5kYUVGOHk5bktPV1FtZDBiUEFSRk1CQ0s5ZlhOaEFwNFFSYkx6bGdpeDFac0xOS2hzbUVPc2VrczdsT1BKN1hHcGJ3dWMtZjBz?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "ef81fe8853ad",
+  "u": "gowainghat",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-12-08",
+  "t": "Rape reported in Gowainghat",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tdzRYRFNEV2RiRXAweWt4d3NkUE9RdTdPT1V5N2ZfNVc2d0YzNUJUbnRrLXpFMWJmb3Jyb0NoZXlTMmM3bWw4bERwbXZZQ29TWUE?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "41c9c5673524",
+  "u": "ha_madhabpur",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-08",
+  "t": "Murder reported in Madhabpur",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoVWxpRlY2Sy1ITVRzVlpId1d6cTdpcGxwZEJBRWV0M0JSMS15dXNkbC1CcnZwZmQyMVJSX2tFYWlwSUswUllPRDVmZWtkNWstUGc?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "13ed63db5d62",
+  "u": "su_bishwamvarpur",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-08",
+  "t": "Drugs reported in Bishwamvarpur",
+  "src": "Daily Sunamkantha",
+  "l": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4xbVM3UzQ3X3NLT3h4bjd4eWE5dTViamUwaGVkM3lqSDBxOGh4eFMyNzUwWVNGVkFJemtVZGVSRmhxRm8?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "ca23eb55058d",
+  "u": "ha_madhabpur",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-08",
+  "t": "Murder reported in Madhabpur",
+  "src": "red times",
+  "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02T0FpTEdzazlPRVJtbHlwS0RrNUpWc3R4VkZfd1gwS0dUemp5bjhlUEVDNENLMXJCbXRrcF9FeVVCUjJ2cXBzTFJlMEZVLUMwU200LVpYelp0Yk5S?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "b8330e232154",
+  "u": "mo_kulaura",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-08",
+  "t": "Murder reported in Kulaura",
+  "src": "Daily Observer",
+  "l": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZbkpuV1dJUExoRHdBZlE3eDFXb1VTdXZBdmlRQi1nTURWYjhKcFNKdmVlUDhhQzdtb25PT2stYUVjOGZfd3lKVkp3bGZvQQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "c7925e72cccf",
+  "u": "mo_kulaura",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-08",
+  "t": "Murder reported in Kulaura",
+  "src": "Daily Jalalabad",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uRXZldUxKbkhKelRfSFRzaEJTMGlIWlpZbGlDdS1vNzY0RkRMLUNCWEtXNmRQRkFxU1h4bHNKNy1KQ1FxR21Nci1qSVJCaV96cUp2Zw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "a088afaf7e7f",
+  "u": "mo_kulaura",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-08",
+  "t": "Murder reported in Kulaura",
+  "src": "দৈনিক শ্যামল সিলেট",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ackNFSkExM25OZFdJN3pyRWZNcjFzOXhVNUlvOV9LZzNIc19aLVlUQXZrU3plc1RlbVNHZkxScjNUU2RfMXZveW9GSk9Hd3otQ1RZ?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "de3aef5f3cba",
   "u": "golapganj",
   "sev": 3,
