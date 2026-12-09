@@ -1,5 +1,16 @@
 [
  {
+  "id": "834fbea668af",
+  "u": "mo_kulaura",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-09",
+  "t": "Murder reported in Kulaura",
+  "src": "Protidiner Sangbad",
+  "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iS19GaU9lLVM2emk1UmR5aFFZU29qaVJaQ2wyQkNhUGlkVGZfYlUweDRXV0RSZ0ladGVYTENlZzlkNFAzUklObGM1aTltSDlvd1lvbmlJZm81d21wcXR5dG1LT2o?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "37b93058fc47",
   "u": "gowainghat",
   "sev": 3,
@@ -206,6 +217,17 @@
   "t": "Murder reported in Kulaura",
   "src": "দৈনিক শ্যামল সিলেট",
   "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ackNFSkExM25OZFdJN3pyRWZNcjFzOXhVNUlvOV9LZzNIc19aLVlUQXZrU3plc1RlbVNHZkxScjNUU2RfMXZveW9GSk9Hd3otQ1RZ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "306460c9f88f",
+  "u": "gowainghat",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-12-08",
+  "t": "Rape reported in Gowainghat",
+  "src": "বাংলাদেশের আলো",
+  "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4QzdLMmdHbE5JMzRXaEJnMHJzUlZEc2xpRkhyeXBfMkdmaFY3Vm9wZnd1SDNKWHU4MlpWRUtCTk5lVWJIaFBhU1M3SVoteXo5OU5pS1E0R0Q5UnNoZ0tyNi1jLThGMkNYNDlsZ0pn?oc=5",
   "status": "approved"
  },
  {
