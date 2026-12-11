@@ -176,6 +176,182 @@
   "status": "approved"
  },
  {
+  "id": "7a1cc77388cb",
+  "u": "kanaighat",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-10",
+  "t": "Assault reported in Kanaighat",
+  "src": "দৈনিক শ্যামল সিলেট",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PTFgtci0ybVh1ZWYyaDE4RXN2REFabzA2UEp5VGRkNHpEa3pLcnFIdnVmaDlWeHdaekpfX3dYak9fVGZsa1NHR3hCblR5RzlwU19Z?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "45a5c041daf3",
+  "u": "kanaighat",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-10",
+  "t": "Assault reported in Kanaighat",
+  "src": "Dinajpur TV",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CM3FZaGhXSXpKX0ZTVVVQYTRDc1BIdnZ0N0VhQjZQTVFod3JXSm9TbWwyLUdSVXlZTG9qQmR1cUFfamh4N0hhMF9sR1c1MG5TcGc?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "bd00a87f2a12",
+  "u": "jaintiapur",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-10",
+  "t": "Drugs reported in Jaintiapur",
+  "src": "Sylhet View 24",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JNTZwZTJucE1WcHVVcDdBQ1JOa3VZak91RWhZWlJySm5KOTdVQjQxNUh4OVFKTGV5eERsYkZNR0lsUHhDV25Nd3Q2dWtSc3BRQzh3?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "82f7e1ea351d",
+  "u": "kanaighat",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-10",
+  "t": "Assault reported in Kanaighat",
+  "src": "Daily Jalalabad",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QQl8yZHVSY1BibDhMaUVZM1dkZm4wUUdmZmJjdHZUbHUyTC1WRWsyeVo1dUtNczF5d0FQTkVWM25xeEJFQjF0MG5QOW55bzNCVkNmRw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "f2b5cbf96a7f",
+  "u": "kanaighat",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-10",
+  "t": "Assault reported in Kanaighat",
+  "src": "বাংলাদেশের আলো",
+  "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CUlZtdHRPekItWU1QWGJvYnlnLW9jRHlsVHN1UEctWTNSQzNzeVFmbWFkTnhDcnAzamR1ejFFckNHOHN3VkpucXI4TlBHOWc2TGZYTlVuMVZSQ0Z6azlCaHpiWFZKTzg?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "10a89c0078c8",
+  "u": "kanaighat",
+  "sev": 2,
+  "cat": "Robbery",
+  "d": "2026-12-10",
+  "t": "Robbery reported in Kanaighat",
+  "src": "Daily Jalalabad",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCLTZfeWVRQkZNNVljbkhSWlhpMlpLQU41VkZYMnBkcUo4NlVVY2dtcElGRk5Od1l5VXhTMlJyUEJTTWxmR0gxVVBKdlZtQUE1UjlqZw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "04085451f232",
+  "u": "ha_madhabpur",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-10",
+  "t": "Murder reported in Madhabpur",
+  "src": "Habiganj ExPress |",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EZlpXcFZKdjN1R3k3aWJzUHhJQnkxYm9fbXRfZ1UxLVU1MXFxT2hjT2JXRWZzMDhpMW9JWFliN0FpcWZXeHVFRnZtdXZ2TENISmRn?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "90e60e626647",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-10",
+  "t": "Assault reported in Madhabpur",
+  "src": "Jagonews24",
+  "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lLTlwTWg1aUp4UnE1VnRuMU5Wd0ZUNEY2MF9ndzc2VlFseTJlR3dKRXltY3plQkd6Qzc0NWw5djMyM3prem9EWXVTMk1CZzJPeDczNG1EZHBZRXM?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "d9e77c895c1c",
+  "u": "ha_shaistaganj",
+  "sev": 2,
+  "cat": "Robbery",
+  "d": "2026-12-10",
+  "t": "Robbery reported in Shaistaganj",
+  "src": "Dhaka Mail",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02dlpHaFZkSlB0clVUaWtRQ3Nwak1BUlh0SkFNYjJjRzNBeXZzd1NWSF9fNm4tb19rOUJzaGxGYXVybUROdjF0dFZlOVZIZnFBVkE?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "7449355313f2",
+  "u": "mo_kulaura",
+  "sev": 2,
+  "cat": "Robbery",
+  "d": "2026-12-10",
+  "t": "Robbery reported in Kulaura",
+  "src": "Shomoyer Alo",
+  "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5va0NmVHlHSTVCcjlzWEZRZ1RadE1wU1N4Zk5HQ0FxUTlYeVlDWEs2aEZkc3B5NDlKcHBocXJpYXdVdkM5aWZueDRmcjJ1YUxs?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "66b9df9343f9",
+  "u": "mo_sreemangal",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-10",
+  "t": "Assault reported in Sreemangal",
+  "src": "Bangladesh Journal",
+  "l": "https://news.google.com/rss/articles/CBMinAZBVV95cUxOX21RZm5QVTN4NEJYWjFaT1gtOWd2cUNoUXBtOHhoV2FZU2NCY3hzVUtSbDRKbFF1S1RyY25PdlBHQS1HLTVONHFrRzQxeGw0VGhPWm50LUxXaExQc1BlRDNrZW1yOG4zaXFkOW9mcnBkUUJ1cUtnSVhaOWNhdjNhb0R2N0ZnbWxoQXg1d3JKZmpZSnB4RkRBX3RYWHVkVjRVaXJjSWk4QlQzY3lHNzRCcEtsdXE1VlBFcDlyeUNqVUtnUkFBSVFySUg2b29NVjBEb01QdjNqTnhManJVVmx4cDJfSXRPMXJyX0hVSUpYT3FqOHBhM0x2dng3UWh6aTVJaE1JV1EtOTdSSjZNMW9mTlNjamJLT1R1dFpQcDJnOU84STZISGhlX0g3UF94M3NKaGVlUjdaRXVqNEszNXJMUm5rNkFGVmthWld4QzNtTGpmZWRYN0g3US1wYWNZN19BdVR0dF82RXpUNmZ0LXJULXM5ZFJza2ZtazlNM2dSQlhJWGtwN1FUYlI0bUtOQV85NzhJdVFfVGJqdTFTZWxZa1FLbmNvZzBXeGtBOG1LdThhMTM2OE9rLWxwR3hleG1RRXhubkZWM0RmNEg4dzhNeDhQTHZaUWxuRFpPQVpyOE1kMThsWURxMWtQQ0NCZzBxcFQ0a1ZLOFhzckVOUGp0dHNyWHVIdFM5X2xLMDlTSXYySGEzY2Q3NkRGZ1ZsT20tRXRFUjB5RVNKdzc1MXBjOG5IYV9IMkVmajhNbk9vN1JOYWV6U2JvVkRtZ3k3QVY0V0E5elBnRFFvU3BCQklKWWVWVUZyRHdHOFZZUDRDU2lHRGRJVE5rS2g3SEFxNjY0RkgzXzI1Rkp1ZnRWOXFhdTBmbWtUdFRqN3hrbGl3czBfZWxUWk9pSzAzYzU3dTAtMzVUQ1hUb2hGU1FOdzU2Yk5vVGNnV3B2Uk1mcWlVYmRjY20xOVc0ODlhSFkwcVlUdHM4R3c0Rjk4RUtsaUdhWEp0UTVqbGkxQjMtUFhuVE12ekRHSm9qdDJWallKeUxDMWtTQnJLeTFnX0g5?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "23613c0e19ce",
+  "u": "mo_sreemangal",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-10",
+  "t": "Assault reported in Sreemangal",
+  "src": "BBC",
+  "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yZENYYmRodzEtaXVzYk9vNUpqVDdQejJEcnRhU29xb09XQnhNc3dvZldpRmtuM1U5QjhSMmNlZXFBdjdDb3N4dTVVWGN3MnBYSHRxR1ZJT0JySy1OOU400gFkQVVfeXFMT2xWNG15OE1rS1B6OU9xUFJSRlVkUGFCYzdYdXZ4LUxPMHdLcE9Wc3hiYVdJOUwtWHNaS29SWUY4X3ZTVkYtb3lQcFFWaFFkYzV6UEV2VkNiU0l3T3BnMVUwcm12SA?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "8660fd2b2db4",
+  "u": "mo_sreemangal",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-10",
+  "t": "Assault reported in Sreemangal",
+  "src": "Views Bangladesh",
+  "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdlB2TzltR3lsalBXNjVlWEI4ZjZuMjhVZC1jdEt4OElVOE54WnVldzZzMEZlQUJJZV8wTW15eTZpeUwycUE3cTBKRWx0Vjh3UFJpN25lWjhwb0RGWEkwaXhkV3lwRkRydFBjNllvQ2ZZaGE2OFJ4Vk45emxZOHFNMTIwdVp6Z3VtRDRKV29tendZa2d2Z3k0R2NTbDBxUQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "b111c5e60666",
+  "u": "mo_sreemangal",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-10",
+  "t": "Assault reported in Sreemangal",
+  "src": "bdnews24.com",
+  "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnS0VfYml1cjdBdUlKN1p0SERSc1hYQlJFUzlwdmJFTWFGbzNaWmdzanpaRGFoa19RTEJYY0lCYW9mcUJFVUk3OXZod3Utd0FSUUVIQzVNR1ZybmEwUlVtTlZOODNaeG8?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "8e3156d06fbf",
+  "u": "mo_sreemangal",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-10",
+  "t": "Assault reported in Sreemangal",
+  "src": "Dhaka Today",
+  "l": "https://news.google.com/rss/articles/CBMipAdBVV95cUxOejJuXzN2Qk0zci0zc2JxSzZYRklMVTNsUGVRNmQyM01VQXZkZkhnZmxRN2tFaUtvNk42M2JaNWRCZ09ZS003dEZMMGhDU2lzci0yR18yQl9Ld2pQYldkejN1RC1fY1pMTFZydXFqR2hZUEM1Qjh2aHBtT1p5SjBwcVVHN0I0S0MzaTYzY1FmOHZCUTF4bm1rcno5MmJ0bndSRHpEZHk2U1hiY3RjalRYa0NfZEJGN3lmWTNWRkk0bnByR2hWQlZFTEtPbmF0Tm1TRGNwWTFJd0Q5eXYtbFlLUklHd2dwQmstckhzVFFvaS1ianQtbHk5U1k3REJ6VjBUa2dkbGVBQXFqNGgwbXFzQ3JUNWhVWG5NMjY0ZjRFclltVy10MVBqMk9lcEdCSXpkRVEwaHNvR3BWR3FDbDc4eXJtRWRfajc1dUU4aEltRlhNLTdaVHh3YURoYm9uU1k1bFRiSldFSTRpLWJ2X1htakdmQTFWZmp5LXQyWjREMGl1dGx6VmE5NWpNb05YVFVVM0FMRFI3bjBxOFFqa0pZVU5lblZ5UGVFQkVuZHhZaElsMC1JSHROWm1OT1M4RW1FQk8yWlNHTjRYMGU1Mnd0aWVaZXpnQUd4bU9BaDhUWkk5YXBfcW9ydFh5NUZScUs1d1U1ZTNibnJiTnZmSzYxZkp2bFdNbklvS1J6MlZIRHJSWlNlckZhcDdTdnNvdzBaUlFlQmhzcnZRc1EzUnFTNHR1MmZ3dW9JMHZaQnVjUGhENXVFejYxMV9DaDU0WFMwcE0zVkJaRno1QjkybndIdkJGVjRWQ2xmN1NmbkgyZ1BGVlhRTk9PSEFVLW8tSmpRNzZUYk4tQUVJeEo3SnNmUXNQbFVZVzBzd0E1MDY0dVMwX0NSSV9KTW12aXJkTktlVkZuYXZtd2xQa2Zqb3B4QWdEM09KZWZvd2M5eUxaakF4aDRSbnFUX1dLYTN4X0VsNVRLMkpnYm9oZTBCVXZqbjFFYV9OMHRNSnZEN25NbGdvUldnOFRqc1EtaVhiSzhIVGlrbkNRTUVpN01zY0ZpNmN4VjNzTVNwSGd4enNybGNvRFI4OXJ5QVBSYlV2T0NYdzdnazFVT1JqYXRXY0oyajFUbENhUldqdkFKQXYxZHl3ZGFFY0dQVTZ1ald6ZlQ1Y1JlN3NFUktUeU1Jam1wd3FnYmxQTnhYNURTNU5VVmtxSHpGUFhXcGZuSkFwZ3Y1UUpWeA?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "d50dc4a0ee16",
+  "u": "mo_sreemangal",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-10",
+  "t": "Assault reported in Sreemangal",
+  "src": "Daily Tritiya Matra",
+  "l": "https://news.google.com/rss/articles/CBMixAdBVV95cUxQQ1VUaTVpRWZ5SmRkN0xFMjFaQUxPbmdMQXNndTJiQ0lydmJZdkRXM1E1N0N1Q0IxTXhTRWZjNHVIeHdpTHBBQ21XS0pkZE5YYndlQVRFMjdaNjhaS3hmWTlhSXA1N1ZESXZYd1ZxX2tXN1JkYjZaRThqU0hqOF9yUzVnSmNwWGxYYU9PQXNhczF2aElPRmdJa1d1Y1JrVllkbDd4YmdWV0l1M1VBbkFRLWpnMDR1QXBUTHZtRUtlVDVzakhCbl8tWFIwUE9vdmJmemdBTWlVNEFZY29YN2IyRndBaUhBNFpNUVFTQnVWbTl3RVBoODNQbHoybExrWmdIRmdRY1RWMHZJU0xqcENqOHRLeGJUcjhuXzgzOUR0U1NWLVpRTFpkOHk5ek1RNUo1N1FoMTVRb202VmlqdU1rNUtsSlZfVWZMc01ZU0ROVmctV0w4QjcycHk2OEY3UnZNVmU5ck1ZUWtjNHlHWGlHY0hTRXplVTJZY1BNZUxKNXV1R0NhQi1LYTF4QmxpV1Z5VVFRYTB3VlFXZWp2ejhnTVcwMlNGTW1GdVN6UzlINmw2TkJGTnhyZWdwb0lWUE9yN0xjVmduMm1QbzdCUjM4QlcwWURscndVYnA5ekNqc3RHUmc5WEhKRFctcFFRSi1kYWRzWHJEclh3UmtRQWlpdjA0aUZ1d1VCZzQ4NUVBeGdneDlTMVlVX3o1dGhmSTRzU3N4aFZITHpOMlpUZ0JBTDF3ZUtIQ1JjcUI2azZVd1NRNElnX3JvTlo1YVFiVi1ZOWFwV0RMSzFRNGdyNGVnb3JTMGtmcEZXY3hZSzN4UjdzUzFJdHRGYVJ5TDJEaExveEtQckF3QXdUMXNFSUIzNmV3NG9sb250S3paeTBWbmRqcXVZeHJ1bXgwb0lXd2dUX0NUb2p4X2MxNklOQjItYmdUVjBxZ052c3YyQnN5Y2dSRHhENy1Oc29mNFJnWGp0Sk1BRnBQMVZQX3ZLc1RaVXlIc25YSkJUWkx3cmNNVG40S2xac0ZqT0RYZk1ZU242dEpXenMyTXY1bjVjYVlLeHd6YndGNEtiZ2NoNFdNNEhnZG10OTJMdEppSDRvU0FiakV4TlFYZlRkdUVGbjJ4cHExXzJhV2l4Qk1YTFFVc2ZmRjgxVUVMNEY5NGdqUEx5cWNDRWNPYk5jeVhVdUxhNkpoT010dzJTa1lYSGs2N2c3aUpWWnMwSWRqTmtBOE56cGgwM3pmWHZjVW9aZGtXTi1qeXFRODV5SnJIa0VXa1RIVlJq?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "834fbea668af",
   "u": "mo_kulaura",
   "sev": 4,
@@ -679,6 +855,17 @@
   "t": "Assault reported in Barlekha",
   "src": "সকালের সময়",
   "l": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mTFFrTTRVMGpCMW54aXdPYTVMRHdscFQwMDcxMXdZYmZESmpJd2NvU3VBUkxibTJqZUdlNklRdXdLWW1ZSjlFekl6eEZBaW93NXJXaGJmbWg?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "735b5879b9cd",
+  "u": "gowainghat",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-12-08",
+  "t": "Rape reported in Gowainghat",
+  "src": "Ajker Patrika",
+  "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90X1BScnNyQk12UHo5UGhISGRFaVNXOTZDUXNtWUdDSEI0S1NJazR4RG5qZno4SWJZNmxMR3c0VzlXVEpZOEo0aUV1YzJBUUNzcmdyaDhwRzVvRTRjT2lPTXF0WUJiaE84UzlHZNIBckFVX3lxTE1yOTlOODQ4NzVzOHZMWHEwcE92YjZ4TmRZeHp3UG83emVLWExzRlBITC0xTk56UGtDS3hnQVNnZXBsVDl0cUdSZ25HTHVBLXZlZ3IwUkVBQjczZ2NKSmVIWHN6WVNyN0NqTXZEWGM1QUNXUQ?oc=5",
   "status": "approved"
  },
  {
