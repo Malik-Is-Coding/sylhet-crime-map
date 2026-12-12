@@ -1,5 +1,27 @@
 [
  {
+  "id": "a7a088c83021",
+  "u": "dsurma",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-12",
+  "t": "Drugs reported in Dakshin Surma",
+  "src": "সিলেট প্রতিদিন ২৪",
+  "l": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjYW9PVGhSU3plQ2UzeTBmMFJMSVU2bV9WR1VTMVdHZUsycUZTZzl4RWRYXzJVa1B6ejBWYms1alFRMVVqMTBJZTFmR1RDb2pKVWNLQWVkM1FoQXgyT0FCUzJn?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "a48bc03dd6d0",
+  "u": "su_bishwamvarpur",
+  "sev": 3,
+  "cat": "Arson",
+  "d": "2026-12-12",
+  "t": "Arson reported in Bishwamvarpur",
+  "src": "সুনামগঞ্জের খবর",
+  "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fQ2NXaTdTdHZXMWJWSlhfZ3A5RF9HSFYyTHlUOUFfOFZMdDFjU0dzQkNReW9yZTMtcV8tWVZQd2lvRGYtTGFGZU9nRGxnNjM4M2M3dnRCYk5MSVU?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "b9030e4cd3a5",
   "u": "kanaighat",
   "sev": 2,
