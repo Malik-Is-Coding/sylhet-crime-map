@@ -1,5 +1,126 @@
 [
  {
+  "id": "d042ea4b4068",
+  "u": "jaintiapur",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-13",
+  "t": "Murder reported in Jaintiapur",
+  "src": "দৈনিক সরেজমিন বার্তা",
+  "l": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lQXhFMGdDa0dJTXFVb2JaV1RhOEFZQUF1Q0hOZ0FhenliSDIwZ1AzRFZVYTFhT0pURzhabnNsQUVLblpmelI4R0dzRm5JVnh6STVBX3RicHpNVXJwWXcwOA?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "e15a0a22359d",
+  "u": "su_shantiganj",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-13",
+  "t": "Drugs reported in Shantiganj",
+  "src": "Crime Sylhet",
+  "l": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNbjBEbl9SRE9HcHhSSHoyaFpvUElxa1pubEFSZWhkRl82ZDY0dVVDTDBPMzI1SEVpTWVWVUhDRzZpZlpIS0NpcFJqbW8yVDI2NkRzcFZDa0NleFNPdURFWmZMdlBXYWtSc0F3QVRjSXQ5M1JaX2J1SDlLTFpWRkpIX1BZN3RzM1dJb0pKUFc4UDVJTGdSRUpzY0RpdTR6ZVlXVUpZcDB0Rmx4VUhsaVhSZUhsUDctWU16U2t5MXhHMXItR0VQTnRQNVpDdEJEdlMtYVVmM1dJTGxvVjhCZXBGRjQtRzZqbF81V24tWXNPekQ4ZlFib3V6RHZhM0RmNlpPdzczVVRYUWttOExwUW1Td19tSDg0N01JN3I3bHFuLXNYRTBRSThDeGVjeDkzZlBMc3pZYzFLVjMyUk8wRDk2N2hSeUdfU3Q3bU5ENnZYNHk?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "25986d6833bb",
+  "u": "zakiganj",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-13",
+  "t": "Drugs reported in Zakiganj",
+  "src": "Daily Bhorer Dak",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40SDVLZHpMMDktSU5qMDdiM2o1QlZLdzRURUFUMXNxUXYzeUpzOEctSW9XZ1FiTzNDdU5IYXp0S2tXTkpJWnd4QVpuWU1PRDV2RnMwTQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "aa824cc13fc0",
+  "u": "zakiganj",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-13",
+  "t": "Drugs reported in Zakiganj",
+  "src": "Daily Jalalabad",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vUDB5TnlLOWl5eWw3WGVnVzExUEZ3U25VWGZPSzRzdWZYbjFSaXFfRmV6c2ZSX1F2VlpLN281QTlPcFZoekUxOHRSeGhtUWtxT3pITA?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "0bc77fd89dc5",
+  "u": "ha_nabiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-13",
+  "t": "Assault reported in Nabiganj",
+  "src": "https://www.dainiksokal.com/",
+  "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oNEFVcTdyOVRhV1RaMXkzd1RGRGQ4aS1tQkxFcTU1cFZ6UjI4YUpwanpIV3BkRlFUSDJ5d3dkUlFMQXI2ZEtMQzhvczVxWS1heVpvM1g4SWVOSnZY?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "31b5973c23e6",
+  "u": "ha_nabiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-13",
+  "t": "Assault reported in Nabiganj",
+  "src": "আজকের কন্ঠস্বর",
+  "l": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CUlY5ODJha3VVTUV6bzFJZFZRSW1XSThGWUk3V2JxNjFkaEpYTlBrZ2pYN2J0X1A2cGNWQVVXcGdGX0U3SDBwV1J6QUt0TkVsd2pyV0ZaamlBWGUyNkMxdTJGdnFld1R3?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "21a0011f08d2",
+  "u": "ha_nabiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-13",
+  "t": "Assault reported in Nabiganj",
+  "src": "দৈনিক এদিন",
+  "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrQXpjNXhsM19NeVRyNXRDWXNUaDZpa2NOa3lKek1VcFpPaG5MeW0xdVh2WGJ0SkQ4U2hCeHhQcWtJaUlITVFUOUdpNA?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "b9b9283be809",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Fraud",
+  "d": "2026-12-13",
+  "t": "Fraud reported in Madhabpur",
+  "src": "Jaijaidin",
+  "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13UkFtU2tLYVJ6TnpnMjA2c1VUcmpERTlXX0s4SXB1WmN5dXlOYUhpWFp2U0ItcmV1SXFFNWdYOEZETzlGbzhicll3SVZ3YkU?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "e3698fdaaf9e",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Fraud",
+  "d": "2026-12-13",
+  "t": "Fraud reported in Madhabpur",
+  "src": "Dhaka Today",
+  "l": "https://news.google.com/rss/articles/CBMijgVBVV95cUxNcmxOMjJrU2R3UDlMQWI4bXk3dFVXZWVnY1kwZTJfNDlzTWZFZkw0anNUXzZaMHY4SUhYWjd6OGdtdThVcEZZNm1QQkIzZVo2TDFGZmN5WURyN05ncEZtSDAyODZ0MXo0Yk40LWw3SnFab2FfSHdIU01qQU5MZFZYX042bXVmMkdENW5hQWlNU25idFY4alg2MTBraVNyVzdfVm42OFptN0hWZ3hXSGpsZVVQM2dQdmJwald5OFNmZTgtRElaWDRWaGR1RzVJdktQTTlQd3hpWXk2NXB4NmVTcndpM3NIZnZrdXFXMk0ycFFGQkdTWjN2a1p1b2h2c05ObUZSR0pWZzlHaFJrOFFMZjBsUGhMZ1R5ODN6a0c0MFRrMEdLV1lad2I5QW1PVGdVUkNKQkhXdWdlRHBzRGZmVHlaem9xcmlCVlZDakZXc0I5UFo4dFBiOThqbEJ4eFRpTnh2YVdvNS1iczQydFhLdEdZZ0o4MmxoZGlWUjZxbGlMc0piSWs1NTBIS3I5QWY2T2R6UjdQRUlnOHY2RVhXR1ZHUGw2UkcwbzhpY3pYa2IzX2hRVkdhU2tOM0x5T0tGZm1jUjhDU3RkampLTzdKbVRXdjBYd0hROFJlREkwbl9VNUxOOGhIMGlBeFhNaTFEaVBrV05DaHR3RU5vWjVEZFN3UEcxeUxUQ0pKLW1OVHdoYWV2UmRXdzZhSEpfVmZGZ2wweFVvcWlWZVNxXzJMLUcxRS1tMU83MTd6Mmd0cWR2ZV81LUdNQzZLSDZLUkFlSDFMdThMZVJmY1Q5NThZbnZqNjV3bkZQcmVtR2F4UXNDRmhXY0ZxcjZEVno2VDFtVURNUkNyRkdmcF9JRnc?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "bae41a5b0614",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Fraud",
+  "d": "2026-12-13",
+  "t": "Fraud reported in Madhabpur",
+  "src": "তালাশ বিডি",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uY0t5X21yMUs4bFlEQXNndzRLeC1LS2VjTVloTGY2TVRZbFU0LVFHSXpaakRDaU9Ia255cHBvSHF6aUdQMC1YS2ZTVGZOQ1FsdWZ3?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "857e03406890",
+  "u": "mo_sreemangal",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-13",
+  "t": "Assault reported in Sreemangal",
+  "src": "NewsNow24",
+  "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50NzdGT1pvMEpLempoQkk3M3MwVFJmbFg2SjY4NmFBSFJ4eUJaOFFiaUNkOUxLV29jc1FuUHdfdEJVWXdyUDE4QkliSHlrTDB5?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "a7a088c83021",
   "u": "dsurma",
   "sev": 2,
@@ -184,6 +305,28 @@
   "t": "Assault reported in Sreemangal",
   "src": "OTN Bangla",
   "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE83MDd4X1N6aUEwMW5wU0tHVldjNGE4QkxlYVlNanhLVm1LNkY2M0diemJ3a05YQkZJeXcyUlZXLVVWdHVRSDNNSHUwNA?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "2ea339c42f1d",
+  "u": "ha_nabiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-12",
+  "t": "Assault reported in Nabiganj",
+  "src": "Risingbd.com",
+  "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CbUhobDA0cFFnOGNLOFFOZVR1LUVYaGVPQ2dZSU9oblJYUHdscWd2ZXpuY1hhY0gxWmtPU1luY3c3WGVLU1kxbWY0TDJOcGd6WXlRSU1XNFIwM2fSAVJBVV95cUxNRENzbTBza2pWemZiWmpvd0dhUmFoWHg3bG5PbG9xVl9JSkNTZDJZYndjeklUajdTeHdSY2lHOTBuZ1VvS1pJU3VKazJvY3hjU3h3?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "98445ebcb94e",
+  "u": "mo_sreemangal",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-12",
+  "t": "Assault reported in Sreemangal",
+  "src": "বাংলা প্রেস",
+  "l": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWnBPUk04dmI0bGVCVzgwWGtwZVEwMGlxOWQ2MWtraU1ZQnpEemdUZGlrZzhqajRudnBESEc0T0JwRk81a2RMQUVrazJGeGE5X0ZTbS1kVzJ1eEl1RnR1X3ppNVBDd1M2VXZPcHRVX1FOMWx6UV95MXBBcTExd0llTzZRVVowMDZraFRlR1ZoeUlMNnF5ZlZ1QjdUeE9MTVZhbzlaM0VrR3lqZzdyNGlsMGk5TFlad3M?oc=5",
   "status": "approved"
  },
  {
