@@ -1,5 +1,16 @@
 [
  {
+  "id": "e242e446dcd1",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Fraud",
+  "d": "2026-12-14",
+  "t": "Fraud reported in Madhabpur",
+  "src": "দেশ রূপান্তর",
+  "l": "https://news.google.com/rss/articles/CBMiogRBVV95cUxQcmhPVjhGdGpOS09xUXEzSGxjazY5TEtzR3ZGcGM1MHdHQ0NPXzQtQ3J6MXhEU3JLSHhrMUtTdVZWdVBCeTZtX2pEOVZrdHJFOXUzSnVJdmxwT01FMjVzeUtqN0hwLWlaUXNJTnJqa3hOWXJqSkRvTUdKdzVGNHFFRU0xaVkyZXMtOEtiYWxMcFpfajBVVi1DYmRndXFHSW9tMW5EOThzTjI2M1RMZDBmWGU1ek0wcndTSk04NDBxRkxuNG5fQm9KMzFVYjcwNVRqLWhDSVh1cDQxdHhRTVBzUk1ndW9lbmY5b1lRUGNXc3p5anJaU2ZLanVETjNudVgwQlAtb0puQXFPNHBpcHFuSDNHUDkxTl9wWW1fS21GZUJ6Qm05YXRzZVNsQmg4TlowakRUS2pmMWxVcWZDcjNhcVNob0ZQMVJnb0p6Zkc5eFo3UjRuTDFHZWRiN1EtY0pIbzBMWU13RjZhaXhuTm5iN0d1NTdsTDdGUkR3RmZuWUZuMFlTZzlsT01QYzJHd2pKemc1Y2dSdTBYdzRXZG1OVmVLNHhFbjdvWElCQ1RpZzVSUkZEd0JxX2hPNlZibzJrei1HaURtWDBtN2w2NFlZSlVobzB2RHFOWWctOUJtWU51R0plS2syVU9TcTFOemJmd1NNVGxuVEYxcS1SZVF4cEdXT2RkVHo1VWpNdVhubVZGdTRrbGI0SzFNSVNwbzdzLVHSAaIEQVVfeXFMUHJoT1Y4RnRqTktPcVFxM0hsY2s2OUxLc0d2RnBjNTB3R0NDT180LUNyejF4RFNyS0h4azFLU3VWVnVQQnk2bV9qRDlWa3RyRTl1M0p1SXZscE9NRTI1c3lLajdIcC1pWlFzSU5yamt4TllyakpEb01HSnc1RjRxRUVNMWlZMmVzLThLYmFsTHBaX2owVVYtQ2JkZ3VxR0lvbTFuRDk4c04yNjNUTGQwZlhlNXpNMHJ3U0pNODQwcUZMbjRuX0JvSjMxVWI3MDVUai1oQ0lYdXA0MXR4UU1Qc1JNZ3VvZW5mOW9ZUVBjV3N6eWpyWlNmS2p1RE4zbnVYMEJQLW9KbkFxTzRwaXBxbkgzR1A5MU5fcFltX0ttRmVCekJtOWF0c2VTbEJoOE5aMGpEVEtqZjFsVXFmQ3IzYXFTaG9GUDFSZ29KemZHOXhaN1I0bkwxR2VkYjdRLWNKSG8wTFlNd0Y2YWl4bk5uYjdHdTU3bEw3RlJEd0ZmbllGbjBZU2c5bE9NUGMyR3dqSnpnNWNnUnUwWHc0V2RtTlZlSzR4RW43b1hJQkNUaWc1UlJGRHdCcV9oTzZWYm8ya3otR2lEbVgwbTdsNjRZWUpVaG8wdkRxTllnLTlCbVlOdUdKZUtrMlVPU3ExTnpiZndTTVRsblRGMXEtUmVReHBHV09kZFR6NVVqTXVYbm1WRnU0a2xiNEsxTUlTcG83cy1R?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "d042ea4b4068",
   "u": "jaintiapur",
   "sev": 4,
@@ -118,6 +129,17 @@
   "t": "Assault reported in Sreemangal",
   "src": "NewsNow24",
   "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50NzdGT1pvMEpLempoQkk3M3MwVFJmbFg2SjY4NmFBSFJ4eUJaOFFiaUNkOUxLV29jc1FuUHdfdEJVWXdyUDE4QkliSHlrTDB5?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "719d86ab92a5",
+  "u": "ha_nabiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-13",
+  "t": "Assault reported in Nabiganj",
+  "src": "Daily Jalalabad",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rUW1oZGF0aDVnOWxZRzJjUXRNTERpekJoUlJmc1NnOGFqZHhJVnEyMWF6NExzVmExa1FnbW5pTDZPcWlWaEl0VjZQdktWX1hFOVFXcA?oc=5",
   "status": "approved"
  },
  {
@@ -327,6 +349,17 @@
   "t": "Assault reported in Sreemangal",
   "src": "বাংলা প্রেস",
   "l": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWnBPUk04dmI0bGVCVzgwWGtwZVEwMGlxOWQ2MWtraU1ZQnpEemdUZGlrZzhqajRudnBESEc0T0JwRk81a2RMQUVrazJGeGE5X0ZTbS1kVzJ1eEl1RnR1X3ppNVBDd1M2VXZPcHRVX1FOMWx6UV95MXBBcTExd0llTzZRVVowMDZraFRlR1ZoeUlMNnF5ZlZ1QjdUeE9MTVZhbzlaM0VrR3lqZzdyNGlsMGk5TFlad3M?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "ed320c096170",
+  "u": "ha_bahubal",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-12",
+  "t": "Drugs reported in Bahubal",
+  "src": "Dhaka Mail",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uXzdlV3N1dmJMeVJ6VzAtTGZyME5jSHhIbThQTWhEVXJNZHVha3JvOV9VdjJvT0s2VmlRMDVHU1NFcEdsQ2FOQzRUYkNsV3VfT0E?oc=5",
   "status": "approved"
  },
  {
