@@ -1,5 +1,16 @@
 [
  {
+  "id": "ff44237ac1a0",
+  "u": "beanibazar",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-15",
+  "t": "Drugs reported in Beanibazar",
+  "src": "www.tritiyamatra.com",
+  "l": "https://news.google.com/rss/articles/CBMiwANBVV95cUxOT1o1OTFCWElEY1Jzc2h6SDJCTDM2S2x4ck5XNjNhZkw1Y1EtZFE2LUJ3YmZrLVBtNUtaRll1OS1jM2RPZkFycmN4dDNPRGZ2Tk0zRWs1clRDQ0pWM2tVOEZ3OTRab3FTSzBLV294YmYzbVpnY3NWNFUyWVcxcmJpeVVGWjFOVGVOaTdzTFphdE5xV3RxYTFyWDVRbVY5SlNZdVdzMnpmQUVqZWR5Q19pZ0tYNHJKRUctQXg5cXF6alQxUzFUM1hLcVVldHVLSHNCWTR6VWNsTkVsUWhIY28xQnVLZ2V5WXd5ZDl3Y1JkMDZMdDIwMU9oQ2liajFpSnYtb29GLWxzMjdweUpUZ183LXc1bXJoWlJIMng0XzkyaVdKMzd1b3VHV1I0ZEpsUWxoajBfT0c3OEZxRi1MTVh5SlRTMGQzdHF1ZHdQMzhyRHJKQUV5ejh5R3JSaktSOXU2WkhaS3RuUXJMTXpTWThPemltRGtQaVJaQXB6UFpLbGxxWVZXWFJ2blY4c2pvNG9wc3drYkU4TExXa0FTSHN6Vks1MEtRMHBGdnViMHpjWVEwTVdCRmVPdU9FdHlsZzc2?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "e242e446dcd1",
   "u": "ha_madhabpur",
   "sev": 2,
@@ -8,6 +19,83 @@
   "t": "Fraud reported in Madhabpur",
   "src": "দেশ রূপান্তর",
   "l": "https://news.google.com/rss/articles/CBMiogRBVV95cUxQcmhPVjhGdGpOS09xUXEzSGxjazY5TEtzR3ZGcGM1MHdHQ0NPXzQtQ3J6MXhEU3JLSHhrMUtTdVZWdVBCeTZtX2pEOVZrdHJFOXUzSnVJdmxwT01FMjVzeUtqN0hwLWlaUXNJTnJqa3hOWXJqSkRvTUdKdzVGNHFFRU0xaVkyZXMtOEtiYWxMcFpfajBVVi1DYmRndXFHSW9tMW5EOThzTjI2M1RMZDBmWGU1ek0wcndTSk04NDBxRkxuNG5fQm9KMzFVYjcwNVRqLWhDSVh1cDQxdHhRTVBzUk1ndW9lbmY5b1lRUGNXc3p5anJaU2ZLanVETjNudVgwQlAtb0puQXFPNHBpcHFuSDNHUDkxTl9wWW1fS21GZUJ6Qm05YXRzZVNsQmg4TlowakRUS2pmMWxVcWZDcjNhcVNob0ZQMVJnb0p6Zkc5eFo3UjRuTDFHZWRiN1EtY0pIbzBMWU13RjZhaXhuTm5iN0d1NTdsTDdGUkR3RmZuWUZuMFlTZzlsT01QYzJHd2pKemc1Y2dSdTBYdzRXZG1OVmVLNHhFbjdvWElCQ1RpZzVSUkZEd0JxX2hPNlZibzJrei1HaURtWDBtN2w2NFlZSlVobzB2RHFOWWctOUJtWU51R0plS2syVU9TcTFOemJmd1NNVGxuVEYxcS1SZVF4cEdXT2RkVHo1VWpNdVhubVZGdTRrbGI0SzFNSVNwbzdzLVHSAaIEQVVfeXFMUHJoT1Y4RnRqTktPcVFxM0hsY2s2OUxLc0d2RnBjNTB3R0NDT180LUNyejF4RFNyS0h4azFLU3VWVnVQQnk2bV9qRDlWa3RyRTl1M0p1SXZscE9NRTI1c3lLajdIcC1pWlFzSU5yamt4TllyakpEb01HSnc1RjRxRUVNMWlZMmVzLThLYmFsTHBaX2owVVYtQ2JkZ3VxR0lvbTFuRDk4c04yNjNUTGQwZlhlNXpNMHJ3U0pNODQwcUZMbjRuX0JvSjMxVWI3MDVUai1oQ0lYdXA0MXR4UU1Qc1JNZ3VvZW5mOW9ZUVBjV3N6eWpyWlNmS2p1RE4zbnVYMEJQLW9KbkFxTzRwaXBxbkgzR1A5MU5fcFltX0ttRmVCekJtOWF0c2VTbEJoOE5aMGpEVEtqZjFsVXFmQ3IzYXFTaG9GUDFSZ29KemZHOXhaN1I0bkwxR2VkYjdRLWNKSG8wTFlNd0Y2YWl4bk5uYjdHdTU3bEw3RlJEd0ZmbllGbjBZU2c5bE9NUGMyR3dqSnpnNWNnUnUwWHc0V2RtTlZlSzR4RW43b1hJQkNUaWc1UlJGRHdCcV9oTzZWYm8ya3otR2lEbVgwbTdsNjRZWUpVaG8wdkRxTllnLTlCbVlOdUdKZUtrMlVPU3ExTnpiZndTTVRsblRGMXEtUmVReHBHV09kZFR6NVVqTXVYbm1WRnU0a2xiNEsxTUlTcG83cy1R?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "1e5bbbe6405b",
+  "u": "dsurma",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-14",
+  "t": "Drugs reported in Dakshin Surma",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90RFdZZnBraE01SHYtMkNvTTJWUlN1Ym4xV2FkRWZXZ3NJMkF3UEFWZHZSWjVZc08xeGNtU2RzcUZRTWVtZ29ZU3JFM0o2T2ZWWXc?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "7d19cbcfb058",
+  "u": "golapganj",
+  "sev": 2,
+  "cat": "Robbery",
+  "d": "2026-12-14",
+  "t": "Robbery reported in Golapganj",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WcTFzekhuSjRVZ3F4VTczVmEwRFhLallNbWxyOUZwX3QwcWhUV2YyUlRFM3ZyT19feHJ2c0hNQ1paQzRvWE9fclZiV0xnWFBCb3g0?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "5e967d49e8a9",
+  "u": "dsurma",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-14",
+  "t": "Drugs reported in Dakshin Surma",
+  "src": "দৈনিক শ্যামল সিলেট",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SQXMwdjdBc0N2eHVUbjNFQ1VPN3gxNy1NNVZDeVZyaER5UXZYUHNDN2t2UFpNdk5IeWF2Y21jNlJNeW5jM21Kdmd0MUZRQU5HRkY0?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "d953302f6617",
+  "u": "ha_nabiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-14",
+  "t": "Assault reported in Nabiganj",
+  "src": "Dhaka Today",
+  "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KYzNTYXlKam1xSmE1ODZuQzhPZW9kRGRFSlI0SkFvRElFUUVEUzBvSnFRTlExZTNabEpjTGRmd0VzNEJjZTljOTFqZDBFenZJ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "244b06002357",
+  "u": "mo_kulaura",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-14",
+  "t": "Murder reported in Kulaura",
+  "src": "Moulvibazar Pratidin",
+  "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84aTAtU0ZheDFHdm9ZRnloNURXOVJUOGlpTDBDLUdVcmF3TmVLczlTbktYTWlhRzBUMXliTXNaTXpPbDlfc1lvbUtLSWF6WFYy?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "11443e49d49c",
+  "u": "mo_sreemangal",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-14",
+  "t": "Drugs reported in Sreemangal",
+  "src": "Patakurir Desh",
+  "l": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BODNUM2FPWUJpNktNdXNuVlMxQnVmY185Y3ctdWNwV0pGdTNGZ2lhSmJTYlBYS1dHQ3lqY0Y1ZFpWNWlSZGNj?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "ecd0f473cb4f",
+  "u": "mo_sreemangal",
+  "sev": 2,
+  "cat": "Robbery",
+  "d": "2026-12-14",
+  "t": "Robbery reported in Sreemangal",
+  "src": "New York Voice Bangla",
+  "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3pBNWtmZDFYWHZZN0ExTlFPUjNNeTVPZ0UzUDVhZ2I1ZGhkTjVSUWRmd1YyN1YtRm1XbHZ2YVNtdHdQYjBCRXkxSXNPd09sZXNITDJIZXB1aWVsMTI2SktmeDNwQlJaNVpDMk1mRUZQYUFJQ3hXX1V2d0E3UU9lcFAtUkVPUDgweDlPUGJUSXdaUWhiTzVtbVRsUmw0akdtZzA1b2RQVnlKc1liT3ppVEVvSEs5SE1J?oc=5",
   "status": "approved"
  },
  {
@@ -360,6 +448,17 @@
   "t": "Drugs reported in Bahubal",
   "src": "Dhaka Mail",
   "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uXzdlV3N1dmJMeVJ6VzAtTGZyME5jSHhIbThQTWhEVXJNZHVha3JvOV9VdjJvT0s2VmlRMDVHU1NFcEdsQ2FOQzRUYkNsV3VfT0E?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "8e4d2effe8a4",
+  "u": "ha_shaistaganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-12",
+  "t": "Murder reported in Shaistaganj",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OVDZGVG1PcVNOSXl5ZDdNOVJfTVp5ekxLLTFkYlJoZG5PdjJ5WTBNV0U3SWV1QVY2MVpEV3JWZURzeGJUOXFkRTc0Vnd2Q1JwS0pJ?oc=5",
   "status": "approved"
  },
  {
