@@ -1,5 +1,60 @@
 [
  {
+  "id": "44248600b58f",
+  "u": "ha_bahubal",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-16",
+  "t": "Assault reported in Bahubal",
+  "src": "Boishakhi Online",
+  "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WMHhrNE1DZW9qNGxGZV95bkJENlB3NG9EVm10UTVkZlg2YkNGdUp4VTZFRkZnNnFPcW11cTFjb3c0ck9MV21nVnEzM0xyMHdOcnd5TnJGd1p2Sk1t?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "a7367e379bb9",
+  "u": "ha_bahubal",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-16",
+  "t": "Assault reported in Bahubal",
+  "src": "Dhaka Today",
+  "l": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxOVWxvYWVHZlNnQnJKMnJTLXlYcmVJOU1tVXpXN0t1WldMeWZrQmFNeUVsNWxoU2ZSMFkxVFlCaHFfd0JxaDRtUm56T2pUSW9kVnJuUlZkYS1qWk92VDRSTW9qNjJWZEo2aE92d25iNzk4bEt5bUNIVktFSktHWk5oNldhdkVScHV5QnFVVml1WDdTMzhFcC1IUGRZZmhqOE9aeENoQm9sZ1B1emdVbEFqR3hJc2RVem54cEcwUEJsUjM4elBkYUtHdmcwMzJTTUNVOVdaRWVwaGZsSUxCX1ZJMDE4cTBqcjg2ai1Ta2ZSa05KRDhmNWNyMzVpcEpjZ2dsQmdxQnkxNTg4aDZYWkMxZjNvWmk0YUp3WU1DbnhQcVBTS0U2SkUtLUlVdy1HcXpzdmtiS21aWC1PODBoWlpsbU92Y281dS1ScUhuamw0MXJZNFdzbmxVRk1kM3dpcF9XY0ZXQ25zZDB1ckNHemNBYXNxUlVCQjJDRGZCN0JTZG1GWm91M01BajJOZ05TNWdFeEozRWx4dEItaUw0NDZZTzlybklZd1NuZ2VfenpSRF9jM1pyMEk3dlhpaEp5VThQM1BsNzc1cXh1aXlWZnYtOGdtOFdsN0pCb19ZZS1MRnNYck82ZEZyYkNCb1FEWlhfSUdJM1Y0QXlrVkFNRUJybHU2RVZwc2Y3Y1ExYnJneWZHQm5VNzNaRFZLMDhlUUR4Qk00RHlQZXFIbkN5ZHhDR3lQalFPclp3VGZjQkFoTFVjeHhmSmRGcUJrZ05TVEV2ZWZURlNxLXBQRkdiZzJtREsyMVNHdzdXWkNReQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "6a3c240bfcf7",
+  "u": "ha_bahubal",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-16",
+  "t": "Assault reported in Bahubal",
+  "src": "Jaijaidin",
+  "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HUFhXcDFhMXktWERBU0h0Tk02ZUgyQW5BdURITHJWcVlaakJySHVzSDBpNTJLaWM4bmNDR1djOGpwRFdXX1VjQjlZTGZEQms?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "88cb598dde1a",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-16",
+  "t": "Drugs reported in Madhabpur",
+  "src": "Dhaka Mail",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhZWVfc05fRFZBc3pZQkc3eGZlVlNFUHVsY2hTanU0QkFUZTlUYlZMLXJfT0xkUHdmLU1tc0N4RGxYSXd1bnU1eVEtY0w3TkxwdEE?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "9eacae6b8498",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-16",
+  "t": "Drugs reported in Chunarughat",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5TzNYZnRYdGdCTXpjN2o0TkNJQW9HYmNtZUF1X0FhOWtwb1lhOGN1b2l2R1YxVGNiV2VQLUNPTm5JZ1JOR2w3X2E1ZkxMLWJiQXc?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "ff44237ac1a0",
   "u": "beanibazar",
   "sev": 2,
@@ -140,6 +195,39 @@
   "t": "Assault reported in Sreemangal",
   "src": "The Business Standard",
   "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01aDBoZmFLZFk5d2NmZFdRbi1TTnZ5WVRFRzdmeWYtM1ZPTk1wUTd4dnlsSTlpanBqSjVIYkxMYWhpUW5EQkl5cEJtaXZEMENyWHBhQW9IdEtpWHA0dUpYZm56R3pRUDFqZjItUG93?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "512c285d2597",
+  "u": "gowainghat",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-15",
+  "t": "Drugs reported in Gowainghat",
+  "src": "বাংলাদেশের আলো",
+  "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BV0R0bllITGgwdmdCUjZuZ21rdTNFd3k2S0ExWmZrYlhWU1Z5OExaZ3dRQXloSTFObjFmT0xOaFU4akZTelpGNHc0YkM2d1dtWlp1NTFRR3k2REtBR1VaUFM0bmUxYzA?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "0562661c5e17",
+  "u": "su_jagannathpur",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-15",
+  "t": "Murder reported in Jagannathpur",
+  "src": "Daily Amar Sangbad",
+  "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42YUtJNmVkVTgxTlVKR3JMSnk3VTdyNllMako2T3VOZV9tWExzeENxX3IxWGlKSjktS1dwVHVITm9KT1h2c2tKS3loYU9hY2N5RDR3ckhwNHJnTzjSAWBBVV95cUxPYVdfT2dVZkdKZS1XSFNxbmNQYUxodFlqeUUyME1acDI4MnlQYXdtUEdtX1hSVmRERWdBazVhQUU5SjhuRlVuRVBqdzlMR0dBcTROME05a2JIRWdOOXdQRks?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "4b55f28c2e13",
+  "u": "su_jagannathpur",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-12-15",
+  "t": "Rape reported in Jagannathpur",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5clNKeDZXNFVINmhINnIzNHluM01yb1BqbjhqWnpRbmEtemRTU1Nrb1JFUTFkazZWTzltZ2ZwaUJZU0JEX0dZVEEzVzBlV0ZfX1BF?oc=5",
   "status": "approved"
  },
  {
