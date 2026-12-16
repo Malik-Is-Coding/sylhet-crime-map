@@ -55,6 +55,61 @@
   "status": "approved"
  },
  {
+  "id": "214c65b0d73c",
+  "u": "zakiganj",
+  "sev": 2,
+  "cat": "Smuggling",
+  "d": "2026-12-16",
+  "t": "Smuggling reported in Zakiganj",
+  "src": "দৈনিক সরেজমিন বার্তা",
+  "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoc0xyY2g2dDZyWXhaWUNPQkZqOVptYURPZ0VGeG1JenFBSjI5VlFqSXlxeC1sbk15UGJ2elZ2TkZxSDlTRU5PMUlLM1ozNkVRSlUzUS1WMGRMMUV6QmN3?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "5d26ca10bf62",
+  "u": "ha_nabiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-16",
+  "t": "Assault reported in Nabiganj",
+  "src": "Amar Desh",
+  "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RSzZSalZFOWt2dE9IQTZXaHNiWTNlYXR1ODhHSFhmTlRIc1dhcF9SNEdRSllSRXVsRDViU3JGenV2al9HblFocWV0emhrTjVCNHNFRUZUWjlremY5WVhoYnZCaFVWNVlJQzhOUml30gFzQVVfeXFMT1NycWNfUGhuNEd2V3dEMkdTVUlmOG82U1E3Nm5fQ1J5blpaNG9rMHMzMTVWbEFrRFRFS1dQdm1pUnhHRW1qNDhkemNyZUlSSmpGWmJoUkppVEIyWk1EZXBJVUhsQmVZVUd4cG8wdkdSRGIzaw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "f5add24d053d",
+  "u": "ha_bahubal",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-16",
+  "t": "Assault reported in Bahubal",
+  "src": "Daily Amar Sangbad",
+  "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nWV85d1dUcS11UUdoUnhHbXFVZnNEV0k0eHkzM3RlV2tmN3QwMVdfUjlNendVTWlnVGZVNVdIWUw4ckNaNGhlUmVhbjJvSnhPS1A5TWJCdVc4czTSAWBBVV95cUxQeVpUcS1ZQTJhZnJEX2ZwajExQW9DN0tNbFpiZkZMUVhkdFJ2UVJDMEFKdU1XTE5aNE9HZjBhZTVac1MySHlnSzVJLXhkTXVZY3pVZFYxeDUyTzRmOEI4c2Q?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "61a62364e16d",
+  "u": "ha_bahubal",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-16",
+  "t": "Assault reported in Bahubal",
+  "src": "Rajshahir Somoy",
+  "l": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5LeHFTSkNUVlRWNlhJQmEyeHZMWTM1bHFUUHZFMFpFcEtneldCbUV0dEh1WXZPb2dtWkhocjNPMDB1VVlmcS1J?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "9e93ccfaacf7",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-16",
+  "t": "Drugs reported in Madhabpur",
+  "src": "Dhaka Mail",
+  "l": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QVVM3ZXhGRzBETE1tTDVxSWhJTTQ0dlhtaDBTVGh2VzZLT2tDdDlvSzZLREUyckx4aVUzNnA4OFhlSzRkWWR4dk5Jdi0?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "ff44237ac1a0",
   "u": "beanibazar",
   "sev": 2,
@@ -228,6 +283,39 @@
   "t": "Rape reported in Jagannathpur",
   "src": "সিলেট ভয়েস",
   "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5clNKeDZXNFVINmhINnIzNHluM01yb1BqbjhqWnpRbmEtemRTU1Nrb1JFUTFkazZWTzltZ2ZwaUJZU0JEX0dZVEEzVzBlV0ZfX1BF?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "8c170d4e46e1",
+  "u": "zakiganj",
+  "sev": 2,
+  "cat": "Smuggling",
+  "d": "2026-12-15",
+  "t": "Smuggling reported in Zakiganj",
+  "src": "সকালের সময়",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PX0lmcEVvTUZESnpYMzN6dHR4SndwaklVYTF5dVBlQ2hBZjJ1UUJSdXRtY0FyYkRaX1pGa0d6RUpGWnQwRk5jdGNUTXcyUjZ5NHNF?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "2ad4ee77b370",
+  "u": "ha_bahubal",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-15",
+  "t": "Assault reported in Bahubal",
+  "src": "দৈনিক এদিন",
+  "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YS1lIeVlsZk5SSzZSY1ZNVUJmQnJxVzZncDBXZTBuMlFyQktkR19qRjFmZUJiQWgtZklCQmpsSWoySlZsLWRuOHdKMmV5Wldv?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "fa38e24cd4b2",
+  "u": "ha_bahubal",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-15",
+  "t": "Assault reported in Bahubal",
+  "src": "দৈনিক এদিন",
+  "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1PMzc1VE9EWXlKQWlwTEFxNzhtbUNMSDVac3ZqdmFLQ05OMllLQm9EWE03Mmc3YUlpYjNBdXU1SG9PWmVpNF9Ua2Q5Zw?oc=5",
   "status": "approved"
  },
  {
