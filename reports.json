@@ -110,6 +110,17 @@
   "status": "approved"
  },
  {
+  "id": "33391681ddd7",
+  "u": "ha_nabiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-16",
+  "t": "Assault reported in Nabiganj",
+  "src": "তালাশ বিডি",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUS0taeUhoSEtWUkxLRmVBUEFldGZyRmxUS0J5Vi1CNnFGZzgzZm1XODNNZEJSdkVOZ0RrY0JTTkNCaFcwc3ZZcjlxZGY2dllXQVlV?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "ff44237ac1a0",
   "u": "beanibazar",
   "sev": 2,
