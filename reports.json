@@ -55,6 +55,72 @@
   "status": "approved"
  },
  {
+  "id": "154431a8254d",
+  "u": "su_derai",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-17",
+  "t": "Assault reported in Derai",
+  "src": "Dhaka Mail",
+  "l": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAyV09WbGQwY0tTMThaZ09KMllXN0NsZ0kwZXJUQ2JuT0hWQU5GdVlTczRVLXk4NnNDTFBqUDdiWWJDc3FhamlzMEp1QTk?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "d443a35ae321",
+  "u": "su_derai",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-17",
+  "t": "Assault reported in Derai",
+  "src": "দৈনিক শ্যামল সিলেট",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84dlBnM2F4cFhiYVl1bEZxU25NZ3EtN3hTRjdsaUtIZks5REdWcFk5SkdfS2xDaWlLN3NEQURucndDSVg2b0FQYkNwQzBYbTRCT2FZ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "d1efeb151ea3",
+  "u": "mo_sreemangal",
+  "sev": 1,
+  "cat": "Theft",
+  "d": "2026-12-17",
+  "t": "Theft reported in Sreemangal",
+  "src": "New York Voice Bangla",
+  "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejZBSHQxSUo3ZE05ZlFTbjlWTFNRV3RGZ01CZ2ZoY3kyMUtQcW1SS3N5Tmo5amtPMnFUS0lISEp4eDdFYlVUNEY1YU1lMi1LaWcxQ3diM2VNZ1p4OTNxUzMwUzB5SE9kQ19EbGRjbW1vODFPV1JkTW8ySjhmX2xsRjZCd21BVHFOQ0NtMUc3eHN4VURPSnQ2SGxKbzdnSERtQjRLWnNJZ2k4X0tNdU5OM1QzanM?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "ed7af3f18b8b",
+  "u": "mo_sreemangal",
+  "sev": 1,
+  "cat": "Theft",
+  "d": "2026-12-17",
+  "t": "Theft reported in Sreemangal",
+  "src": "খোলা কাগজ অনলাইন",
+  "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3dTkzcTJmRlQyV2tHWEdPVU1CN3pXVUFzbkExWkdfcDlkaVpZWEV2OC01enJmTEI4TnF1WUJYNGVTQ0VIY3l0RWVzdw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "2ceb80b250cf",
+  "u": "mo_sreemangal",
+  "sev": 1,
+  "cat": "Theft",
+  "d": "2026-12-17",
+  "t": "Theft reported in Sreemangal",
+  "src": "তালাশ বিডি",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YNXo2eXFwa1JlTXE3aU9PbnRSUmFjeGFHRDZTaVc2T2R4N2psc0VhaTNVT1JkR1hLVUl2WkQtWFlwaENDTEZFRDJnZlA3cy1kblZZ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "bf1b00ac43bd",
+  "u": "mo_sreemangal",
+  "sev": 1,
+  "cat": "Theft",
+  "d": "2026-12-17",
+  "t": "Theft reported in Sreemangal",
+  "src": "বাংলাদেশ বুলেটিন",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5MkE1dmxFVndhRTRwSmtUX1JLS3FZRFdyNUdnaG15WC1aSmo5VktuR3Nnc3FDbW1haVNYd2ZkMzJBQlB6UDFLeEp5NF93STdjeUk4?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "44248600b58f",
   "u": "ha_bahubal",
   "sev": 2,
@@ -393,6 +459,17 @@
   "t": "Assault reported in Bahubal",
   "src": "দৈনিক এদিন",
   "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1PMzc1VE9EWXlKQWlwTEFxNzhtbUNMSDVac3ZqdmFLQ05OMllLQm9EWE03Mmc3YUlpYjNBdXU1SG9PWmVpNF9Ua2Q5Zw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "b47b699d662a",
+  "u": "mo_sreemangal",
+  "sev": 1,
+  "cat": "Theft",
+  "d": "2026-12-15",
+  "t": "Theft reported in Sreemangal",
+  "src": "red times",
+  "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xdzNUOEhYdDFGRHVYMHBPaTRLdWpTa2F3TmpmdUhUQnRxR2h0YWVIdklrVV80UnJYdFJOOUNVMk5lYzR2YkM4dzQwRnN4ZEt2eU5VZ2Z3bFJ1YWh1?oc=5",
   "status": "approved"
  },
  {
