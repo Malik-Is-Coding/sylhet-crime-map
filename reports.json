@@ -22,6 +22,39 @@
   "status": "approved"
  },
  {
+  "id": "546c276d1974",
+  "u": "mo_sreemangal",
+  "sev": 1,
+  "cat": "Theft",
+  "d": "2026-12-17",
+  "t": "Theft reported in Sreemangal",
+  "src": "Moulvibazar Pratidin",
+  "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkWk9PaGpGUDBKY0c1bFZtNHNBeUZFUzB2aUtENWl6Yi1ORFktQkRKWmJ4MF9yS2hRTnhxZk4tbC1McVdoQlJBZ3I4LWN2Z1dP?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "e8872cebb569",
+  "u": "mo_sreemangal",
+  "sev": 1,
+  "cat": "Theft",
+  "d": "2026-12-17",
+  "t": "Theft reported in Sreemangal",
+  "src": "newsg24",
+  "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTZlRkNVpHR1FneWdiODktaFZYdUdUek8xSWdHNzJDYU52RWI4WjQtam9TQUduRWcxQkFieGVLMjAxdk1LZWFFdjVQRDhnYjdYeE8tYV9zaTFHUDQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "599372f057fc",
+  "u": "mo_sreemangal",
+  "sev": 1,
+  "cat": "Theft",
+  "d": "2026-12-17",
+  "t": "Theft reported in Sreemangal",
+  "src": "Patakurir Desh",
+  "l": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB1aXhkdnk0aVF4cnJVVzgtTHBhaG1kTUM2SFhObTJ0ZklRdFBUcTFyX1JBRTZGVGIyZDY3RnRtbnR4bC1OeTRF?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "44248600b58f",
   "u": "ha_bahubal",
   "sev": 2,
