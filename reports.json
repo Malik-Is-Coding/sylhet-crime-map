@@ -121,6 +121,17 @@
   "status": "approved"
  },
  {
+  "id": "7f43c5184e68",
+  "u": "mo_sreemangal",
+  "sev": 1,
+  "cat": "Theft",
+  "d": "2026-12-17",
+  "t": "Theft reported in Sreemangal",
+  "src": "Ekushey Sangbad",
+  "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NaFg0UFVrd2czMXpVRmxzeTRmZ1ZiMDRuT1llQlN4T052aEo1cnBXdWxNS0g3Q1hiLTUxRnpDRFpRRmV1VmhBRmUtRWJOc0tna1pPS3cxYnVxV21hb2FN?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "44248600b58f",
   "u": "ha_bahubal",
   "sev": 2,
