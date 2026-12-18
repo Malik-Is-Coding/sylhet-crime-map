@@ -1,5 +1,16 @@
 [
  {
+  "id": "9eff2783b458",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-18",
+  "t": "Drugs reported in Madhabpur",
+  "src": "Dhaka Mail",
+  "l": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02d1BjRUZ4VXdGaGVWbllLRUN3MTZTcVpneWZKZmx3UVY0UV9Qd2lWTUdTVEd2djJoZG1EeWNzSWhER3JMSmsyRl9GSng?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "be15c76b4dd2",
   "u": "ha_bahubal",
   "sev": 2,
@@ -129,6 +140,28 @@
   "t": "Theft reported in Sreemangal",
   "src": "Ekushey Sangbad",
   "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NaFg0UFVrd2czMXpVRmxzeTRmZ1ZiMDRuT1llQlN4T052aEo1cnBXdWxNS0g3Q1hiLTUxRnpDRFpRRmV1VmhBRmUtRWJOc0tna1pPS3cxYnVxV21hb2FN?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "ca6b36b19abe",
+  "u": "kanaighat",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-17",
+  "t": "Assault reported in Kanaighat",
+  "src": "padmanews24.com",
+  "l": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxNaXdqSGZubk1UbU1qdzhBbDZvOUh0bXpXMFZDRllGdjZCTzQyS3BJcW5JbWh0VkRqMkpFZjJHbDg1SER0STJMLUp4N1kxQWhoUmRPQ1ItdExmcHpHam1RaEYwSTJ3T1M3ek4yNDJkX0NDdlhWZmh4cGJSN0p2TTB0Sld1b1hWdUpUS3J6OHBrYUNhNjgwdHZ4bm00ZXF2TjlWaGRxaGJmOHcyalE1N3V6ZEpGTFl4R1hVQVBTeEk1QXA0N2hJS21yVGppSHBaOW1hNEJOejhVbzEzRUY0Y1AxQVpzV2w0SVBPRkNiM1RFZXZkN0cxVDVRQ0FPS3hBWWRrR3h0cllZT2ROZUhLNW1kT05hTEFWMkp5bzVSWjM3c05Oa3ZDdTZvMy1xSG9wSGJYR1ZCNl9HRXJrN1ZHQktOMDNQXzdQUmNjZHlZSFZSXzU4RFhZbmRWMTZXY3pBY2Y2M2pHNm5scFVkVDIzalhHeUd4STVqQ19RUVRndWRHOGVJaUVhSmtDaGJkQkh4dVE2VU9rUWdFbzFhUTFjdHJ5UEF2RkNuTUZXSzI4T1NtNTNQaVlMZThfbFh2WGhadEZUWklfMnZ5eXVVMldodGQyNDUwZEJVaG13bEVGa1lPZU1RV1FucG9rcTBkUFRiSXpZazZfbDVsb3JLYWszS0JtdFRONDRpR0tqekFBYllRdXpxVmRpVFlacXlUZ0FoTlpVYTlIbXhYcHc3WWJfaWMwVXFyTUhkOUlOS3V3?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "1816bb2860de",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-17",
+  "t": "Drugs reported in Madhabpur",
+  "src": "Risingbd.com",
+  "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KQl9HMm9QNjdUa2JTb0k4d000SHJNVmJENnNLNUU5QVFaV2xHMmF5dG5kSzZGTGRjb2ZLZWRiYnJadF85RHo2Vi1uMlkwVjFDbEEzVy0xaFFkc2s?oc=5",
   "status": "approved"
  },
  {
