@@ -11,6 +11,61 @@
   "status": "approved"
  },
  {
+  "id": "7c6236981eaa",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-18",
+  "t": "Assault reported in Chunarughat",
+  "src": "Jaijaidin",
+  "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmVnZYSXM4cjN0MGFZOWlmc2VKNVB2VFRiSjhuc21qbDgzX1UtdDhTSVhQWEdjRlJva1Z1UmphMkdCQlYzWlFvVlQ5M2dJajg?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "c72d731894c4",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-18",
+  "t": "Assault reported in Chunarughat",
+  "src": "Daily Observer",
+  "l": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9faDI2TlczZGt0M0ZyUlVycXIwUTdUZGJwSGlQYl9zQmNYTFBoekRxNkxIV2VheGhlU3hIMG9EOHZBNkJkU2l0NlYwLU15Zw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "b53482163581",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-18",
+  "t": "Assault reported in Chunarughat",
+  "src": "Dhaka Today",
+  "l": "https://news.google.com/rss/articles/CBMimgdBVV95cUxPRHRpR0dNLUN1ZlU4c3U5cHR5SnJaVjlaV1dtMTA0YncxblJjZUdweTRkVk9zVnQzM2lFZ1c3NDI0NTFPSWoxVHJPdC1EbUFWZTFpMVRxQU5PWGs0WTl1WF9EZXp5aWlPMy0zR1ZfX1BjVkVOWEt6cXJnOUhiOXBiLUROeVZXQXhsY3dTSUFGc1B4NkJaekZQWmZRcHZIaDhSYlJJSWdNV1Y3RVpydHFvSXFmRnlkbFRQLWpDODBCeGFvQm5xRGlIVDVVNXdYWmJiT0x2YjBsc1BjbjFOdThmUmlkSnRpOTVidy1seE1WZmN2cEl6TV9oeEhCX1l3TEdXMUwzcVRZWndlUk9rRkNzUVpnUmVwMndxTTQ0YzFLTVl2TGxqUkxRNThMbkNCQTU4aFpTYVU5bVBhenNVLXVnQTd1bGtpbGxyRW9sdXNYMldpcExPU2k0RmlHRHBqekFXZHlCQlV1UmlkSkx0b090MjVfd1FvRklWb0wxNjFNYXIyYUE3ektENlRLNGNUUTJiVWEyYkp0Z09mSi1OT1FVRngwSmxCaVB0MzlYZnU0MnplcWlJWTN6Y3Y1UGFJdEdSbWVtRkpVSzRnWF9WMEFwa1Q1c1VoUkdRUWI1dklRbWNWMlZMRUZyLUdXZVBrOVVDMWRsbFVfbmlfemNzTTdFMWJvOXJOWmtpbTY2azlSTjkzOUdJTy1OZDZLOURfQ2hxaW5qX09GSHdWUlNaWm8ya1hqVkVTeTBBeFUzUVI0akRFamtxaFF2b25pWjlqX2NPVnVDeEZrdXhEOGM3VHd4Q2h1TEhmSWNncmlWX2lJcFJZbzFCVncwWVZMRVlObFBfSkdmNlA5WnczS2g2MFBfbFNmc3UxNnhOX1JoOGpha2taUFNlZ244bWVYYmZnTFpvVHpyblVMb0ZvVnkzdnBkb05BSTdXV1RHS0VWdld3aVVRc1J2cTM0c1pIb2NVc0JuTzZCczBHaUZsUTZuVlpaczg1eVhXRUpnYTVFV0NncmZqNEJVLTJoMG1JZ0Z4QkxCbkVUR0FXclR3NWNvaEhvVFl5Q2RzWlY4NGQ5ak85ZnU5WFZjbHlqb0IyOWZrUjVPVXZqa2dfSzQ4RDFUVTEzUGwtNmRJQXh0VXZZQmIwc2tiOV9QOWtKTGVOdm9vcDVkQS1vNy1WRWc4djJQNXZHQ2JHS29qa0RLWFRzSUJRbHBXQlF2Q2dncVlR?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "38f12aa7ea80",
+  "u": "mo_kamalganj",
+  "sev": 1,
+  "cat": "Theft",
+  "d": "2026-12-18",
+  "t": "Theft reported in Kamalganj",
+  "src": "Daily Jalalabad",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JbFQ3dVBBUk5LZjdNbDFoZDFxVFRLTDZmWlFFU3RuUVNaY1lsd3RCaThFam5FSmljeWFvaHM5OE5pU1ZJZmJDSTBlMWNoNU82bU5fag?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "442ecfcff29a",
+  "u": "mo_kamalganj",
+  "sev": 1,
+  "cat": "Theft",
+  "d": "2026-12-18",
+  "t": "Theft reported in Kamalganj",
+  "src": "দৈনিক ইনকিলাব",
+  "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IVUJZLXRZTzNCcURxVTRwc2RzNnZxc2hkZjEwVVZRQ0MzYWozcHpvX1ZKclZhQXhNOEFDZEdjYW11aXl2eTQ5aExnOTdEalYwMncySDdidWstTkE?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "be15c76b4dd2",
   "u": "ha_bahubal",
   "sev": 2,
