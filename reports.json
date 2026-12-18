@@ -66,6 +66,39 @@
   "status": "approved"
  },
  {
+  "id": "3431467c59c2",
+  "u": "su_derai",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-18",
+  "t": "Assault reported in Derai",
+  "src": "Daily Jalalabad",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qUG13TUI2TlI0U0NHRC1pRTZYdDV3WFhLMTVPelRqcHdqX0dtV3VCMU1FUVZ1d2M4Vjd5TWJjX3pkYllYbnZ4NkFVTXQtY21DMmtGcA?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "6f8730f84631",
+  "u": "ha_lakhai",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-18",
+  "t": "Murder reported in Lakhai",
+  "src": "dailycountrytodaybd.com",
+  "l": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTUhkN3Z4OFNVLW5pTXktY1Q3cUhnTmlkU2g0RXFSbGg1eFhLWjZES1ZYN3gyVmRHTFV3cmQ5QTFUZ3p2MlJ3b0VZcGkyRGN0TTVQeS1xRVNJbmp1TzFyQU5GLXBxUWEzaGVXSVg5ZjRWeURvTmJVRnNzVV83REhKREpwVF9POS1NbkhPMmxhcTlsTHFwUFd5S0pnb3dZbmxEUExsR2VlbEw4RDZSVWVhelZlN0t0dw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "211f03cab0f5",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-18",
+  "t": "Assault reported in Chunarughat",
+  "src": "Dhaka Today",
+  "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FRWVxa3lvTzJueWpncVI3MTRrZGJJRFNWQmhacWMyckVBQ1hvY3NLUWM3am1OalBtMnJUamlKc2lDUXJJcTBhRGgtbzBwTWJi?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "be15c76b4dd2",
   "u": "ha_bahubal",
   "sev": 2,
