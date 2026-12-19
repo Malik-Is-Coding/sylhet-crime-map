@@ -1,5 +1,16 @@
 [
  {
+  "id": "307a38503f37",
+  "u": "ha_nabiganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-19",
+  "t": "Murder reported in Nabiganj",
+  "src": "Protidiner Sangbad",
+  "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MRFZVUXdRRzByQ19qR0U3SFR2RFE1UmVvby12bHFLXzFtbXJmWHFpSlh0Y0pYQm81UmRXMW9QclExUEhGby02Y2ZwODZTalE4YW1EVWNVWFVFeWVjVHc2WVJHaUs?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "9eff2783b458",
   "u": "ha_madhabpur",
   "sev": 2,
@@ -96,6 +107,17 @@
   "t": "Assault reported in Chunarughat",
   "src": "Dhaka Today",
   "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FRWVxa3lvTzJueWpncVI3MTRrZGJJRFNWQmhacWMyckVBQ1hvY3NLUWM3am1OalBtMnJUamlKc2lDUXJJcTBhRGgtbzBwTWJi?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "5efa4e7d8854",
+  "u": "ha_bahubal",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-18",
+  "t": "Assault reported in Bahubal",
+  "src": "Habiganj ExPress |",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QUVdTZm9jTVdNY0tIRFpaWVMtaGhvOE1RSzRqX1NBbkpUeWluUjZtRDB0bU95RmZnS0MtMk1qSFZnTDBteklzOTFnYUlOU25ycmNN?oc=5",
   "status": "approved"
  },
  {
