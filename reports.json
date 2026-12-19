@@ -121,6 +121,39 @@
   "status": "approved"
  },
  {
+  "id": "0b7a21bb990e",
+  "u": "gowainghat",
+  "sev": 3,
+  "cat": "Arson",
+  "d": "2026-12-19",
+  "t": "Arson reported in Gowainghat",
+  "src": "Dhaka Protidin",
+  "l": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQZ2o1dk5lYUdkR3l6b2hwc0JIa29qRXNlQ2FmNm1TRVdjT2ZaZmdqaURXSWtyN3hFM280alotYlliWUk0RFZkbmNaRmV0T0Rhc0M3SHdGU0JvOG5tcEpNTDYxdFRQd2NyNGFFdEtEaE9JdEVUZHlGZ1hIY09yaHRXc2NFR0pvTzJ4ZHFCbmRMQVZPSHNpbXM5Z0dlV01vSmJkdVBtVzdFMmRnTFNDQUZLbGoycjhfdnhuSVpNTVZDX0xXUDZuZVhmN0RwNTBlOUlnUzlObmhXdWJGTUtTM2h5Rm1oODFMVFhvZGQxS0hqRXhrMzZXTWFDVTlUSWlSSmozNElmRjZIbkZ4S3NlU2JNZnVTUUQxcDRvWWkzTmsyRGF3Sm9hdXJaVms2MXduVmw3ZmpFR2JiX2xWMk5wb29Yenk3bC1tOVk?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "da34fa6fcbcd",
+  "u": "ha_nabiganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-19",
+  "t": "Murder reported in Nabiganj",
+  "src": "Daily Jalalabad",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VVlpLbXJpSFhrVHBMRjlMZF9JSzVrUG1ySUk1aGRkdEExZ3oyTXVjb1JNa20zQXdaUnJ5MHdVZGJ2SVRHMWRQOERob1EzbEo4c2NVYg?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "ad5f547ba385",
+  "u": "mo_sreemangal",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-19",
+  "t": "Murder reported in Sreemangal",
+  "src": "Daily Jalalabad",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QNGMyTUtWb0xUazVMck1idTRzUjRZajhNclhqNnNlSHdIa1JORUpzYVkxVEFxY0YzR0hhdlM0WGdzbHJ2VUJIS3BtY0U4QVVfTUdicA?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "9eff2783b458",
   "u": "ha_madhabpur",
   "sev": 2,
