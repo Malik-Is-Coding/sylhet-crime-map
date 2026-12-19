@@ -154,6 +154,17 @@
   "status": "approved"
  },
  {
+  "id": "995b54c2e41b",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-19",
+  "t": "Drugs reported in Madhabpur",
+  "src": "dailysakalbela.com",
+  "l": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcUNLbW9UWXFnY1M5YjJaNkJUVkdoTDc2THFhV1J1ZkZBNHBTMzZYNHlTV2hkbmE3eXhQa2xaZlZ1M0VMZkpPeU5rbzdKMUU4aVhKeUFrQW16cWM4elRwT0dyN1ZaZXJScEh3dGtfYk9BVXRDMDJ1LWlSUmVBNGdVc3NJVnlHOEVHLU44bXBfWHdTalE?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "9eff2783b458",
   "u": "ha_madhabpur",
   "sev": 2,
