@@ -11,6 +11,116 @@
   "status": "approved"
  },
  {
+  "id": "b58cb3c06d9b",
+  "u": "su_jamalganj",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-19",
+  "t": "Drugs reported in Jamalganj",
+  "src": "দৈনিক শ্যামল সিলেট",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02c1p5YzdzbDVfRk5KT2NGODFJT19Za0k2bFRsLVRtTVJMZ0FlSnYwMFNoRmZ2bFZpWHkxdmxOS2h5OUVqZmxzTmtEOTNTWGRrWDRr?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "78cb13e4e7ae",
+  "u": "mo_sreemangal",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-19",
+  "t": "Murder reported in Sreemangal",
+  "src": "NewsNow24",
+  "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFNVgyR1RBdE9yZ0dkWWI5T282N2VMbFlkVW96LWQ0M3J5VWk0YkZRSEJSTHZQNEM5VjZZRDdHMFhwSEUxeDhVN0w2ampQSncy?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "c086929a61d6",
+  "u": "su_chhatak",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-19",
+  "t": "Murder reported in Chhatak",
+  "src": "অনাবিল সংবাদ",
+  "l": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFA5TF9KVEwtcUdPbHNMeU01Wm8wZ1dZUDFQQ3I4Z0RKVUljempNek1nMDRqTzZUS3ZiOEx4LXRyNXY?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "1e5bf06f087f",
+  "u": "su_chhatak",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-19",
+  "t": "Murder reported in Chhatak",
+  "src": "AmaderShomoy.com",
+  "l": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPcUJNZC02aVR4TnBFY05jM1RRSGkwT04xNGNqOTJNWkRrY2Fmb2k3eEdRbmtjSVJndnlCY2s2OUY4SFh0TjNNZ0x4eC0xVzFGSDFEUTJERnFKaDlZLW80MlhhdjR3NHo0dHNZMEZERGEzamtNSllyb29FS0U4dzFpcWw5Q3drSEFhUUFmalFRbEduVXpBaF96TXBjSDJWV3FUVlBtSU43bjJoeG42VHQ4dF9Qb2tTLVpiRDN5OHc3UFRMYTd6ajhsWnBXQTdCb1hrV05pODRxeTJWVnE4LUphbXBySE9fWHVGU3lKOVUzVDQwVlZYcVA4V282cFZnb2lzaWZ4Uk1VX0RNNUpxVVhGcURWSHNHb1kxYkliZlJhNVgzUUk0MmxMc1haV3hfU28xcmloMUViaUdnbnA4RGp1UGNhU2dIZGtyTHFBQWROTFl0QWtxUmZrRDNWR3ViaThZQmc?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "f8ca8161b8ab",
+  "u": "su_chhatak",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-19",
+  "t": "Murder reported in Chhatak",
+  "src": "AmaderShomoy.com",
+  "l": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YV0pkaXl6clRPVXpKYkdwNW9ZbGx5N1VEaWwtUGFVeC1MQVR0VEwwMFpOY3BxaF80WFVvTm1rM3pGajVZTDdhUDhEcTF2MWUyR1Y4UU9KdWMwbkxiejRwWA?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "5323da36f5c2",
+  "u": "ha_nabiganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-19",
+  "t": "Murder reported in Nabiganj",
+  "src": "দৈনিক দেশেরপত্র",
+  "l": "https://news.google.com/rss/articles/CBMitwRBVV95cUxOQmVfUllqcXY0cDVnOEFjVlBibDFlZ2JKcWtHWnk0T1FGTFhNUkNNOUotWlRBelB2bG5PZkdOR09GSWtkZWFCTXN6WWtGWjltM2QtNmxjTy1jZFpPcHUyNlZ0ZFhwYWh4RUE5Q25JZkNYQlVrcW1OUUtoYVNwWTBNNFJaZFVsRS1ZZ0tYV3JfZmc5TnNwWlN2UkVmTW5nV3lTOFIyaGRyc1d0WGR5blBRNjhVS1hsdS1oRmh3NEVHVlVZNVI3TWUtRzliS3RheVlIdHk4T0tnTlNHLWJHdHMxWC01QmZkR25sdE5jbHlxaGIycWZRUkl6RUUtTWZTZEtLZjBJNmZRMmFibzEzZHV0MXFqYWN2eGNkSnZOODcydFhrZWNyd0tacUk5dHVzUDVjY0ZrVk92R0NYMlIza29Zbmx4N1lReFpaSmtqaTk0TDhmdkt2SEpjNURPUmVrdDZ3YURLeEg0ajFFRUlnQTFLM1g3Z010RE1ubFRrOXp6aEpyM2RnbXBNTnNmSEFndklpenFONGxLY2w1TFk1cUdJdzRsYUV6RzFNanlpSXVSWnJBTm5UdW9QR0JlYmNwVFV4bnQzcktua1A1RnRNNHJSYUNCc1h4ZVNyLVRsUThxcFA3MF9tSkJTTnh1SHVzSW5xUGUzNEcwZTRxMTZ3Y05zQUxXX3ZnZGxRYzU2eWx2MWJ5bkhjTTFqWG9HVU5LOV9pY2poTG16YW5haC01ZldVNllVNjE3eG8?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "d400dea84a1d",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-19",
+  "t": "Drugs reported in Chunarughat",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DZ242RWVQTWZCNU5LX3BqQ1RHSi1Oc2Y1YlRxVVdSdzZBcUIyVXVGM3M4SGoxSUZKN0JMd0VJV2EtZjd2Uy1JLVdfQzRSRlNRSlE?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "4970c623163d",
+  "u": "mo_sreemangal",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-19",
+  "t": "Murder reported in Sreemangal",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvYjBsUDdYZU4zUkI1a3F6TTVBTXJmVExDNHRsZlRqMkF6V0g5UWFHMjVybXhQWGFzRFU2SHFUZ3JGdjlKcWVsOEpySE03cWNGZVE?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "30e54107eba8",
+  "u": "mo_sreemangal",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-19",
+  "t": "Murder reported in Sreemangal",
+  "src": "Daily Tritiya Matra",
+  "l": "https://news.google.com/rss/articles/CBMi6gZBVV95cUxQbjVZdFVxbl9OeFJROGxiYVhjdDR6TnNjcGdlSE56SnZzMXIyNUd2ZURwbi1DZ2kwWV9WejdKN3lfM21wQ0xMMnJhZ010SlIwb2R2dndXZzhQYWtIZy1wdlpjTFZxanJYZ1FpLW1rbWlKdktveTA0R0NWcWpEQUVrYVF0eDlrQUhnNlA5MERaQ25QRFBjdUNCbnJzc0FISDFVVEdpSUNycl9CVHpIblNlT3k0b2tfdjZNdVRncElxeVd5WjV0UHBoRnBNRURBdnNKUjhDZTR6eXdPUUJ2VFNsM19BUFVsLTlDNW5tMnNYbE92c3JFeEVEZkN2b2Ruc2FPeUU2Nnhod1NLLUlnVmRySWFRLUtseEZwaGNhR3Uyc1ZqdlZRQW5rZWJIbzNVVnVQZ0p0Wlk0aUtraHVIcWFkbnNGUE5FM1h2YTVIRUlwaDl2bkowRG1OeENyYUUxN1EzSlhpTXFzSnhvbVRlT2Z6SVpfRlJXRXhtaUdsaHFReERjSzdfR0F4Z25QWkNZa2FNeXprZkFGMzFwcDkxeG9raUNhTklTTE1JVjNvZTBZSFQtV3B0czU4b1BkOU1hVmctV2NMNEZMS2E2RXBkaUpSVVMzMkYzNWt3WXVnN3hKcEpOV3g4dURzN0FsYU93Y043VDh2aW9UVTFvT0lUT01HaXdOMmtKaDBGS3ZkcHd1R2h4VF9RZGhVaEhRQ3hVRTBWNGtUaUhXaWtyR25sSWhvOWJ5SWcwMlo2QlN1RnZfNmFhd21ReWxELThiWjdNRnJlVm90S3IzejctNXYwQzlsNEVzLXZOLVd5eFdwenRSWHZFTGhWa3Y3OGRfZVFYaDV2WnJtTjRMbGloR1JaTFNRYUVtWlVCeE41aGJVbndDQ1J4RE1MZ1MzeHZoZ3ZYNEtwaE1QcnFqWkVtdFI2alZ5STUxaU1MZ1VrMldsVWJqMFFHclNqcTJwdWUxVS1fSUVIeDhVOFA2cFlfaEtPXzlEbnV0QXJpV3lUeU41LVlmVmF5bGpnanE1RmRhb3VmbU92VWEzLVFDVmxUWV9fallzYkxvUGI3WVRsbDliM3J3NXhUZ2JRNnpyQ21CQnpGTVYxeHB6aXVmUTRWSEFKQjlUR2Y5dmJlU0duQUxlcnZ3Q3ZaUmJERXVtY2JR?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "b090ace2fda2",
+  "u": "mo_kamalganj",
+  "sev": 1,
+  "cat": "Theft",
+  "d": "2026-12-19",
+  "t": "Theft reported in Kamalganj",
+  "src": "Patakurir Desh",
+  "l": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBLWGR0TWJJWnRPeTBkZ3pUY3d4OTFkWTdvdUs3SUMtb3BNdTE0R2dPVHp5cjdkQ1BsV3FoeWZQd05mUXFWX0tV?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "9eff2783b458",
   "u": "ha_madhabpur",
   "sev": 2,
@@ -118,6 +228,17 @@
   "t": "Assault reported in Bahubal",
   "src": "Habiganj ExPress |",
   "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QUVdTZm9jTVdNY0tIRFpaWVMtaGhvOE1RSzRqX1NBbkpUeWluUjZtRDB0bU95RmZnS0MtMk1qSFZnTDBteklzOTFnYUlOU25ycmNN?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "92c2658d78e2",
+  "u": "gowainghat",
+  "sev": 3,
+  "cat": "Arson",
+  "d": "2026-12-18",
+  "t": "Arson reported in Gowainghat",
+  "src": "সকালের সময়",
+  "l": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vNjRYXy0yRlgybTRKMEdqLTk2Z0U4ekJBTWZIcEt2UHAzLTRvS29QUlJQczRKYkZPS3dNc3NHd0c5RWJMM01zVHJmVzVzMW5ZTFpVaWpTb2U?oc=5",
   "status": "approved"
  },
  {
@@ -272,6 +393,28 @@
   "t": "Drugs reported in Madhabpur",
   "src": "Risingbd.com",
   "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KQl9HMm9QNjdUa2JTb0k4d000SHJNVmJENnNLNUU5QVFaV2xHMmF5dG5kSzZGTGRjb2ZLZWRiYnJadF85RHo2Vi1uMlkwVjFDbEEzVy0xaFFkc2s?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "0e7f1dfb5ae2",
+  "u": "ha_nabiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-17",
+  "t": "Assault reported in Nabiganj",
+  "src": "বাংলার আলো নিউজ",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvMXJwdkZnM3daV3dHVk1UcmVGcWpFeUlvSWxQZ0lLWU9jMlNaZGJiWlNXeDVPWjk3NGlqcVlJdDVmU3ZwME5VSWZrTXlrQk9XVmlpRg?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "6b9a92d33d90",
+  "u": "ha_bahubal",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-17",
+  "t": "Assault reported in Bahubal",
+  "src": "Protidiner Sangbad",
+  "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Za3N5RFVMUnNEdmVjbFQyX0Fmdkl5OUFIV01zRlROZU4wQ29odXhLWl8tZDVueVQxYnREbHlRX1NERHhoNm9DbTRFNDQ3QjNRbmV0c2l5MzJ0MHJiV0xwcEtXMmU?oc=5",
   "status": "approved"
  },
  {
