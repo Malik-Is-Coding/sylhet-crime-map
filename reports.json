@@ -11,6 +11,17 @@
   "status": "approved"
  },
  {
+  "id": "6462c4e281f8",
+  "u": "balaganj",
+  "sev": 1,
+  "cat": "Theft",
+  "d": "2026-12-20",
+  "t": "Theft reported in Balaganj",
+  "src": "সিলেট প্রতিদিন ২৪",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTQTBWcEV1Z2xINFhTcjBlWHJ5RDJXcy1sbzRHTnlWRHFoU09oX0RKcy1HYVpOS1dyd2JkZFFIYzRxcFlGd3FqeUNaeUFlbnB2YWVj?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "307a38503f37",
   "u": "ha_nabiganj",
   "sev": 4,
