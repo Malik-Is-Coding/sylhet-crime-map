@@ -22,6 +22,17 @@
   "status": "approved"
  },
  {
+  "id": "6a82e8e1ffbc",
+  "u": "mo_sreemangal",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-20",
+  "t": "Murder reported in Sreemangal",
+  "src": "newsg24",
+  "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RbkhRUy1RUkdiNkgySm5aOHQycnJrYVNndmVMckJjc2pKbWtLcEM1YUxTNUF1QWdCN1pIbl8wNVFPYUVXeHdpRXB0VTNrSjNqbGgxNUlUV2JiSDQ?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "307a38503f37",
   "u": "ha_nabiganj",
   "sev": 4,
