@@ -1,5 +1,38 @@
 [
  {
+  "id": "106f3ab56df8",
+  "u": "ha_shaistaganj",
+  "sev": 2,
+  "cat": "Robbery",
+  "d": "2026-12-21",
+  "t": "Robbery reported in Shaistaganj",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPWkE5RmNQUHRtNWFkbkdySnBBVmRrT2MycTgtM0F4QU1RTEF3UldTYUlpZV9EWW41aFFvMzFJSkFnUEg2dHIyTUZ3ZGdBdzVCNVE?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "28270f60e893",
+  "u": "ha_nabiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-21",
+  "t": "Assault reported in Nabiganj",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TSXdNU0xBSWtZeTBtQkF5eUE1MC1RRTFwNXNkQ3I5cTVhRXRYSWtNeU50RklTN3pQQzNjZHU5cktYYmlYbnVKVlN0NnU4clpKd2c?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "871ed5501371",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-21",
+  "t": "Drugs reported in Chunarughat",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1md29ZQ21PcG5VU09wY1NUWG9uNXFMTFF3bWVWaktPclRoWXZZT2hyRi1weWU4eC1uMHE4dmhBTXE1Z1Z3Umc1blo4cFkycUZManc?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "6df8b34bd94f",
   "u": "ha_chunarughat",
   "sev": 2,
@@ -30,6 +63,28 @@
   "t": "Murder reported in Sreemangal",
   "src": "newsg24",
   "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RbkhRUy1RUkdiNkgySm5aOHQycnJrYVNndmVMckJjc2pKbWtLcEM1YUxTNUF1QWdCN1pIbl8wNVFPYUVXeHdpRXB0VTNrSjNqbGgxNUlUV2JiSDQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "e6a92426905e",
+  "u": "ha_nabiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-20",
+  "t": "Assault reported in Nabiganj",
+  "src": "Dinajpur TV",
+  "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CODJmblFEQWxndkYzc3J4ZkZOWXpzRlV2TWZDb3dUSUVpUmJfUjRkS0J5M2x6U2lnMDlOcGpMOVpRNm5KQlRYZkFGT05LaFE?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "dc58b9e23b5e",
+  "u": "mo_kulaura",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-20",
+  "t": "Drugs reported in Kulaura",
+  "src": "dailysakalbela.com",
+  "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYkc4ZC16bGdqVjlIRS12eUtxalk5MjI1blc5SktqZXAwbFlCVWV4Zk5JLXlQcXZPVzJWZ2VWWjBLbFNQcDJkZFJNUzhRZlZ3dnFUUVJrNFFzWFhCOWE3ZE5mNnBPZm1iVG0tdzZGUHM5MWdHamhPTWpOblZzV1BpVzB5MlB0ZkY2TFE?oc=5",
   "status": "approved"
  },
  {
