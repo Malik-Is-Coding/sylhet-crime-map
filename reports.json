@@ -33,6 +33,39 @@
   "status": "approved"
  },
  {
+  "id": "c3998f3ef495",
+  "u": "su_derai",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-21",
+  "t": "Drugs reported in Derai",
+  "src": "দৈনিক শ্যামল সিলেট",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNMFJIN1dzd0hMakRLSzlhVGFHZ2ZMLUpaVnFhejhXYVlmX1BVWnVQUnJKbjdoTDduaUtWRE1WMEpYU29rRFhUdV85M1VPcmVfYWZN?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "06b23e0e6c09",
+  "u": "su_derai",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-21",
+  "t": "Drugs reported in Derai",
+  "src": "তালাশ বিডি",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mOXh2b014YU11V3k3c1RvbGd4ZkpuOUg1ajM2LUY2NW1abzIzeWsxX1REU0lsbUU4cmNGOXhFZ1dIQXdwSTB1NllrMmljSm90b3ZoNg?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "a5dd72b7d3df",
+  "u": "ha_nabiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-21",
+  "t": "Assault reported in Nabiganj",
+  "src": "দৈনিক শ্যামল সিলেট",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oSVZzNDZEUm5jTmJ5US1UTVR0SEdvcTZveTJ6eEJmRlJmSTU4MDFLUTBxXzJyZU1udWdDRmpadURjU0hlSjduNTFLOE1zbmJpcFlV?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "6df8b34bd94f",
   "u": "ha_chunarughat",
   "sev": 2,
