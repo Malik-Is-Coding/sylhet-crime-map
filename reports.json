@@ -66,6 +66,28 @@
   "status": "approved"
  },
  {
+  "id": "78449927b6b6",
+  "u": "ha_shaistaganj",
+  "sev": 2,
+  "cat": "Robbery",
+  "d": "2026-12-21",
+  "t": "Robbery reported in Shaistaganj",
+  "src": "red times",
+  "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVWXh2UVFWc0Jycm5PTHBRTzdod1BMUUNpbEU4ZG1qMGl3M2ZyUVhBeVNscUJiQW1tbHA1Q3hNVXJIUThVTUoyNm9iTUZqbVBaNFk0SW9BVnBoblhl?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "48f2eed10753",
+  "u": "ha_baniachong",
+  "sev": 3,
+  "cat": "Arson",
+  "d": "2026-12-21",
+  "t": "Arson reported in Baniachong",
+  "src": "Dhaka Mail",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uT2tvWW1kbHc1eEZCTm4yVXZRWjkyc2R6dHphZ1QzX3NOR19XOUNfN1dkdWFfX2N3MUNXZFVKR0F4Q1RySjdrTXBpRWxFemtiNmc?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "6df8b34bd94f",
   "u": "ha_chunarughat",
   "sev": 2,
