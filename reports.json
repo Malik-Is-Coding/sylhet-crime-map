@@ -165,6 +165,28 @@
   "status": "approved"
  },
  {
+  "id": "4fd241af35dd",
+  "u": "ha_nabiganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-22",
+  "t": "Murder reported in Nabiganj",
+  "src": "AmaderShomoy.com",
+  "l": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOV3ZYTUtBV2RjRXY5Qlp2ZWhjcHMyb0J4VVZwZU4zX1V0UnhJWmFGUHpaRnZxSWZmUE1EdHlXaHZHa1FrVU16MUQ2ckRucDlNQ3JtNW9CR0VvOGoxVk9XeE82eXpmdklmWFNEZU5Md3dCSk15Z0NHOHJVV3FjUkV1bmgtenhuS3N6RWFxR1g5Ml9BQzBiSnZaOTNvTjZYUWw2YU40bUNSTVJBb3F4QTNyMkZUNDJYM0dXM3FIblh0SGd2bFFlZkVhQXNkb1l1ZDZyaGxfUFB5VWt1QkJRcjJyclBmVkQwV2Zyb3FMRnVTczdBWXdaamhDemZuNDBfYVl1LWkzc3JxVkRVRm9aMkVHdjR2YXl1N1hnTUJOYzAzc3Y3SDBRNlItczIxcUYzSnh6OWpsLW83SVlvekxMS1NVZnUtd2hSU0R1aTNNYVVjX2lWWVBFNEhqdFM5Z0dEeThvYXc?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "0ed4720d61ba",
+  "u": "ha_lakhai",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-12-22",
+  "t": "Rape reported in Lakhai",
+  "src": "দৈনিক দেশেরপত্র",
+  "l": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQRWJ5TW5XOHhtdTBxZ1JCaVJjSDFWT2JLUnpCUjN4bHpJZE5ZSkVLX1FGZDhGTGs1VG9UTlRySmh1NWFibWliY3IxUUpFdjdIZ3hxQTFUa0l2bFBZLVAybWpkT0daZFN1Smw4NXQyaVZWVVFRMG1JX3RaQW1VY2UzWkJVVzlmOWk5aUtzN3MwX2pES0l2WjlsVUZHMmFoQVdjUGRjQXpRZzRuY2JxUFVRRkM4YzNuUlRRWXRodnk5WTJxYkZsSTNwZ0lRd09Uc3N5Mk5DT05aTHBPN2pCeXhFRDUtSWhfNjFqNkJURjZGQmM2YnVYTFZwd3hLLWlBMW5nbmhNTmNXUEdUanJuVkE3aWE4WGYzOEQyN2twMV9XX2luLTZtMHdsaWxFeXdHTktPdEQ3U3ozdXdUZXE1WS1FUlQyTzJNWGstblZ2UEpaZ0s5NEFiZjFlMC1DRjRmanNvLXhKWUtxeWhMODJFWVRSeTlXZWcxZTRWZlNULVZVWURUa1gxcDFVNUJpT0o0dHBSYTJtTUZJd2dTaHA0OFp3UzR3?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "106f3ab56df8",
   "u": "ha_shaistaganj",
   "sev": 2,
@@ -286,6 +308,17 @@
   "status": "approved"
  },
  {
+  "id": "99fd8cef8afd",
+  "u": "ha_nabiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-21",
+  "t": "Assault reported in Nabiganj",
+  "src": "বাংলার আলো নিউজ",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HWTgtQXUzbk5qMEdWSWVIWFlwalRXdlFuM1VFd1BUenZmWnlJazVOQVNUMGk2TnRINHljejY0dTZ4WUVXNGRMdmQyRUtTMVpMM1Vmcw?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "6df8b34bd94f",
   "u": "ha_chunarughat",
   "sev": 2,
@@ -338,6 +371,17 @@
   "t": "Drugs reported in Kulaura",
   "src": "dailysakalbela.com",
   "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYkc4ZC16bGdqVjlIRS12eUtxalk5MjI1blc5SktqZXAwbFlCVWV4Zk5JLXlQcXZPVzJWZ2VWWjBLbFNQcDJkZFJNUzhRZlZ3dnFUUVJrNFFzWFhCOWE3ZE5mNnBPZm1iVG0tdzZGUHM5MWdHamhPTWpOblZzV1BpVzB5MlB0ZkY2TFE?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "d9117c7e4d0e",
+  "u": "mo_sreemangal",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-20",
+  "t": "Murder reported in Sreemangal",
+  "src": "newsg24",
+  "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52U09tcWtLam0tTjVCVG8wbXd5Nk9YUjNNdDNIM3d0OFplNUV6alJFWEFQTlI2VjRFR2RqVEVvOFdQNVpSVFlmelVoc0JYMVhFMklLMnRnNmRXSFRE?oc=5",
   "status": "approved"
  },
  {
