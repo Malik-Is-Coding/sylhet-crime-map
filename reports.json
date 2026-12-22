@@ -22,6 +22,149 @@
   "status": "approved"
  },
  {
+  "id": "bc2352c0aff0",
+  "u": "mo_kulaura",
+  "sev": 2,
+  "cat": "Robbery",
+  "d": "2026-12-22",
+  "t": "Robbery reported in Kulaura",
+  "src": "Moulvibazar Pratidin",
+  "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TYXlpcDdWUkRTS3U0Qlo0N2lFdUdYenJNaE9OcEVYNlJBSzdLY1ctbW82ci1VYUpEbFN4X3lpUUtxSDdMSElTbW1weXRJb3Bo?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "96725148812d",
+  "u": "mo_kulaura",
+  "sev": 2,
+  "cat": "Robbery",
+  "d": "2026-12-22",
+  "t": "Robbery reported in Kulaura",
+  "src": "Daily Gonokantho",
+  "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IdFVsV3VWdFZwTWdKZWJtOGx5UzVpY0I5OVBCWXVkWnM2NkJ2MG1zNElaZ3lFUEVZLXczQTN3OUp3VExtUXpDMmRJcnRmSWVsUEJHNFM3djFLLW1m?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "b7218b345026",
+  "u": "su_derai",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-22",
+  "t": "Drugs reported in Derai",
+  "src": "sangbad.net",
+  "l": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE13RTF1LU5RRzhjcml5UHhKUEhWRnpOWkxkTHUtNlRudGpsSXUwSlY2T29SN1pmOVZtcU01X0hOR2JZdkZQUlE?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "818aa2cf281d",
+  "u": "ha_nabiganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-22",
+  "t": "Murder reported in Nabiganj",
+  "src": "দৈনিক শ্যামল সিলেট",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zUjlvazVyN1Z0b1FCeHZXbGI2ZVFJd1FiZlc2NFVJd3ZSa2JhbzJlRDRGVTdtRkZ5dldfTlFYbVgwUFBNRkxncjk2ejZKcUhfSW1J?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "ac00b01e62ec",
+  "u": "ha_nabiganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-22",
+  "t": "Murder reported in Nabiganj",
+  "src": "AmaderShomoy.com",
+  "l": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JalN4R1M4NDdqMVdLa29sMm5rWmNOTlR0bFd3QmliV2l4c1ktN2NkRGs1Vy1lZ1VQMGk5WktTZS1xXzVTZ29MSlRLd1J3dEtETE5xUmppRUg4N2o0aEI5NQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "9708390065e0",
+  "u": "ha_nabiganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-22",
+  "t": "Murder reported in Nabiganj",
+  "src": "Daily Jalalabad",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxSGUyamFGN05sSEE5YVR3Yno5TzBibWZCbld3UlZZdW9DNHBVQTlDWVFTY3dDUGRHNWZFSVFOaDBhQjVMYUNfMmpHdXhzVlNHUGVGUg?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "8b433f94affb",
+  "u": "ha_nabiganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-22",
+  "t": "Murder reported in Nabiganj",
+  "src": "সুনামগঞ্জের খবর",
+  "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Oc0ZiM2hTS2dIU0hfZUU0X1RWWjNvT3V4T2xzNGgyZmNxWEhDX2Q4aEZPMjFkOUZwVUwtSDU5bkVyQnh3S040eER2bTBtNkxqaUE4d2FZMUJfbGc?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "956fe5aa1f59",
+  "u": "ha_nabiganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-22",
+  "t": "Murder reported in Nabiganj",
+  "src": "www.pnsnews24.com",
+  "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53eXFyNWNPdUdsZnRFYmN2TC01d3Y3YnpHZkZ5Y0xqak1oUnpYUVhVTFdNQk1MSGtqTkpzUWdDbFlsMy1hVUlSQ2lBWjZ4QURGZzR6QUJn?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "c6d6625e8a15",
+  "u": "ha_nabiganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-22",
+  "t": "Murder reported in Nabiganj",
+  "src": "Daily Jalalabad",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JanktczV1OTVSbXBkUWNJQk01MUNTQmExekZjNV9RSFV4ZmNha3l3SjdfaEhNZlRzckRaN2FzOGRZMV9LMGk3VFhJTFlNUFI0LXBuRA?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "8700686ffce5",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-22",
+  "t": "Drugs reported in Chunarughat",
+  "src": "Habiganj ExPress |",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBydXJfamVodXhuNjAxZExSXzNUcVRVaFgxQU5YbDcxa19xTVFfM1BDLTd3dUpWcURQSFMwVDcybl9uS0dLS2JzblRXU2xseWJSWnkw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "dc3461e22309",
+  "u": "mo_kulaura",
+  "sev": 2,
+  "cat": "Robbery",
+  "d": "2026-12-22",
+  "t": "Robbery reported in Kulaura",
+  "src": "খোলা কাগজ অনলাইন",
+  "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DUHFJS0E3OHF5NEVCNHF2bG9fWmxySkQzNXdvM19yaTlYQjJIelJ0YTFsRVFtX1hlU1dJVENNcF9lcUtsR3JfeFp5Yw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "904217948058",
+  "u": "mo_kulaura",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-22",
+  "t": "Murder reported in Kulaura",
+  "src": "দৈনিক শ্যামল সিলেট",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ROEFwMEo4bGRpeWxyajk1YnE2Ni1uclVWalg5MWlVbUJ1UGlDRF9UMHY3UGtWeEFZemRBc1FzeXhsa1h0UWNKMGJMYVhmMzdnMmk4?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "b08c2e30ccbf",
+  "u": "mo_kulaura",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-22",
+  "t": "Murder reported in Kulaura",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96ek5ZMUREWTVxS2JmNWpjOG1IeGNCRWtaeS05SWZEVnV2dFVVZHRROGJ6aXc5Q3F2enlCWHhQVmJuYnYwUGtfNlFwWV9QbXNnVXc?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "106f3ab56df8",
   "u": "ha_shaistaganj",
   "sev": 2,
@@ -129,6 +272,17 @@
   "t": "Theft reported in Madhabpur",
   "src": "বাংলার আলো নিউজ",
   "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XUExQVlUyc25CSG8yLVh1c1ZwMjBZZG5laFFVZUhuWnBVZlZzdUZYZVhzajUySm9Da3VzYXhVQnloT3FTcEV6Zm1fVlZJazRsaFByaw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "c829dac117f2",
+  "u": "ha_shaistaganj",
+  "sev": 2,
+  "cat": "Robbery",
+  "d": "2026-12-21",
+  "t": "Robbery reported in Shaistaganj",
+  "src": "red times",
+  "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsVGNrS3VIMHk3TDVSc0FqUGZZeUw0N2RNWWVKRzE1TkNjSnpyUEFDVDc3Zms1Nmt3RHVOTFdacDBMSzR6bGR2YTlHX3VyNS1yc0kwQU03TnNjMGNETDMwblBqZ0o?oc=5",
   "status": "approved"
  },
  {
