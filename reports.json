@@ -1,5 +1,27 @@
 [
  {
+  "id": "0acfeb59b1e6",
+  "u": "ha_nabiganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-22",
+  "t": "Murder reported in Nabiganj",
+  "src": "The sangbad",
+  "l": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9zdFNrTG4yOTVaQ1JaczFERjVGc3RleEZJU2JKdWhlNHpzdmVKNWcteTR1eHVWNHpTWHBTNUZGTGZJY0tsNFE?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "62e29dc8e83d",
+  "u": "ha_nabiganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-22",
+  "t": "Murder reported in Nabiganj",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VeldvOExlcXRmY0h1UktTOEZyZ3Ztc1B3Z3hILWdTUE8xdVkyUlpyOVV3dktYTDhLMmc2M0NPSGxRVERiTGZWTks0Nm9RRTMyVVE?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "106f3ab56df8",
   "u": "ha_shaistaganj",
   "sev": 2,
@@ -85,6 +107,28 @@
   "t": "Arson reported in Baniachong",
   "src": "Dhaka Mail",
   "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uT2tvWW1kbHc1eEZCTm4yVXZRWjkyc2R6dHphZ1QzX3NOR19XOUNfN1dkdWFfX2N3MUNXZFVKR0F4Q1RySjdrTXBpRWxFemtiNmc?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "93f574a970c8",
+  "u": "ha_baniachong",
+  "sev": 3,
+  "cat": "Arson",
+  "d": "2026-12-21",
+  "t": "Arson reported in Baniachong",
+  "src": "Dhaka Mail",
+  "l": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wbDZNRmFJUG1YY0RnYjhiakszbWRWSWwwUXcxQjlMS01mX05LNmJZaFRmUXc4Vy1qM1BpMkh0Rk1vRC02bUNxX0RjX0g?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "31e17a44bee7",
+  "u": "ha_madhabpur",
+  "sev": 1,
+  "cat": "Theft",
+  "d": "2026-12-21",
+  "t": "Theft reported in Madhabpur",
+  "src": "বাংলার আলো নিউজ",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XUExQVlUyc25CSG8yLVh1c1ZwMjBZZG5laFFVZUhuWnBVZlZzdUZYZVhzajUySm9Da3VzYXhVQnloT3FTcEV6Zm1fVlZJazRsaFByaw?oc=5",
   "status": "approved"
  },
  {
