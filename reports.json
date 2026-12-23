@@ -319,6 +319,28 @@
   "status": "approved"
  },
  {
+  "id": "cdc4749e2e8c",
+  "u": "jaintiapur",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-23",
+  "t": "Drugs reported in Jaintiapur",
+  "src": "Channel 24",
+  "l": "https://news.google.com/rss/articles/CBMitwVBVV95cUxQcG9aVVJlNWdPVjgxYkg1ZTNDS2hLZFNNQzNHZnBnZk5EM1JVYWgzS1BjNnlMZm02NkZubWFVa21YZW5fMFFnSlZKM01wUmxXU3BnUGlQNVhLdEdrNGZiUVpCb2hPeU9SRnN0TmdZZlRvSVgxX09ianN3anBlZXN1QW9VZUl5WElFVkpRVnNUTTBrQ2gyLWhRcXlJWVFHeDZNSF81dVM1V2tVbzRoSXlHc29UOXhiRnA3MFFUdVBYNy16SzRZcktkUERNalA0ZzVPX2ZibGN5NXJCMy1hd3pray10QnhDMnhLNWZmUGhzc3lxZF8tTUE0eVJTVWpYc0FfWkxueUhlTzRaV1FzZllnY1dsM0RSdkNpRFZQeWdoM2k5QWRfVGRRcGxIcFlWRTNSQ0pDYVNuRXNLNnlTN2dLcnV6NFJXbGtXQi12U2x3a1ZBRVc4Um85SFdhV1Y5MkVjN2taakllTDM3SmR3V0gtMmNsQjg4T01KZ0c2VjlHWUZzZ1d3c2xfVVpVSmRmRF9xZXRyN2JRb0JuOERBOUZERV9yOFBkYWZNY1VWc3g2NlVVMnFzQmNZX1puYVdnS2JPX01FUExib3NJT08zcTN2ejYyM0p2VHB5NldsdlpqVzZ2OTVBWW9BMk5HWXJjd3JocGtEazNfMkk3TmNIajZZRjZuMVNYMjg0Vlplejdpck5VRE9VbDgwQi1tMld2UGdlX24zN0ZxU25UckhzRS02WlZVTHpLU1pyZmdDVVV1a3VRXzUxUjc2MkRkT245X1dzOFBEbkhWeW9Scnd1YWprU2xIMnRIMjNLLUpUYU1PWXZ0cXpzVUxONXcxaTdldVhJUDBlYTdJYW9pdHBFcFFJSm9tVHZ3NUdiSVN3Mlo2cjh4YlVZT1F3Sl9GUHhzR2h3ZW45VWdMQQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "38afe457991b",
+  "u": "ha_chunarughat",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-23",
+  "t": "Murder reported in Chunarughat",
+  "src": "দৈনিক ইনকিলাব",
+  "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KN3pyYl9BSzVuSFRtM1k5NmVRcVdXLUtlUnh1ZENfemhJQ3pJNWt5Zkl6azBEWVBIejdQandOWGVESk0wZEJBS2o3VDN5ZTd6RVhtclNZMWxySG8?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "0acfeb59b1e6",
   "u": "ha_nabiganj",
   "sev": 4,
