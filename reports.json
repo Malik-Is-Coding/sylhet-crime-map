@@ -1,5 +1,170 @@
 [
  {
+  "id": "0f79cdf7d6b8",
+  "u": "mo_kamalganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-23",
+  "t": "Assault reported in Kamalganj",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VUWlMOGZLZFVLd0lNUzVfYUU5bGVTRW51TU9yemNQUkpsd1oyNDBRTE1pcjBoQ3kwN2dBSnNhdm15R0lqZ3NLYWhIU2stTDB2Ync?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "5f2bcd74611e",
+  "u": "gowainghat",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-23",
+  "t": "Murder reported in Gowainghat",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LeTZTdVVnSXRCWXhzNnhVQ2FEbUdaZUsyOThmRE5tTFJHZ0JxRHRUYkdtVTRsQlZBX3Y0YTdKaWhuRFYwTlpIeEJBdk5kQ1lfclE?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "67396caead84",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-23",
+  "t": "Assault reported in Madhabpur",
+  "src": "Amar Barta",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YQy1CSndsNVgzWEgzNlladmxBcGtGcWNoY28tbmoxbGlmZEowUGdIemRrNjZ1OWJKblFvVElwaEd6R2UwbklqdWx1cUhJMW1Eekxlcw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "8efcf0cb2638",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-23",
+  "t": "Assault reported in Madhabpur",
+  "src": "Channel i Online",
+  "l": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYm9HRzN2d3FQSlk2SGF6WmdFZGZfdTl4QzFKeDNsWEhiRVVwTkg0dXNXUDFTWTNzTmg4UWFtd3l6NVBDSkZfZG1LOFRlcUZqQVNFd2VfdXJ2NTgySXVub3RGcmlOVWMzcUxDVEpieTNaLTJBNnVFbDUxOUpWOG5HM2Vvdw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "71af3d56f748",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-23",
+  "t": "Assault reported in Madhabpur",
+  "src": "Risingbd.com",
+  "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95ZzAtY3RFclo4UGpndUZiaEk2aTZ4ZWFpMkFyS0d5X2FGUlNfWVNPSkJIMklSY2p1b2RqbzY3RG5fSENEUmlKRTloeTk1ZkZKRnptZjNaenhtMk3SAVJBVV95cUxNRUR1VkVla0FJLVlNdEpFRm5Vek52UTN0dW14SzZTMnhTWDdmRTdNSHJpc3hJcHBJMEhDa3lHdm1kU0lTN2VMWGgwRHVBM1A5M0VR?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "7e5d842e50f8",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-23",
+  "t": "Assault reported in Madhabpur",
+  "src": "দৈনিক এদিন",
+  "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oRGg1M3p0dHcwZ0V1MEVLM1UyVkZBTEZPanNuQWxWLXBmeElJNkdBWi02bjQ1bnpWZXVfREpQcmdUTkdxVHBaWnNsUQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "ed11a724331a",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-23",
+  "t": "Assault reported in Madhabpur",
+  "src": "nagorik tv",
+  "l": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5OMm1JYUZFSUs1RUFaUU1VVVhPdGhsOW5ac0tTNmRHYVVpdWNPMmxxVVJwcnFhcjJpWUVQcE9UaXE?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "80bfae8db144",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-23",
+  "t": "Assault reported in Madhabpur",
+  "src": "দৈনিক এদিন",
+  "l": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1IRldiV2RJOEVxYXdxN2tHTFNvQ0FCZGpyazhpUnFpUFBvLVRpX2pSODVIb2dERUtKVWJoWEJpOFNGMi1ab0VoemlB?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "9a6a550a746b",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-23",
+  "t": "Assault reported in Madhabpur",
+  "src": "duaa-news.com",
+  "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DcmtiVEpxVVV6OHpVajlwOFI2ZmVQX2tHTWFma3dYYUpvUnVHSmZqSmUzRjBiZkJtM0VIdFA3eUVqWmRjcXl4QzZlOW1lOFU3?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "1f142a740af1",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-23",
+  "t": "Assault reported in Madhabpur",
+  "src": "AwaazBD",
+  "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVmt4R1ZUMGtiNE52RUJsLVFKOFVQVElpTFN4S1VGQk80NG92MXltZllFOEVWcm5GZWY5SF9sUVlHaHVhSWtuSk9lRWh0dmc4d3ZTVDdrVUlOYTRKX19pcWRHZWhYSjRsMVlIb0lyU19teXBWczJaTmh3QTkybGJaVTNVTldQZlkzdGJpbjRoSFlaVnlvdlIzbGlrM1pkREpNTUFWUUNaSQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "f46a6f6d99a1",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-23",
+  "t": "Drugs reported in Chunarughat",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CVXFhcHJ0bVBPX1V6NmRYb0s1YlJuTUZQcjEtRDN5YXBoR0U2LVBVWlRSTVo3NTZJaWJXMmtuX0VUOUFwdllJWEh6cU5jWkJ1M1E?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "800fa6639019",
+  "u": "mo_kulaura",
+  "sev": 2,
+  "cat": "Robbery",
+  "d": "2026-12-23",
+  "t": "Robbery reported in Kulaura",
+  "src": "Daily Tritiya Matra",
+  "l": "https://news.google.com/rss/articles/CBMi4AZBVV95cUxPVnV4M0ZpUmMzSE1faVp4N0RiU3liQjRudC1scHI5d1RURDNEUHV0ZW9HT0JJUXlQMzJiZ01ITzNZSkozZTVTSFhJRXB0cGU0bDFoUGM5cElWQnhLdXBXbHpsY3M5Sld0ekRVUFViSVJUbEtKNF9rV0VhSGFjWDJnNF91elEwOW9mX3NFVXRHVDNacEtWNzFQeWxLYkt3MmtnRGt0b0p5VEhQUnBPUGpEcl9USWJVNmhNTUVYZEZJQmxwLXFxc25XRVl1NUJQOFNMVjE3X2NkUFdVZFpRT2hLVkh6OTY0T21VLUNsal8zb2FpT3RDbWtUdTNFLWZWenMwZjlmTHE5YzNyc3kxVU5Lc2JCYThVWG9Cc2FDWUdMSlRiYV8yaDhYRl9MQU5sdmh0UmU4a1I5ekxlb0FUTTN5LXVPMnFNcjZ5TG5rbk42TTRCdFItcmtHZVhGX2FOakVSQ2xKWmwxQ3QxdzdQRmJlREJ4eVdick1IdG9MSFBaYWpkNF8wWGM1OENYQnd6RDRBM0hRRngyTkFkdVUwNy0wWkJORy1IZ05BWkNMWlBLTkphWV83ZjRsQ2NxeGhuWEFEUC1fcUo2NHVnOFNqb0RuYTdCcmN5di1rR1Y2aktPcndQTFBseXRrM05WemYwZmtaS2kwSzRuNTFYSGlMRi11YmhLUGZDVmZMRHc3ZXFzUjlWeXk4NTlvZHpxOFFUZFNMUGFpMUxWeDFLaVBYVk5VdjZIT3RCVXBlc0hyQmYyMzZhNmtGYmRoVTlfSGdkYXBRUVpvbGctbWJzNXlwSlAtblZGWEdQQ2hRLU9MaUhPYmpRLWkybWZZS00wbUVmdXdhb1JDT21DS0t2MFJLNVdaZUg2S3lGdUtpbW5TNWw5LWtvcjFKUmlqT0MyLVZFaDlzb3JwUTRFM3BaNnRRcWpMX3RINzNPWUZfMXFVaktXYUQzR2h0eHkteURQMThZYjhOamxNVVVPUUc3VzBINjZRczdhOXBIYTU3bVJnUFJqZ0RwY1ZieVUtZ2h2QjNMRTktNW9WZVZQN3VEMjQzNFE1T2JIaXpaVldLQkNtMkNfenNWWTN2bjMwME9BNWpkWmp3VEY1VjM4czZPR3cySDdCaVA3NFZNb2Jic3pNU0U1SzE?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "75fb1b238ff4",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-23",
+  "t": "Assault reported in Madhabpur",
+  "src": "Dhaka Mail",
+  "l": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80TlRJUHExZDJwWlVOWTdyZF9OYVR5c1Rid3UzWDJFNEJCcm1pa1o5QVhQSVkwYjJZLUV4blRkU2RfNFJIT0pGY2hCMGw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "1b8b19ae0aa7",
+  "u": "mo_kamalganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-23",
+  "t": "Assault reported in Kamalganj",
+  "src": "New York Voice Bangla",
+  "l": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORExSTE5wcm5qTXZpWEZNLW5KY1JZa1FuMnFicTZuU1R5b2RuZ3lCLVB5RktSd1BVcVh5YmxseldRUFlEYUxaRUUySkVxY1h0WUQ0N2ZxVWY3OWVSN3dVZ1k0QzB2UkFVX09uc0JCYlVGM09ZNWJya284Z2taSjhnYjRrTnl4LXBUblhvbnJiaEZ1aFJrQ2c?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "4614190b7d8c",
+  "u": "mo_kamalganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-23",
+  "t": "Assault reported in Kamalganj",
+  "src": "বাণিজ্য প্রতিদিন",
+  "l": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQcjdtenRxb2dfXzY3eDR6N0JZaE9qc0xlT05VQWRwQjB5VE1qV1NURGtJNkJHNVhEYnFWdFFsMjBCbVVwbXRYbnR1SmZ2MUdwbUJ5TlR6YWJBS3JMbGkyMmhtSzdUNVVCMTBhUzE3MmlxLUpUdUZ0WHdnZGZ4bjBFUnZ0QlQ2X3RXSWdmVXE3d1VZUzcwQTNkZFRpWXRXX2FkTFBEcXgwclU0MndFbFpxSWs2Z19tc1ZaU2I5el9JOElvQ3I4Ty10aU50eFBick85SFEwdlZfbXBYQV9qbWtJTVRLb0VaWXZMY08wX245SGFlS2ZrZDRZTGxEeHM4S3Jnb0dxZ0xBNnNQNnJGYnZ3ZjhsYXU5XzhVX1ZWUzNTb2kwbDc5OHlXUmljdVZ1X01kMEFKTTBMWnBMdFNLNkx0MTF6NG9fNXplQTE1azR4VQ?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "0acfeb59b1e6",
   "u": "ha_nabiganj",
   "sev": 4,
@@ -195,6 +360,39 @@
   "t": "Murder reported in Nabiganj",
   "src": "https://bhorerdarpan.com/",
   "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0ZEV2VkVucHAxNUh5enZSSW84eE8zYkRLcFZsSERvNk5qbFhWcWhYMnBQdGY1OWNBVGhvOFVpRjJGRmx6eEd5NmZKLWx0SzNqR1E?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "43613615d73a",
+  "u": "dsurma",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-22",
+  "t": "Drugs reported in Dakshin Surma",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkU2lBeFRORjBGZUkwMDdvTjNfbXVrekhXTmlGQXpwUnd3d200ck0tRUV1QklxVC03QmVjUjN4T1pscUxJaEpCWS1WbEdLQ3hCbXhB?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "66daf24daed9",
+  "u": "ha_nabiganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-22",
+  "t": "Murder reported in Nabiganj",
+  "src": "Habiganj ExPress |",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oR093cE5KVFpNZzQyeGJDWXU3U1ozN3d3WDVtNXc3eUlFTFA0YS1wejdOZnJ0LVdpbWZ0aEZWSU56dEVBRHVyWEROci1JWmNWX3V3?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "ae5f8e38bdbb",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-22",
+  "t": "Assault reported in Madhabpur",
+  "src": "আজকের কন্ঠস্বর",
+  "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85YUtYS2llVWh5Qk85d3JYU0NZQl9lMUZoTUEzWExLYXo5QlFiUFVBXy15WEMwYWZPLWJlQWpnV1NxNmhsRzFXUk9wUkNBZ3VtdXZ3WUJERHFRZHktc0dNaUJpWXNNRTNEY3QzLWF4Q3F1MHc?oc=5",
   "status": "approved"
  },
  {
