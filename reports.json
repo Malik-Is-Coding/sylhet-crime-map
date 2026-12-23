@@ -187,6 +187,17 @@
   "status": "approved"
  },
  {
+  "id": "65bea77b4f5e",
+  "u": "ha_nabiganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-22",
+  "t": "Murder reported in Nabiganj",
+  "src": "https://bhorerdarpan.com/",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0ZEV2VkVucHAxNUh5enZSSW84eE8zYkRLcFZsSERvNk5qbFhWcWhYMnBQdGY1OWNBVGhvOFVpRjJGRmx6eEd5NmZKLWx0SzNqR1E?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "106f3ab56df8",
   "u": "ha_shaistaganj",
   "sev": 2,
