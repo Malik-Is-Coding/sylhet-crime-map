@@ -44,6 +44,28 @@
   "status": "approved"
  },
  {
+  "id": "19be20f1cff1",
+  "u": "balaganj",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-24",
+  "t": "Drugs reported in Balaganj",
+  "src": "Daily Jalalabad",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YODIzVmVsV3EtbklxQm9pUzlyeWZfM1pNdElET3g0UktDT1hkb2l1OHprS2hwdUVELU9KZzlOdlZqSjY3Y1hwUzBsNURDN25VSWNINQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "8a56ce56dfcb",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-24",
+  "t": "Drugs reported in Madhabpur",
+  "src": "https://www.dailysakalbela.com/",
+  "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lUmJXNHRGbndGVVExVkhRNl9ZZjNNWU52MG0tV21YODRxRHVJSGphT2lLc0tSTm5wWGxxUW8yeVAyazBBTWxyanY1My1oN3d5c1MxanBHN3BxNTVIYUFEcDhSXzE?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "0f79cdf7d6b8",
   "u": "mo_kamalganj",
   "sev": 2,
