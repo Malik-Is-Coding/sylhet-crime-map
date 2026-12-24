@@ -1,5 +1,49 @@
 [
  {
+  "id": "fc54fb2bfdf4",
+  "u": "ha_chunarughat",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-24",
+  "t": "Murder reported in Chunarughat",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0d2xVNG51Uzd4YVMta2Z3cDM4S24xTzh2TUxXVmxnZV9xSXFycjlpdDg5VEVwUHdaSklpZHhzWjlYYU1zOHdTTFRYNzRHM3BaWHc?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "ba5a8334eb73",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-24",
+  "t": "Drugs reported in Chunarughat",
+  "src": "Habiganj ExPress |",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUMERyVG9NaU56d2NtN1RwNGduaW13Q3g5VUNuNWNGQWtfXzE3NmpsSlFZaE5FVTM4TjZsNUtVdVdwb2pGXzZyYWxrYkJZLUpzX29r?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "5815a4b0e687",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-24",
+  "t": "Drugs reported in Chunarughat",
+  "src": "Risingbd.com",
+  "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhLUNERExpMnZndFREb29vMFRHeUNxU2VFTmVVR1pmX0ZVWGNOS2gtam9zZ1lyZTZVNFp6T01fTGV2TmVTaVZ4QkhreE8tbkdaMnBXU2dlQ3NNcEnSAVJBVV95cUxObk9mclh6QjBTaFVaUWRWeUtCTWJGRVByWlVzWEtJc0Uwdjl1QkE3RExVLUxHNDk0YUJPS3diYUtFUkNpOFdwRHBHNTAzRzFERER3?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "873c554e73a2",
+  "u": "mo_kamalganj",
+  "sev": 4,
+  "cat": "Kidnapping",
+  "d": "2026-12-24",
+  "t": "Kidnapping reported in Kamalganj",
+  "src": "https://www.dailysakalbela.com/",
+  "l": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQZVpUdkhxMnA3VXBGTUhrWFBJNjRVcVZmWFJrOC13Z0hmdUVnRUg1SDFlLXctNXNuSUZpWjg0NndfUHFfQkhobVNZcUZNejM0X0lXMmswSzJ4N0l1R1E?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "0f79cdf7d6b8",
   "u": "mo_kamalganj",
   "sev": 2,
@@ -349,6 +393,39 @@
   "t": "Assault reported in Madhabpur",
   "src": "Delta Times",
   "l": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jWFBOd2lWaElxSUZfT0NyUjF2cnZvMHNWVnRObDU5SDJINmRTSWNqQVpiR1BTTDZKdmpZcXhEWVpEUWdsLWdGQmxuY28?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "dbd48cc06949",
+  "u": "su_tahirpur",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-23",
+  "t": "Murder reported in Tahirpur",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSQU1HWmpJSk04OE10OENmakRPSXpZZVphMGpVVFdWaGFWVE9QOUMyamtSNlB1TDBDTktqN0ZyQUJiLW1sS0ZmTXp4R1lfdnJMdGdV?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "af854d5c0d8b",
+  "u": "ha_shaistaganj",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-23",
+  "t": "Drugs reported in Shaistaganj",
+  "src": "বাংলার আলো নিউজ",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SWmlKNzJSSXpUcWRfT1VIWkVMNWFMUjA0RVBEUHpSdGNLem9oQi1UbDE1V0tOLXctZ09uc2pSTEJndXVzTUY5dFV1ZTVOcVRibVNQRw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "56e4a14b2c62",
+  "u": "mo_rajnagar",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-23",
+  "t": "Assault reported in Rajnagar",
+  "src": "https://www.dailysakalbela.com/",
+  "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdDliM2k1VENFZHJ1SmIxZzZ3UTFLSUhOWVFwSFhaYnp4UTMxMmdpakFORkxGWGlaS0VlUDRvbTJpRXltbHl5MnM0ZDZfYlduRlV3MlBPZEpySWZldDFmT3JaSjZ3bUY1RlFFVFZOWnBrNmpIVm9IUy1sWTRzVHdKcHpfbTZCUmtiZDBJVWFIV085YXVQZUpyeFQtMHNRcnBn?oc=5",
   "status": "approved"
  },
  {
@@ -745,6 +822,17 @@
   "t": "Assault reported in Nabiganj",
   "src": "বাংলার আলো নিউজ",
   "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HWTgtQXUzbk5qMEdWSWVIWFlwalRXdlFuM1VFd1BUenZmWnlJazVOQVNUMGk2TnRINHljejY0dTZ4WUVXNGRMdmQyRUtTMVpMM1Vmcw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "b3f69a571e92",
+  "u": "ha_nabiganj",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-21",
+  "t": "Drugs reported in Nabiganj",
+  "src": "বাংলার আলো নিউজ",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02RlhzcWFxVElXOTRQaU10Q01PRUh4MEhjVDJVT0N2UDM2VFI4WTVVWW5HcVl6QWhTQkdQSHpnTDJaYmF5RlFsdGlEV1NlQ2xZYjJrMA?oc=5",
   "status": "approved"
  },
  {
