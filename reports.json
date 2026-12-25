@@ -11,6 +11,105 @@
   "status": "approved"
  },
  {
+  "id": "dc6b6efcba20",
+  "u": "gowainghat",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-25",
+  "t": "Assault reported in Gowainghat",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BNkxGc1pYTll4Y1V2U3NERkVISDZ4OEE3VTluNmhGQ3hSbTdnYXBHZkNiUmZNd015Snp0RkZQdWJLVTlLMkMwLXpoZDRnbUN1TXc?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "f8c2fa82bdcd",
+  "u": "gowainghat",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-25",
+  "t": "Assault reported in Gowainghat",
+  "src": "বাংলাদেশের আলো",
+  "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLb1lROVlITUQtM1FoRHBYel9PWUtmTElJaXJubmZZM1Q4anF3eFNJdFB0VXktUXpRY2x1bDRwOVhGZGgwSFdDZ0xsMUlyazU5TXp6TG8tWVYzd2IwY2xTTGQ1TG1Tb0k?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "5e7b465992f1",
+  "u": "gowainghat",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-25",
+  "t": "Assault reported in Gowainghat",
+  "src": "Daily Jalalabad",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zeDJUVUJOOHQ3TTNINTNBYkpDdk9ibmdqdHRuVlAzOGxVbXdBV3dMUG1KSExmemdfWms3TURSRmtaNWJHZ0hsY3hRd0t0a19WUWtCZQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "11fc17e20953",
+  "u": "companiganj",
+  "sev": 4,
+  "cat": "Kidnapping",
+  "d": "2026-12-25",
+  "t": "Kidnapping reported in Companiganj",
+  "src": "www.pnsnews24.com",
+  "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oTE1ybWZLc09iTGFiS0VEY09tVEM0OEhHRi1vdWdnRFl1aEc0a000bmUxRmw0NFJ2Z25PQmFCa2hURzVZMzJucmJhRTByNkNxTjNCVEJR?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "84d23ef613d5",
+  "u": "beanibazar",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-25",
+  "t": "Murder reported in Beanibazar",
+  "src": "Daily Jalalabad",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9walIwX0hGdGVJcmZfRmJMRlJubjZoNi1PYldKTzNONkpCN2YtXzg2dGxPVGNRMjZwYzluRnNMOS1fV3BzMTdmT3lwNmhmWEVJV2N0VA?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "de0d252f8fba",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-25",
+  "t": "Assault reported in Chunarughat",
+  "src": "Jugantor",
+  "l": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93d2ZjQy1DVXBQQ21Gc0J1Rl9ieEhpS2xZcFR5RC1HN3ZhRzZYMUJuZ1BuV016dWRPR29fa3V6WW40MnJqT2lMVXlxcEhZTVRaaTMyN0h6bEk?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "b93e17080d87",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-25",
+  "t": "Assault reported in Chunarughat",
+  "src": "Dhaka Today",
+  "l": "https://news.google.com/rss/articles/CBMi_gVBVV95cUxPdS1jNUFmd3hEdDJDOEdaUXNwUHNXdS0yNkd1dDd2WTV0N2REX0lJRGtBNVZNdVd0bFdEQW9aZzdJRzFGUGhCel9ZTlBGXzBRQ1JsRzZCSVZEelhmWEJIRWxPV1VSQ0lrUEdiMjIwa2gycnZHZUdZQWNjZjFuLXJxR3kwTjdCNllpMTVCdF9Uc2dyWF83LWlMZkUwRm15Wk1KejNqbW10aGdPUGo3WHVxdzBKLXh4bTZ6ZDhhQjZGUm1lVmJIazBYYTlDaV83R2szWUdvTTF4SjZMVmlrbjdDaV9Ka0RDZXdSX2JMbEdtSE9OX1pTaVg2cGZFVENVU2J3UnFOQnRKa2FCY0ppcW1QeG9XcWRSTTRVeWNPTURIdlZxMGlDMVhLa2wwYjFUZGhiWWt2UnlYV2xqZlo2Q1JIeVpIY2djS1lDb2hraWZHeDhJR2duR1A1VkVwLVcwajIyeExKU3lzUzhFbHJNcTR0d1ZqdE9VR2JhaEdpSWtjRExpbmt0MkRQeEl0aG9CV3hFazAxaWtPcWZxcjQ5ak1jYk1QZFR2dTQ1T1pOTHE3UU44eWxsTjJjUl90U2NhQXpfOVB3Tlp4bnR6ZWF3ckFyc21SVnpDSWFvVHpMTlp1TzFIVDJvbkVrT3JyT09DYnJtYklrNjBUal9qcWhPSDlXMklSMUMyRmkyeGZZTHl4UDhJVnJkNk9MS196SW5tQkMxdVd1QTZNZjBDWUFJejg1WEF0ems4SEdUSXR5ZWc5TS1RdzVBNFB6TXhMY3JZWVI2NGhyaUFSWksxN2pHRVFFSHdvNzduNFdVOWMwM1JJUnc5NnllR3BoeExLNlRtei1aTnM5RGVKcGV5bUo4RTdnVFRZZno1OHhSNTA0c3V1ZHFicmVzMjcxREgzVEMya1kwS0p1VlI5ZXd6UVhoMjNDOEtrT2dkLVV2ZXNRa0xRUHlVLXlyel9QMXkwb1VnalVMQi03Q24yWUJoUG81OUROTXY1bnZGbGpsQnd6VHpB?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "5d79b93623a3",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-25",
+  "t": "Assault reported in Chunarughat",
+  "src": "Jaijaidin",
+  "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04SzlhX2tncXE5blJVbk5BcGU0WVBIM2ZYZjJ1dE55YUFLUm5tb1JrOTlRSDRPaHFtemxfWkFuLVBoRUZxY1EzMFVyOVc2X0U?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "98d6d8298edf",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-25",
+  "t": "Assault reported in Chunarughat",
+  "src": "Khaborer Kagoj-খবরের কাগজ",
+  "l": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51UUxON2tKa3JGbUFkZVMtUXBHdktJakQ0dEo5NEEtbDBUU2RraUZUalNiaXNFc1Vpall6a2wwa0FaYWdpMnVRSHdHQ0dSSXo4VU43QW9UYw?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "fc54fb2bfdf4",
   "u": "ha_chunarughat",
   "sev": 4,
@@ -85,6 +184,17 @@
   "t": "Drugs reported in Jamalganj",
   "src": "www.dailysakalbela.com",
   "l": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Ncnl0SThCMkJ2Q0pNb0U2Rjg3R2NrTlNvM1o2MlVQWE8tRmRmazBSa1NkamxmUVZQVHc5UEZjakQtQVBXMTNlS3I0dTcyeVBJUzF1TXhHQ2NweEw3VzZUME5n?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "c0309285d570",
+  "u": "gowainghat",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-24",
+  "t": "Murder reported in Gowainghat",
+  "src": "দৈনিক এদিন",
+  "l": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB5Vzd4c1BabkNSWHFaNDRibFpXOHlDRnpKU0dzYm9QT1BlLWNLaUd3dWlpczZCS2pZdzU4aW1CMmNwb2hYWjJMRU1R?oc=5",
   "status": "approved"
  },
  {
@@ -481,6 +591,39 @@
   "t": "Assault reported in Madhabpur",
   "src": "Gramer Kagoj News",
   "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92SDJoM2kwSHNBTUJJZDY3U3puZ1lpbGJScVcxaVJhaDQyWlN4cWJ5WlAwa2lYOTRwYll0LUZzSXlIOEluV2JWamdrTWlXdzhJU2JoNkozSFNlajA?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "7bc05662b501",
+  "u": "golapganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-23",
+  "t": "Murder reported in Golapganj",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YZmJpVFZQYmFPX1lGdHJwU2lZeTVoaW9Lc2g3NDFMb0liczBWX2hHY1NlSEttdmdYM1dtSGlFbWstNkFqeUFQRzRjajFmR0c1eDg0?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "5a50e7ae0294",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-23",
+  "t": "Assault reported in Madhabpur",
+  "src": "Dhaka Today",
+  "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5ZkZaZW05c1JEQVVUeGhSbDYwb2gxZFlwNm5wYXNsaHRGTlgzb1VobFhqWGhUdlVZWU1BUGNGeFVlNlRhY2Rha1EwT3ExTkdB?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "1c860d349eae",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-23",
+  "t": "Assault reported in Madhabpur",
+  "src": "Daily Manobkantha",
+  "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzb1lpWUd5Y1VUSnJvOXFDZFd2NktYZGVtS2kxTVFsOTFiNWZVZ3M5Qm9BeHVsWENSQ21zSHA1bERac1VFbTVfTnF2eC1BZ2ExNllYazJxYXRVc201NGxN?oc=5",
   "status": "approved"
  },
  {
