@@ -110,6 +110,39 @@
   "status": "approved"
  },
  {
+  "id": "c8f4f0f9368f",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-25",
+  "t": "Assault reported in Chunarughat",
+  "src": "দৈনিক আজকের দর্পণ",
+  "l": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81eXJOTkVGRW9XcENIWG9zTFg2ank3S1Jhc285WmJIQ3pyNW1rTTg1VUJPaTVWMkRndHJDTUkwbU5JQS1GV2RVTXVB?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "ed26f44ca3e6",
+  "u": "mo_kamalganj",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-25",
+  "t": "Drugs reported in Kamalganj",
+  "src": "Rupali Bangladesh",
+  "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ENFk3ZzE3eG5mdHFXYkFsNEpLT0hYSnlxTEhBNjFGdlJBT2s0TjNvRWZRR0FMcDNJVW14UURmUE9TdGVZYnZqMGRpZmg4aXcxMWF0U18tbkp0SEVYMnhlZU4xaWhZUmJVQXZjR28yMW8?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "5fa4f30930cf",
+  "u": "mo_kamalganj",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-25",
+  "t": "Drugs reported in Kamalganj",
+  "src": "New York Voice Bangla",
+  "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNFVYZkdQdEZiQUU5S1NzN19mbG51bk1QNFJsZmhvX05LTTdHQ2tla3BxNllDcW1TMDJOTTJDUzdqSnYxSkpia0U3dy1Db2huSS11SVBHWl82YW81YVdSajAwcDc5ZDc0MXQ0X2ZfQ2NwTXpaR2ZHcmJ3d3RjekFSYkdaY2xRTnVjd0FpTzFkZDAwc3dfRkZHUDd3?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "fc54fb2bfdf4",
   "u": "ha_chunarughat",
   "sev": 4,
@@ -195,6 +228,17 @@
   "t": "Murder reported in Gowainghat",
   "src": "দৈনিক এদিন",
   "l": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB5Vzd4c1BabkNSWHFaNDRibFpXOHlDRnpKU0dzYm9QT1BlLWNLaUd3dWlpczZCS2pZdzU4aW1CMmNwb2hYWjJMRU1R?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "611dbbb247e1",
+  "u": "gowainghat",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-24",
+  "t": "Murder reported in Gowainghat",
+  "src": "দৈনিক এদিন",
+  "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuRlRiVWg0SUJkNC1OYThTeE1ZeklMMGE0NlFzbmVwQjBhaW1SOGdlOGk3czlSZGJRb1ZiNXdsWUMxejhUMmxyUF9Naw?oc=5",
   "status": "approved"
  },
  {
