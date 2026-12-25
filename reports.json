@@ -1,5 +1,16 @@
 [
  {
+  "id": "0e007969ba50",
+  "u": "beanibazar",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-25",
+  "t": "Murder reported in Beanibazar",
+  "src": "সিলেটের ডাক",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45R1V3aEZuZnBUTVhEaFBmV1JHb0sxck5JR1p6S3dVSWpjRzl2ckp0bF81WnhpS3QtdXJ2dnRVSXo1NkF6SFdDZkdFejdHX2RQaEMyNw?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "fc54fb2bfdf4",
   "u": "ha_chunarughat",
   "sev": 4,
@@ -459,6 +470,17 @@
   "t": "Assault reported in Rajnagar",
   "src": "https://www.dailysakalbela.com/",
   "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdDliM2k1VENFZHJ1SmIxZzZ3UTFLSUhOWVFwSFhaYnp4UTMxMmdpakFORkxGWGlaS0VlUDRvbTJpRXltbHl5MnM0ZDZfYlduRlV3MlBPZEpySWZldDFmT3JaSjZ3bUY1RlFFVFZOWnBrNmpIVm9IUy1sWTRzVHdKcHpfbTZCUmtiZDBJVWFIV085YXVQZUpyeFQtMHNRcnBn?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "18a32c25391b",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-23",
+  "t": "Assault reported in Madhabpur",
+  "src": "Gramer Kagoj News",
+  "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92SDJoM2kwSHNBTUJJZDY3U3puZ1lpbGJScVcxaVJhaDQyWlN4cWJ5WlAwa2lYOTRwYll0LUZzSXlIOEluV2JWamdrTWlXdzhJU2JoNkozSFNlajA?oc=5",
   "status": "approved"
  },
  {
