@@ -55,6 +55,28 @@
   "status": "approved"
  },
  {
+  "id": "8f6890984322",
+  "u": "su_chhatak",
+  "sev": 2,
+  "cat": "Robbery",
+  "d": "2026-12-26",
+  "t": "Robbery reported in Chhatak",
+  "src": "AmaderShomoy.com",
+  "l": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQMW1zRFR3bS0tbkFDQ1dGZE9pT3VSRGdzcWc2d0paY3FVUC1HRFozVHpadDdOWGFxRHRMTGJoZDR1NXZjNEg2WjRrdTNhdEt1bzBLWWhTM2lrRlNoZUpaUXpHZ2FlcFBpOWNWOVBjWEk2Um44RjhiMG1HczlHNWlRbG80ejg0S0tWV05nMEVncXRKYUdsRXJyMVpnQjZmcUNPNHhVdThXR0ZvdzFrTTZUWkFobTJHQ3lpWHZUSzBDdC1Da2RYOU0zTk93RThWTWNfNFpoZWdHa3BZcm9BbU5kMkJvMUwtU1RaZ3NwX3Y5OEYtTDF6MVZLN3V3RUlWTUlWMDJvODRpNlZhUmJabnVQRDhYc0NhbXRsd3E2UVBjWDZPQjhCTHZuZzVJV0hqdmxUNTkybnpVaEhfS3hKTEwwamJfMnJvWV9DdlQxQkx3Y0RjRWtVUVlTWVVTOEVZRmtOMTlrazdBS3pJUnBF?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "dfd62758fd80",
+  "u": "mo_sreemangal",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-26",
+  "t": "Drugs reported in Sreemangal",
+  "src": "Daily Jalalabad",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XWmNGcjZQNnpBVWwtQXJXeXhRdnVRQ1U3TlRINlhySno3Qk5pSmR4YUl3bzJ3Zkg5aTFITEY2TFlIQ2FHSXU5Y3h5ZlQ3SU94NjUwWg?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "0e007969ba50",
   "u": "beanibazar",
   "sev": 4,
@@ -250,6 +272,17 @@
   "t": "Assault reported in Lakhai",
   "src": "Rising Cumilla",
   "l": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQQUR5N2hPckF3dkRJT3NQZlZ4WGNQR2JaVEZCenJmMzFSQU9iNDk0VWFjVWI2X0h1cWF3TURPZ082dENabVB2Wkg3cmtwTzY0M3FQRjBBN1RSdXdtbGFWV3B2YXhPdFItaWVlWW82OHRSYktQV0hZVjdXOFRVUXZFeUx6UzNuZG45cFV3UTVxUVRoUV8tX29iVnFkTk1ULTl5eDBFNkJOOE9Jc1JkSFRXWGQxNEpObEM4YXpyS1BWTzZWM0hEUC13cFZpWlZzQWVFbUFJMDFNNVd4WTB0VEtkd2RwZHdLRlVhbldDeFFZOEQyYk1yZzhBSXNTU3Bqd1Nyd09Ma1Q1VjFNaHFWcm1rWkhFaG5aVjNUSXVlcUJZdkNybTFDTTZERllUUmlMTV9talhtZ0ZmNGJCaEE3VnF5ajZPSmFmdEJxUmY4?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "525c2cba7663",
+  "u": "gowainghat",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-25",
+  "t": "Assault reported in Gowainghat",
+  "src": "বাংলাদেশের আলো",
+  "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWV2FPZzBNU2kzTEI2XzZCd3pxOFQtOVhpRVZycm1rYmVfSEk4eU82ZXVvdTg1cDF5UXB4UDhHUFJVS3BSZktvTjJXdXpxaDdNLTFZOHVzRkFReFhtSFk4eUJmRFJ1MW8?oc=5",
   "status": "approved"
  },
  {
