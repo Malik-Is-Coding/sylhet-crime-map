@@ -143,6 +143,28 @@
   "status": "approved"
  },
  {
+  "id": "39199be05d11",
+  "u": "gowainghat",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-25",
+  "t": "Murder reported in Gowainghat",
+  "src": "Daily Naya Diganta",
+  "l": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yNHVFVWluZmNabm0xVWVWVjR2YmtzaTFJNE5oNTlBU2dha3I5QXZzNUlDc3FBWnQ2NExRR1o5WFctdlJGU3N6NG0yek53Tlgxd2xnaC1KUlc5Y0hlUXc?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "118e767c6b93",
+  "u": "mo_rajnagar",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-12-25",
+  "t": "Rape reported in Rajnagar",
+  "src": "https://www.dailysakalbela.com/",
+  "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HeWhzZl9LNHQyMThIdzZMQ2JEa2loUUg2RHZYeENOVDFmOG5qZFYyQ0ZfclBJZFdPcHE1aGxyUndBYkF6WjRtVjFZeTFfaTNwRUJTRlRTaVlpZzNQX1JMSWRBT1JfZw?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "fc54fb2bfdf4",
   "u": "ha_chunarughat",
   "sev": 4,
