@@ -22,6 +22,39 @@
   "status": "approved"
  },
  {
+  "id": "895838565642",
+  "u": "zakiganj",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-26",
+  "t": "Drugs reported in Zakiganj",
+  "src": "দৈনিক শ্যামল সিলেট",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rMWMtT3Ywa2p0b0c2MEJVcHh2ZGctazRpeTgxbjNFd1hoaGxqRTJjUkxSbUtBMTVUSVg3RjNXVlNIdkdJMXRlamlCd2xmWUFFTXZN?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "6335a954f41f",
+  "u": "ha_nabiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-26",
+  "t": "Assault reported in Nabiganj",
+  "src": "https://www.dailysakalbela.com/",
+  "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ19ZS2haSVd1RFRuMFBSRFNkVlJ5bkIyaE9XMzhURW8zd3BQUTdIc2JqdGdKbDVKOWRVVVdNLVJJYW5nWEtVTWJQZ3NBT204amRIMmNpcjNsUk1yUXBZb3VkNXRiLXFneF9kRHN0R1RtRnctRFdaOE53SWp3U2stcTBvLU0ydy1Ec0g0ajN3?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "826290c055e5",
+  "u": "mo_sreemangal",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-26",
+  "t": "Drugs reported in Sreemangal",
+  "src": "www.tritiyamatra.com",
+  "l": "https://news.google.com/rss/articles/CBMitAZBVV95cUxPdmFNZHNKbm9zNWMySGRFaW9xWVExUTY3STVreUx2Q2dfS3VpYUhxUXBNVWxJUTF3bE1ibGZPT21SYWduN011RmJ1WGtvUmhmc2d5SEhoTjdJNEJXNXc0MjZ0a3YzSFZnWUQzNnNGVW1yY3RxOHdjT0NOcERXV2ZIMGdncHhTU1RFY2w2ZEd1Ql9VNGlrc1dmRUVOVkFwcGlCeU42dnJ3bTJEalpETE9iWHpiREhWQW13UDJrNk9fMURPVkZXdnVvckh5Z3JVZWJNTTE3UUpyc3lMTHdxZGY1RHJ5V2FYTVlXTVFMUE52Umhja0lyUEhwLVFSUms4bnV2cFYwRnhWNmpSSjN4RV95RnRJbV9fOXdfY042cmcwMjNQYlg1SVhsNUZya3VmZjNHTXBMbGJUbERqZlVNV3dyVGNQVlVjZlU0djY4eHZlNW1fU3V6eWhSYUJDcnNLRDUyYUZCRWFfeFRSNVR0TzZkZlVOZXI5d3B2WGV1RTZGVFVzSWRiaWo2anlGSktXcU10TmI0ci03TGJzSkt6UnpKRkV5dzljQWV3WklfakVGT3pUQTlYX0UwS0VXaTYta2duNVR5cHJ3Q2tfbThGRXdrLTBaREY4c2NENEdqYjg1eXV2VnRQTldQalpMYTh0UHNZZ003RmFMNWt0LW1BTDRyVklhYXJDWkh6YWg3NG9rbGMybVM4YzZkQTZxempxNXFJbU5TUVkzSTFaU1JRUXBBbE9HVk1vVlVILUtkTkF5bnJsdWNtbTBmQ1prQ1JIMkwxR0pfS2locmlIVlA4WmNtWnBHUjZ5aktsaGJGWmdRNkNIZHh1SVMyLVFOSld0bVdaTXFVWVA5U2lFLUVUSWlNRkxScnItblBzclFpWE1xWDgtSDRSTUQ4N2llVmFPN2ZfeFZRRDJnSzltTi1sMXNOR3dmUWxOS0FQWWNTcjNHRzZCODFQcnlROGpHa1lXd05UR1Q5WDNLa1RMemdXY2sxbVEtdkNjZWpRU3lRQm5uUmxRMWZ6N1F5OWd6a3hYbHVHdjg2UHZ3X3V3U0ZvMGt0VHRGQ3JpVkdQUmhVSGE5ZFhqYW1p?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "0e007969ba50",
   "u": "beanibazar",
   "sev": 4,
@@ -195,6 +228,28 @@
   "t": "Assault reported in Chunarughat",
   "src": "Habiganj ExPress |",
   "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OaTI0Q2MtVDBEYlotTVppeWFhVDRoNjdUZ2I4OHNsSmtraEJyVzdESmZGOUNWZXE5WEVEaUpMMVBFWEh1ajNaY2pVZnBPZE1QLXAw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "4b88153841a7",
+  "u": "beanibazar",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-25",
+  "t": "Murder reported in Beanibazar",
+  "src": "Janomot",
+  "l": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE55T3RteHR0ZjhNWWlvY0k5bTJaMGFpSzIzWnAwb1dGTzdPV0ZBTk5HdS1rRGNvQ3RhVFphRFBsbExOZnhKNW9FWC13?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "506b56f2d7c2",
+  "u": "ha_lakhai",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-25",
+  "t": "Assault reported in Lakhai",
+  "src": "Rising Cumilla",
+  "l": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQQUR5N2hPckF3dkRJT3NQZlZ4WGNQR2JaVEZCenJmMzFSQU9iNDk0VWFjVWI2X0h1cWF3TURPZ082dENabVB2Wkg3cmtwTzY0M3FQRjBBN1RSdXdtbGFWV3B2YXhPdFItaWVlWW82OHRSYktQV0hZVjdXOFRVUXZFeUx6UzNuZG45cFV3UTVxUVRoUV8tX29iVnFkTk1ULTl5eDBFNkJOOE9Jc1JkSFRXWGQxNEpObEM4YXpyS1BWTzZWM0hEUC13cFZpWlZzQWVFbUFJMDFNNVd4WTB0VEtkd2RwZHdLRlVhbldDeFFZOEQyYk1yZzhBSXNTU3Bqd1Nyd09Ma1Q1VjFNaHFWcm1rWkhFaG5aVjNUSXVlcUJZdkNybTFDTTZERllUUmlMTV9talhtZ0ZmNGJCaEE3VnF5ajZPSmFmdEJxUmY4?oc=5",
   "status": "approved"
  },
  {
@@ -745,6 +800,17 @@
   "t": "Assault reported in Madhabpur",
   "src": "Dhaka Today",
   "l": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxOalBERDN1bDZkZXoyWS11RGRpWE5tS05hZE9SMEQzOXNoa0psU3dvYXJMNnRlQVlSdjYwc21Hc1NMbGJFUXRhYUFUZDU5cW5xb1dhUGRTakpwc0Rxdlpja1V5RXE1bXNpZTRRTnlZbXVBcEtBdm9aYTU0SlItR1VUbERubVhfRnRrZllOV3NBdTRJcGVBWUppWnRRRTZHLWhYUGRJbFlSSG0ybUhjUmNvWWxqenptYWhVZGdQTm81Y2dZRDZHYV9lZzJLUnV2X1dkYXBNWmdpMERmVzJrWk90Yi1kQUV2M2hTTGkxTHBLWkhtd3ZPNHA1MnllZ3lkNkw3NXV3UGxHMUJ5clFGbDFTQlRIZExPRmUyUDIwLXc5a2Nsa0JjbTdHZ1ZmV1l3RURVa2lidjJ2SkQwVXNFRC1nYmZSRjZCLWlxUWdzNFpCTHpNdUF2b1lYTVY0V001cV80d1B4aEN5WTN4R0JudHY3V2FQQnJTT1JEcnh1SkVxVDFiUVZJNXU1MVV5alR2M3Yta25BazdfWW91ZlFjQm9VWngtcm8wQzcxRzUxaGgxNzY3YnVYckRncVg5bHJURTBBcjEtM29teVVTdXo2dDFCTGNtV2k4cWcxVEU0OHZKQS04aDVPb1dXcWpWU29DUGJpRGZmeGdqTnhMMEtiTV9ncVRtLTI0SmhHUjFZYzdZQVgtcWVqb0EwOXFxSE4wWUV2OXEwUmVhZU5CRlFHTmlkS255anE2T1owZGRteC12X1VCZ0ZpQmdTMTM4MnNTbEUyTVRlcjN6VVZ1ang5aTRKbTNSeFFzcTd2dzJMbkI1aWZUU2dsMExiS3VUNFJjTXlQSmd1bmVFRzA5VFFENVQ4Tkg0ZkZOVWJiM0dPQjhtRTdsVGRrak1kVA?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "0162066e287a",
+  "u": "mo_kamalganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-23",
+  "t": "Assault reported in Kamalganj",
+  "src": "বাংলা প্রেস",
+  "l": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGZyTFlfYVItUWlKWlB0ZWJOTEw4M09DV0RwaWt0ZDRIU2ZSeDQ4VmpvOVhLa0FhazNBTjZmWGdZQzJXOVRlZkpCZl85bU1obFVCTnpzUHNqcFk0M2lmRWFQYmU2UTJocjFUblpaYzVlbzRKV2F5WjZ2aFdPdnpieEhXcW1FdGV6LTZZ?oc=5",
   "status": "approved"
  },
  {
