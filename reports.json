@@ -77,6 +77,28 @@
   "status": "approved"
  },
  {
+  "id": "67f0bd757cb5",
+  "u": "dsurma",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-26",
+  "t": "Drugs reported in Dakshin Surma",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42NTZkb0NVRkZaX0NCeXFhUjIzQXJFOVdmVW9HRmJxRlAtTDlUMlFfdkJsaWZnR0ZFUk0tZkZrMG1KYmhhMXlaamwzQVNZak1Jbnc?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "401e4ab3fdc9",
+  "u": "dsurma",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-26",
+  "t": "Drugs reported in Dakshin Surma",
+  "src": "Daily Jalalabad",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10SnlCVGQ2a21wcUtjdnhWR01RMjFQTDk0LTBWanVVRkVSNUdsU2RGVVZOY1RtSi1PMTNKTF9kRlZyUm5YNk93ZVVvYTlvc3RwVzRFTQ?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "0e007969ba50",
   "u": "beanibazar",
   "sev": 4,
