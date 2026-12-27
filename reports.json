@@ -55,6 +55,116 @@
   "status": "approved"
  },
  {
+  "id": "7d22d8ffd5b1",
+  "u": "su_jamalganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-27",
+  "t": "Assault reported in Jamalganj",
+  "src": "Amar Desh",
+  "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90eUJvVG9SRmVjdEpyOHlnWG9wVzdfOVhRQnJoWnZqZ0pLY19PdVlvbUVBamUwdDlEOWNacHlyM2xsOUtweDZmVGVNTy1DWGh1clFuMU1VZFUxMjlSUEZCSGgwNVBZNkJ3V3Y3UmtB0gFzQVVfeXFMUHhweGlJMkV1bnZkdF95V0ZQUUVpRzViUGYyVm1sWks4cTBaR29aMjhlMURpQksxR1VsWjk0YWE4dWNEYVl6ejZ0aGNDdXlwWTBRaklIU3d6ZTVsdkRkZHJMN0hQbVZPR2pRMlRkTlNpMXF6RQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "87f390bdc7e2",
+  "u": "su_jamalganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-27",
+  "t": "Assault reported in Jamalganj",
+  "src": "আজকের কন্ঠস্বর",
+  "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QLW1ncnFOQWJYZG1QeS1rU2VPWDNvWDhVZXo2dXVUdEZDMTFaLWhzeTRua0lBMjEySkxkMzZHMkVOcHJ6dFdMR0hvOWN2VUdQOW93S2ZTUkYtcFZlRm8zZEs1WFZnQjBmam9MWEx2UEI?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "c65692636889",
+  "u": "beanibazar",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-27",
+  "t": "Murder reported in Beanibazar",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PVjVZRTJtMkhueWVDVDFjOTU4S2lqTVVaWG44bmJPUG14V0lEMzY3N1pJNnpqZ1VsdEFjUTJBd2lxSC1ISEg4RnhPOTcta3AzX3c?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "86c70eb0f364",
+  "u": "su_jamalganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-27",
+  "t": "Assault reported in Jamalganj",
+  "src": "কালের কণ্ঠ",
+  "l": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NcGE3c2tZS1pDeUg4aUtsZzNBbzZPdTd2SUc3ald0MTlCOXd5T0dlaEVXdUNSalQ5ZGVfeUpTN1JmYXpZSi1nc1F1Z3ctQU5PYUJkRG02UndOaWZZV3UzUThDWFNsbTlqYVJjOGtKVTdGUXBF?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "e002e6cc88c8",
+  "u": "su_jamalganj",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-27",
+  "t": "Drugs reported in Jamalganj",
+  "src": "https://www.dailysakalbela.com/",
+  "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sTWxNOVlnLU5nQV9wbEpWSHk5ODc4U0wzbFE5VzFWQVhyTG1rR3N5cGtlclBHeENmZzJWeWVyT0IxNFJGTnFRUVk1aEpLb25JX05Ja2xrd0lUN1ZseUVoT0s5T28?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "565dd85d669a",
+  "u": "su_jamalganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-27",
+  "t": "Assault reported in Jamalganj",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Md1dNY0Z4eHoyajRDcDdvQ1FiZnJSbFZJSlI5RjhlNTBxcl9obkN4LWFZX0xLY0RJejg2QVgxZ09zQWFxUkwyMWR6elBCWGtKd0E?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "cfe38d4ef1f5",
+  "u": "su_jamalganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-27",
+  "t": "Assault reported in Jamalganj",
+  "src": "দেশ রূপান্তর",
+  "l": "https://news.google.com/rss/articles/CBMiugNBVV95cUxQYmZlYklWd0pzcExuUk1ST1A0ekdGNmplR3lxZVZ0ay11UXlHM0hDSjNPYk9qX2ZLZnlJTlAzLUFEeDBQTzJsVnZpQ2pTN3FXNy1OclBXWWJGaTRYd1NRaE1sRURTb2FCLUpHQnQ3VWx1MW9xQ3FYOGhIWGZfam1hcXZySTYtUlRVeDdXZ181bmVINV84aGlURTZraGtQek9Cb0ZqeHdOQ1FjcGxzbDk3NV9ma01xS1FpUWo2cGtOMEhONVFYeFhuU2ZVdEYySzU3ZFl4ekstWWx4Nndob3Z4ZDdPQmo1M01XTW8yLXRVRUNteGJuU3Rpa1JYRk9haUVhYksxUVFXZm5KbTdDemZjWURCN3FTQnlJMWdRRlpTM2NJR3ZsNENIckZoazBEeUJFR1NJd2szR3VtbmlfRlZPSE5tNXhlSFRiOGdhMUdoaVZLbnJ6X3BsczZiYURtdkM0cG5CNjZUSnN2QlRXZUw2a2VJUEZGLVJueVVQSy1kNDlWZko2ejdhaF9hUm9VMVB6U2tRUXVVTGt2V2wtelRjMnFqYjFINW5idkhWT05ZZzdvUGFqR3FmMDNR0gG_A0FVX3lxTFBydFI1ZlFIX0xPYXFTM0Y2MjNqVXlEUVpoZS11NTFlWkNLcWs2cjEtS3BPdW5yajBsRE9yeXR5Zy1IMnN5WmxDajhHV3llN05lZlJrRG9ISFkybTdvbTEtbFRxSnBMYWpCRTVzY0wtcWdXZ0RHV2IxNFl4S1Jtd3hUQVEwbDlXajV2cFhWVE90UFFyOVdHbmpyUG5EUHlwSlFRWGl5OEhCNHlJV1ctSXozdFJHUDNSM282bWZFRnV3RHpQeVl2Tms4N1BPY2FoT3Y3YzFxNXRSTElqV1A0OTZlQVEzbGlPUkl5SFUzWFpmNDN2bURQTkEzdVQ3QVVTaW8zY29INUtUZUdEbHRTcnR5aGdyZXQzM25jcWZEWFprVzBELWZjN1ZxU0FORnJBZ01QM2szM2xZY19jN3c5aENDQ1hGN29EeWhBYm9qYkszOVNwa2NmZ2hsVG1fSFJZbUREZ0JJRzdJVlJVbWN4U3FxNnYwOGhvVHRfWlctbDVSYjVOODNvTk9lVzVMV24yOThia1FzWTV2NXlib0poRW4tMm5mUzFrLVFDc3hqcmtuV1M1eFhObnZtMVJsN0V0OA?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "246c0f8c76eb",
+  "u": "su_chhatak",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-27",
+  "t": "Assault reported in Chhatak",
+  "src": "বাংলাদেশ বুলেটিন",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55enJ4RmVDbmliOEQzMXEzeDZpa3ltUGJkU1R3SGV3NWJWQnVXSnNsd2oxVXlEV2V4eEI3YzFsVkxKNDdUSGFJWG1jQVp3ZGd5eVg4?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "599a2b92b02d",
+  "u": "su_chhatak",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-27",
+  "t": "Assault reported in Chhatak",
+  "src": "Rupali Bangladesh",
+  "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VUGljR1hUNzVYMEczdUlqVFVkeGJXQ2J2S0s2X2tKSm55WjNrTmFxVGFyOEF1am5QaDhMN1hpTThtQU9icFZFNG54cTI0MVZOWFkwbFVITFl0SU5RTmpaTExUajRnQURQTDZGNkJB?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "4ff632290494",
+  "u": "su_chhatak",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-27",
+  "t": "Assault reported in Chhatak",
+  "src": "muktokontho.org",
+  "l": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zdmJjQjJQeW9HMUVoWDR1aVFBU2hWUEVHWEczY3l4M2ZQdEZyRXNNZHZZZHl2NHVpRno2aVhGRXM3c2cxYzg1c2RrRU5oX29abTdVNlNCVnBTZEx3WE1DbnlPUjRjRHpqNURScWcyZDRxZw?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "5e330138cbd4",
   "u": "gowainghat",
   "sev": 4,
@@ -173,6 +283,28 @@
   "t": "Arson reported in Companiganj",
   "src": "আজকের কন্ঠস্বর",
   "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUg4V2JxWFY5a3lUdzRwSV82eTViMktwNUdiVTdGQjZGMmtPcGtfOVlEeFUtWEo3QXl5WGVteVhNNHc2V0REbGVDRlRFUUdUcncyTjNMQ0E4eXZFbjlqWlpnQ0tSa3Q3Qm9WT0JTM3liV1Z4eXVKdnN5LXREd001Vmd3?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "d58319b92403",
+  "u": "beanibazar",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-26",
+  "t": "Murder reported in Beanibazar",
+  "src": "সিলেটের ডাক",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxM01qSDRxT2kxM1o2Y2JfWE5feTdyQkdKM1ExN2JJem9Mc1d1SVdQaUw1UEM0UVJHaDlCV1FKXzFpaVZwcnN4MEZmeEVBQkpVSUo4QQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "ce740e22ed54",
+  "u": "mo_sreemangal",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-26",
+  "t": "Assault reported in Sreemangal",
+  "src": "Janomot",
+  "l": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDbWZ2V0dYemN3NEVMeGVpRDlPUXlDYzRydW9kXzV5NEdiTURvN0YyU01FNm9XZTJSd1BrdFl6YVU4SmljQ1htaFh3?oc=5",
   "status": "approved"
  },
  {
