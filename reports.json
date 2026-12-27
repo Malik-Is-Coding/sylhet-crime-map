@@ -165,6 +165,61 @@
   "status": "approved"
  },
  {
+  "id": "8d9d17b1d4ce",
+  "u": "companiganj",
+  "sev": 3,
+  "cat": "Arson",
+  "d": "2026-12-27",
+  "t": "Arson reported in Companiganj",
+  "src": "দৈনিক আজকের দর্পণ",
+  "l": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBKRUtSVDM3eGw0MWpYemwtd3N2dk5rVDNlb0dFeVo4dUVXZk5vdEZfWWExTVlxRURac0t4eTJvX1hRR0Rqd2xxUGhB?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "6eed7b0a4e36",
+  "u": "su_jamalganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-27",
+  "t": "Assault reported in Jamalganj",
+  "src": "https://bhorerdarpan.com/",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qSjRhVExHQi04RnlIeWNjbU1XcGxuVWJTSTVQYS1NNEZqMmxZQWhmS3JFanpfRFI2bXdvY19ocmk4d0dCYjlDeWd2a2pESFJDd0E?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "a2888e8ef838",
+  "u": "su_jamalganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-27",
+  "t": "Assault reported in Jamalganj",
+  "src": "দৈনিক এদিন",
+  "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBES05fVTdXRGNLcWZDc01yTkxMQV9TUFVnRGF2a2lSMVpxaFJuYnhfUTA5N2piOVVEQkNkdGlCVHhfNlpYU2NPV2hyTQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "789ff9598cda",
+  "u": "mo_kamalganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-27",
+  "t": "Murder reported in Kamalganj",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aUlJlT3BxQnIzZWVjdy1peWUtazR3NUdjZDh1NEVySXJ5T2lYVDJOTW9mS2hpMnItQ2lESkZaXzFwQWV0OUFBUWJCMHFSajdEcHc?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "888764d85a23",
+  "u": "su_chhatak",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-27",
+  "t": "Assault reported in Chhatak",
+  "src": "AmaderShomoy.com",
+  "l": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9meUMxSVVWbXU5NXZoWnd6Rk0zZFkwR2NDYmUzZlpQOXNONXowMkN4c2V3c0hCbW8wUFR3c29zb2FBeHFjOUR0OXExTlVTRWF2Q0ZfMHVteUIzUWU0b0xaYw?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "5e330138cbd4",
   "u": "gowainghat",
   "sev": 4,
