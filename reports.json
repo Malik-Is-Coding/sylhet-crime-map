@@ -220,6 +220,39 @@
   "status": "approved"
  },
  {
+  "id": "228ef6c00f57",
+  "u": "su_jamalganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-27",
+  "t": "Assault reported in Jamalganj",
+  "src": "Khaborer Kagoj-খবরের কাগজ",
+  "l": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mT2Y3OHZGUWNhN1RuZ3A0amZsTHUybERZbGVFTWVMbjZ0SzZtVmk4NVo5MUl2eExEa3BEZjBudlEwdWcwbDFNMDBUNVNXZnR1Y3RKRXFLTQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "6653c8bc23e4",
+  "u": "su_chhatak",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-27",
+  "t": "Assault reported in Chhatak",
+  "src": "AmaderShomoy.com",
+  "l": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQWklpUkJ2T0tiTjZTTUlraDB0Nk9oc05HUGduNHh4MkZicGpkN1ZDa3VyZWpNa2ZINno3cnl1cHR4MFlXX25PVWNMamlGOF9jekdRbEpNYnJFZkhIRjZmdGk0UFUwRnlHdS1XcjloT1FhdzY0d2ZIYjFOa2kyd1RBOXhtVERFaVFGcDZXXzhFSDJpcG9MWF9rNE5TMmVzaUliRS1Ec01nOVh1MzQ3Tmd5RUwtdXZOaWs0YU9yd3Y4aHc3ZEx0WjFhRlJtaTc2QnVQRE9JdVE5dHNyWE5TTXI3bUpRUHd6dlVPQWoyUC1IVEtjbE9mbE95b2FUTmRmWmNnbHFPRDV5UTJyaXVubWc2ODZyM09FQ0o0c2xpbmctRXpaN05GbU40RmU3djVhQjBYMlpGLUs5UFlqV05xZFdvcVZwUVEyNVR3eVNZWnVZc1pubUtZUXdBNG00RHFuMUM5Rkc4?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "47ad94e0e645",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-27",
+  "t": "Drugs reported in Madhabpur",
+  "src": "Dhaka Today",
+  "l": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQaV9pMklEQUU5X3FBcy1MWTlKQ0lDMmxnSmdFMlZaY3RIdWdObE9xa2NGNkZIOTJiRWtMNmtkbWs0SGMzZ0tQVlpqU18zbWMxS2JUc1BEbFlzVnpUQ0d5ZEVoc2ZmMWs2ZnF0aTkxelR5RExlRWcwSmFPTU1oTGx2eHZOdzBLdXA1VEhSaEhzazgzOXAzenlmYWRDNXpCZXZZd3lsV2g1Wkx4SlNuX1hhN3lNNXRyOERyQUVSUy1vMHFGVEd6amtudnptNVoyLWl6bjNvZWQzMzhJV2tMYnBnN01GS1RreFU1YlJnUDBRVERyMV9SekhIeGZsOElncVNkblNaTmxGS0FiRDAxbTlndm9nTmsyUy1Odm5lcUIxYURLdk9HVF92WmxvRVR5TmRIUXA4NWxWLWZPY3oxSUpOdS1CSGhQTkY2c2RfT2RTT1NqejJKMi1pcVFqWE5MU0UyVFl3dV9RNThxSFllb2M3R0lXaE56RTEzMjNTTGpaTDRXVzJ0a1hmWGtwQWhKUmJ4OFZPOEtJeW1XWUJuS3I5Q0V1SjNRbW1ETjNwSWZoOHZneWtpTGp6NGpkdzJRWW5FOFZqODlYQjlESkdad0ZSTlBzMDI4U2Q0SDhFS3FlZ1pKMExJVjBVOU03LVpyUQ?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "5e330138cbd4",
   "u": "gowainghat",
   "sev": 4,
