@@ -99,6 +99,17 @@
   "status": "approved"
  },
  {
+  "id": "4b99e792cf21",
+  "u": "su_jamalganj",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-26",
+  "t": "Drugs reported in Jamalganj",
+  "src": "https://www.dailysakalbela.com/",
+  "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nX1hZM3pTYm5qckhBbUJVczY3bk5xeEFacVo0Y0VfUTNoT28tTVh5YUZjYml6cU04X2gyVFJZRGxrLXB1bmFpX1BlSjRpV2M1UlU5Y0x2ZmRvZ2ZLX3FuSEdmODdtd2c?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "0e007969ba50",
   "u": "beanibazar",
   "sev": 4,
