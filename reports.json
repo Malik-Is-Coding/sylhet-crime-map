@@ -1,5 +1,60 @@
 [
  {
+  "id": "5d39b7bae2da",
+  "u": "companiganj",
+  "sev": 3,
+  "cat": "Arson",
+  "d": "2026-12-27",
+  "t": "Arson reported in Companiganj",
+  "src": "News Bangla 24",
+  "l": "https://news.google.com/rss/articles/CBMisgVBVV95cUxQR3NxUFppUW9FcTlBRWVadGxqak9BRUNBbkRMTFFFaG1MNGpwaFBWY2hfbjZqbFlRcVU5UnVOc2dnT0F1Rm54OXRUbXZYTGZBeWpuRUlxbmEtSE92d3dfZDB6Q05RZnZNUTRXcHJuLXg1aWpiN2dqeDVRQURldElwT0VjMWRveUpUaTU1ZXJ1YjhCUHB2RTFISzUzNjBpTmdSRm9KQnc2QVFwek5nblJPNkFtOVZiTWVwX1UwUXNrcWdYOFZCU3dBT2p4dVR1Z3lCUE04WDdoa3prcEJsRXFlRElEb2t6MENfbnN2cEh4UGZMTDNQeDc3Vi1IaU8yVHJIc0hTM0dwa21QYzMzZzc5anVNc1piYXpnSzRlZjdJaGhUNDktOUU0SGljYXRNRGlMM0xscFpXUHh4VXUxMG42bk1Sb1NJaHllSXp5dFpUNExtT183TVdmc09BWF9SNExfcmxBX0lhTXg5ZDllNEJmQnFzYkNELUVFSWUxUFJKdE96V1g0UnEwdG45RDZUMVdqZVBNZi1hdWNLMWVnWDZzaDhWLUpqRV9oQkgyV2pCU2tJVmxZbTBwMFdHNzNJMkdZeENMMEVJSmNDN0ZBLUZXclJibU02OFpuM1U0UGdJV2E3SXFRdWRGLXRya3ItSkw1M3FteEh3LUpFZlNDWW43T3JYNFY3a3lfVlIyWFluRkMwazExZFQtWDRYMWhGNEVKSV9GMFRjN25fNUR2UDI4VW04akk2OFQ5bmE0bjdRY21iaWJIVFJwU0tXbVpXcnkyUzhuWWNXSjA0bGpuOWpnYW0zOEY2TW0wb2taRG1lSF9zUUN6MGlaVVp4aFVnSjlWbVNKTkVTTTM4V0VON2Z1blpFeVNSVlc3RGFSYXhVcE9CWXl2N3pkdlp6d2ljOVNETnc?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "cfb68933f8f1",
+  "u": "companiganj",
+  "sev": 3,
+  "cat": "Arson",
+  "d": "2026-12-27",
+  "t": "Arson reported in Companiganj",
+  "src": "DesheBideshe",
+  "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15UnZBZFVGQllURGdmLVRrVW1WNTc2Z2dnOE1vYWJaZkdwdmpURHI3Qjg2N2ltQlFmNE1aZVNSYTZkMDhoNjFqb3JGTU1hR3RZWmlHYUwxWUJWQzFlRGpoUVhCOTJ2cTZlSFE?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "e083e9d15f74",
+  "u": "beanibazar",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-27",
+  "t": "Murder reported in Beanibazar",
+  "src": "Rupali Bangladesh",
+  "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rY25xR0JJemV0ZEJaLXhuMFJMb2VVaTRyRngxd2pza3pfd2V6bU5HWExXYU5UQVN1ZUhDNVpCdmh0angya2pLcC1CU0hnYUFGOTNPUlRZT0dwcUh2bkNCTUExUFlxdVY3d3c?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "f8370c042f22",
+  "u": "su_dowarabazar",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-27",
+  "t": "Murder reported in Dowarabazar",
+  "src": "www.dailysakalbela.com",
+  "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KOEZ3amZIeVZiUXljNWlVd1h5TU85bUptQ3J4OWNPQTR2Nm5GS0d3TXA3dlNtRXdFUXFIeDNxN0ZpMm13UFFyRHhINnNZY1A5Q0Juazlub0JRYlNzSmU3YTB0OUY?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "17cbe6ea3972",
+  "u": "mo_kamalganj",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-27",
+  "t": "Drugs reported in Kamalganj",
+  "src": "Patakurir Desh",
+  "l": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBoU1lJbTdNN0hRd3JHOE1wdnV3TlNJV0lmUnM2bW8wN1FtSjVuaEYtOUNTQmNvWnpyNGEyd3lvQUNKUjN1cHlz?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "5e330138cbd4",
   "u": "gowainghat",
   "sev": 4,
@@ -107,6 +162,17 @@
   "t": "Drugs reported in Jamalganj",
   "src": "https://www.dailysakalbela.com/",
   "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nX1hZM3pTYm5qckhBbUJVczY3bk5xeEFacVo0Y0VfUTNoT28tTVh5YUZjYml6cU04X2gyVFJZRGxrLXB1bmFpX1BlSjRpV2M1UlU5Y0x2ZmRvZ2ZLX3FuSEdmODdtd2c?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "113ec9de5637",
+  "u": "companiganj",
+  "sev": 3,
+  "cat": "Arson",
+  "d": "2026-12-26",
+  "t": "Arson reported in Companiganj",
+  "src": "আজকের কন্ঠস্বর",
+  "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUg4V2JxWFY5a3lUdzRwSV82eTViMktwNUdiVTdGQjZGMmtPcGtfOVlEeFUtWEo3QXl5WGVteVhNNHc2V0REbGVDRlRFUUdUcncyTjNMQ0E4eXZFbjlqWlpnQ0tSa3Q3Qm9WT0JTM3liV1Z4eXVKdnN5LXREd001Vmd3?oc=5",
   "status": "approved"
  },
  {
