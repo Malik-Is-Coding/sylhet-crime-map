@@ -1,5 +1,49 @@
 [
  {
+  "id": "b65bee61eb96",
+  "u": "su_tahirpur",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-28",
+  "t": "Assault reported in Tahirpur",
+  "src": "The sangbad",
+  "l": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBidHRnRXRpLXdTZHV5bG1JdTNXNnJpSzVmUzBJa2pMNEdXZ3lsVzg3NkJpV2NDalVfQTl1RTg3SFNVZ09LY2c?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "20c6cfcfbc5c",
+  "u": "su_tahirpur",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-28",
+  "t": "Assault reported in Tahirpur",
+  "src": "Jagonews24",
+  "l": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HNHdjR2J2MDAyaVZjX0JGR2RhSXJtdF9hMjlWQ05XN0NUQmtCS2tMUFdIV1Y4SlhpTVNOLVpuN0FkajdVR2tHeFBQbl9kV252RHRqcDkxajA0bDJvc1dKZQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "851a947da11b",
+  "u": "ha_baniachong",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-28",
+  "t": "Assault reported in Baniachong",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrR1VXNWpyWDRRUDYyMk41ZDlHTWpJUG5ScnFKaVRDSVg1WUtrc0lRY0ZrZGFDeWhzT0tvN2ZuVjdMWlhHMHBwUlhTazBHVktaOVE?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "45c2b0ff28da",
+  "u": "mo_kulaura",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-28",
+  "t": "Murder reported in Kulaura",
+  "src": "Moulvibazar Pratidin",
+  "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JaVQxM2I5VzNDMGxMbm1hOWhiblZxbG1vR212R3FTYm1jQVBETUJsTHdxS21TQ2VWUm5HUXBRU1IteC1pNzZmSHM1dnNHMTF3?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "5d39b7bae2da",
   "u": "companiganj",
   "sev": 3,
@@ -250,6 +294,39 @@
   "t": "Drugs reported in Madhabpur",
   "src": "Dhaka Today",
   "l": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQaV9pMklEQUU5X3FBcy1MWTlKQ0lDMmxnSmdFMlZaY3RIdWdObE9xa2NGNkZIOTJiRWtMNmtkbWs0SGMzZ0tQVlpqU18zbWMxS2JUc1BEbFlzVnpUQ0d5ZEVoc2ZmMWs2ZnF0aTkxelR5RExlRWcwSmFPTU1oTGx2eHZOdzBLdXA1VEhSaEhzazgzOXAzenlmYWRDNXpCZXZZd3lsV2g1Wkx4SlNuX1hhN3lNNXRyOERyQUVSUy1vMHFGVEd6amtudnptNVoyLWl6bjNvZWQzMzhJV2tMYnBnN01GS1RreFU1YlJnUDBRVERyMV9SekhIeGZsOElncVNkblNaTmxGS0FiRDAxbTlndm9nTmsyUy1Odm5lcUIxYURLdk9HVF92WmxvRVR5TmRIUXA4NWxWLWZPY3oxSUpOdS1CSGhQTkY2c2RfT2RTT1NqejJKMi1pcVFqWE5MU0UyVFl3dV9RNThxSFllb2M3R0lXaE56RTEzMjNTTGpaTDRXVzJ0a1hmWGtwQWhKUmJ4OFZPOEtJeW1XWUJuS3I5Q0V1SjNRbW1ETjNwSWZoOHZneWtpTGp6NGpkdzJRWW5FOFZqODlYQjlESkdad0ZSTlBzMDI4U2Q0SDhFS3FlZ1pKMExJVjBVOU03LVpyUQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "7f697fabe1f0",
+  "u": "su_jamalganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-27",
+  "t": "Assault reported in Jamalganj",
+  "src": "Janomot",
+  "l": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9uWXdITmR1NVRLN0xBQWVDbWxkck5JOGljNENaM1RrcXlvZlU4OVhZWElZM2wtNHNyQm9SdGRCRXlyYXhtRlJjdVJn?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "40c4babe6ef3",
+  "u": "su_chhatak",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-27",
+  "t": "Assault reported in Chhatak",
+  "src": "Eimattro",
+  "l": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91UUFVMi00UTltNUhUMGNscXBHQll4X2plaE1DVUNnUVBPYU5XSk5IWlU2VVVVVzk2LWhSV3Bpd2xCUTdrVGgybXlzQThwaWg1NVZUWi1JeEFpVlZjMld0VnF3?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "3af58e4bcc3f",
+  "u": "mo_kamalganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-27",
+  "t": "Murder reported in Kamalganj",
+  "src": "দৈনিক আগামীর সময়",
+  "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mY0EyaUdQVlFYanR4U2xOWUExWDlkeFAxNlNWa3RnS21iV19tTWtZS19kclRGa0ZteW9nY3VJU2xNYlhFbEVhNnNvdVZPWmdSUHhVSDU5ckl0ODNR?oc=5",
   "status": "approved"
  },
  {
