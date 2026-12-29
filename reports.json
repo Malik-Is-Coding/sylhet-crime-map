@@ -66,6 +66,17 @@
   "status": "approved"
  },
  {
+  "id": "db2283952a5d",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-28",
+  "t": "Assault reported in Madhabpur",
+  "src": "Habiganj ExPress |",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBINDlRR2FjY2NSRVlPd3FyUmtWQlB1MENZM1BlejdwVmctYi1RMVJQUmgwTG1BX0RYNW0yOGlIaVE4Xzd2SWFXTzJ1Q2QtbUJSUnJZ?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "5d39b7bae2da",
   "u": "companiganj",
   "sev": 3,
