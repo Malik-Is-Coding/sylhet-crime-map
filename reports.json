@@ -44,6 +44,28 @@
   "status": "approved"
  },
  {
+  "id": "51c5653b920b",
+  "u": "zakiganj",
+  "sev": 2,
+  "cat": "Smuggling",
+  "d": "2026-12-28",
+  "t": "Smuggling reported in Zakiganj",
+  "src": "দৈনিক সরেজমিন বার্তা",
+  "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ReEd1YWxKQ3BUOVpwSWJSaTZwZWlNYmd0aERndzFWNVM3c0UtejBOcWQyOVNRWGlVZVY3cXhCZFFqVzlUSVRVUmhjWUFMakpkMWpxYlA5a09TZ29xUFIw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "3bb9e17f1ad1",
+  "u": "ha_nabiganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-28",
+  "t": "Murder reported in Nabiganj",
+  "src": "দৈনিক দেশেরপত্র",
+  "l": "https://news.google.com/rss/articles/CBMisANBVV95cUxPUE92MHJmd3BFcTRkRVZhdzB6ejdZQ2tBUXk1UWxhZmFNLWswTVNGUzM3X1hKSUFYejgtaDBmVTYtUy1BOWdjajNEQ1ZmcUZyYnQzeG1RLXZjMGc2YkNKX0l4b1E4TENPaE03cTNwRkZhanByV2VNR2RIbmM2V0p1RXU2bFowM1ViekN0V05iVHBqYlNWZzJ4WjczVmh2N2c1VGpZSDhzallyaFV3WDdrU3ZSUDNFM2JFTFVqZ0g2dHlsOF9feTMyQVJqR3lyV0xLUXJqZExyVXFmaXQwaFRMOXNDdUFCcmZvYzlBLTNJcHBXUmNkeHVHNWJ1VGdhTzRVSkxpYVZvMk5zRXQ1bkFuWDc2ZEFETy1QeVMzWHBIemctMU14X1diOS0tSEUzcjI5R0liT0djZjhFdEhMbnZMN3VNQjBKdXVWek9aWm5HT3JhdGNWVW10ZjRqNFZyX2JJT1kzOU4zWXo0UElmcVVTR1JwRjYwcjZlTmhUVUxqUTBqOGc4aEtFWnFRUWFnMFk0d2lKeVpnajdSY296cU9TYVExQjl2amlxYklKSldPaUI?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "5d39b7bae2da",
   "u": "companiganj",
   "sev": 3,
