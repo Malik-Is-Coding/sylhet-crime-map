@@ -99,6 +99,50 @@
   "status": "approved"
  },
  {
+  "id": "396a996a7be8",
+  "u": "companiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-29",
+  "t": "Assault reported in Companiganj",
+  "src": "দৈনিক শ্যামল সিলেট",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RWVhhZERGNkcySThRdGRmUFdCZWlqekZTODlYYTlGRkxsLXdQOS1JS3dCeTFGaTVndVUwR0M3OS1sOEtENHB5Mzg1eXA3cG5WcWtR?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "f3959af1542a",
+  "u": "mo_kamalganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-29",
+  "t": "Murder reported in Kamalganj",
+  "src": "The Bangladesh Today",
+  "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Bak81NU9mT3NMU2tuNFY0RjJZM1BNa0RrOTUxVEpDTVlGZlpvdXVGelphNE91OXJrM0R0ekMzTXkteGNUYThpQ3ZPb2luVTV3UlJDNE1PUEhuTVhERTlYSU8yUlZya2FRbDhWXzNiWno?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "575d8bb39f61",
+  "u": "ha_chunarughat",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-29",
+  "t": "Murder reported in Chunarughat",
+  "src": "প্রতিদিনের কাগজ",
+  "l": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8td1IxY1kwbl9KN0NfNGFhRFk2aGpqSW1HV3dLWGt1VVFCYUxQenRUaHVYVGVPT3VQZmpMSGdNQmVTTWN4WUpKNWJ3?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "f35c7c4f4a45",
+  "u": "ha_chunarughat",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-29",
+  "t": "Murder reported in Chunarughat",
+  "src": "Dhaka Today",
+  "l": "https://news.google.com/rss/articles/CBMivgVBVV95cUxQeTlMTUgtRFA4YkNwUzNuTUJZam5SWTJSOVQwZWdqTVNFamR5WlJiRUgxRUpaQk9lZXpYVEJOQmxKbE1fNVhrS3NCa0NYSmg0anJIQi05MFI4MU16UTFTMlE4THpkdnJydGFiUnZ4Z2hSRmYxV1p0elFlc2RaRzBrV0R6QnduLWNKLVdHdmtRemMyenhPUGE0N1BJSUxpdW1zUl9tWTA5MTI1Y0lCbUVQZHo3ZjhlZXVsNzhURGlCOURqOG5EZG9reGthZmV6OThjSmRTNmVMQmRtVkdkVHRtX3dUdlR3UmdhUmxveGxOYXdURkNWUlNLWFhOTUJlR0lJTnVaQ0RCUTBqTDF1bHNPMFAtQ0JLN3hUZjBMbTRySUZ6THJVUV9tRzE3QmktRFZ3dnpmUlpYWEdEVzVzTkp3VlNGUnFrNEJYSlNjdG9UMEZ4Um5zUE43OXRJVkxjVEN2elo0RURKM0x1cUZ2ZF9ERjcydGNBWEN5dnAtOGhtTmROYzJ0Q3pJM3I5WEFETlVpWG9FaU0tcDhDVklqT2xad1dWeGZxajBldXlCQjRDSk5YdUZxZXlZVU90OXA1UW1fWnNic0xiajhfT0RhR3liUExER2ZGam5mcGN0N1N0X0JIME1vcGZJWXpZYnEwZm9CWHlweEplMTFrMUdRM09YSmRVakNlUVhuQ2ZaS3JmclpTNklvZjFfM0U2eFZRZW5hYVBTdUZQQV9DeHVPMDVxZmVYYUpGZWlZai1vRDVEQXlzT2tmbWoyZlBfTUwxeTREMGx3bUxnN3pldldfWmc2R3p4QlJFQ0ZPMmxYdzBRZTVuWkIwZ1VtRVRTT215aVBYYm5WQks2T1JyaW1XTkVfRFkwSkJYUTdvY0FwOUdLRjE0LUVWZWJpaFhlcnVYZVBydkdudzhabWlwWEJBdWc?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "b65bee61eb96",
   "u": "su_tahirpur",
   "sev": 2,
