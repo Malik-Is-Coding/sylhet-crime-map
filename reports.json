@@ -1,5 +1,104 @@
 [
  {
+  "id": "2a435919bde4",
+  "u": "gowainghat",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-29",
+  "t": "Murder reported in Gowainghat",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KeDBzekhhb2JOaEpnTVA2X2pkbFhtVlhuVHNEdzRZMG9IMkJwTVRRWEJMbzN3dHBiM2s0aGVKU1d6QU5fQ09YWXNhSVd2eFVwdUE?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "5fde86695ae3",
+  "u": "gowainghat",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-29",
+  "t": "Murder reported in Gowainghat",
+  "src": "দৈনিক শ্যামল সিলেট",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTNXJoYjFUQjdfeU0xSGFGZFNKZ0E0NUhic3BlRm9ieVFiRW5PRUVPWkd5WUdSeUN6THA5bldnN0FET3ZmYjZFV1lHSF9tc2EtVWRv?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "4ba2d8b1a891",
+  "u": "gowainghat",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-29",
+  "t": "Murder reported in Gowainghat",
+  "src": "সিলেটের ডাক",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGc0JtX0VKM28xbWFhakVxVUdyX244MHRMcUpReEl6Yng5MkRhT3VzNkk3MFNRWjREZkJJdTNEVGtRMGQxRTJ6aUQ3ODNqbHp6a2hubQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "643fe884baa5",
+  "u": "companiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-29",
+  "t": "Assault reported in Companiganj",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2NTNvT2tXbmxBT2VQWDNiX3d6cVN0TUJPd0EtQXpGYjFyNHk1ZHlFQTdZNEs0RnVGc0c2dnk3c1lkQl85R2dYSm5NUnBqcUVTa0E?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "a96694973cc3",
+  "u": "companiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-29",
+  "t": "Assault reported in Companiganj",
+  "src": "Khaborer Kagoj-খবরের কাগজ",
+  "l": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1EVmJQS09UbktvcEFFNmdVUjQ0QTRfa1A2UGljTDVnR0EwUXd0UnVrOVlGdE1SbURLdVYwdXZvTThTTjJMNEs5ZkpXQ1kyRWdMa3BSRXlYYw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "454bb47c7544",
+  "u": "companiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-29",
+  "t": "Assault reported in Companiganj",
+  "src": "muktokontho.org",
+  "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4MjBldTZiSXZpRTlaSE5JelEwd0RlTmhpUTNnRTRwb25MR0s5MEo5SExVRmw2a3pSa1ZrZUhfZU9SQVhXZnNyaFV4OGJOSUNPZjExSms0Q0VNbkRUNkQ0bl9xbk1JSlpjVU9KRE8yU2NGbTB0d1lNODVCaGQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "340c7f945446",
+  "u": "companiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-29",
+  "t": "Assault reported in Companiganj",
+  "src": "Daily Tritiya Matra",
+  "l": "https://news.google.com/rss/articles/CBMikgdBVV95cUxNWDgwVG9pMkJORkN0a00yeWhIeDR3UTdNMlRHYW5Ka0I1SWNseW1LbkpqZVlLQ0tXem1WeFFJZlNLX1FCczRfV0pzb21NY25GNkNlZGNGaUtTU3BLVXFDMDV2R0NFakJxUkcybnU3Q0ZhU3dWdkM4YjdWSmhNZGp0WUwxMk80SVViRmdFZVdleHNrWEJ0TUg4d1JpV3pMNE5pVEdsazRzbGF1YnVTUTBIYUpITzZJb0hSRkw1eXhMTEU5SGotX1ZrbFFpWVlmbWxWTUQyd24zLUNlS0haTm9iR1RxLTIwdDhCRUdmR1B1eTN4TUx4SHZ5a05GX1JxZEFmMGpZTmhHbVRXUG00XzYxQ1Y2WVM0RGNpamtfRFZpSEJmX01xUm02MXVobXpzMWRNRVVtamxrazhNbENDRnRBaWo3aGtYazMwZ0xOUXZ6eWpaM3VDdHR0LTgtNDdNZzVCR3BqMkZZeDFUejhaUHIybHQtT29jc2UtY0JJMjdFSHdOOW9HdEgzNGtwNFhYMEFLUWZVNGgyRGZ5WkJDVmZoeURFOUdIMzlqczlIX04xOUFONl9hYjdiMEFmQjF0d2dPdmVOUTBsNmVINVlVZWcxS2d4T2hmN05QOGIzWG5jODV5REdsMHhQNElkdUhYZk81Mm5oblVhWDZhclpJaG51UkxhblpJRXNEUUhvLWRrVEMwNlNhLUNfU0w5QjVkZFFGYTNiNV9Fd2RVQVp3Y3BsSkpNc1hDbDQtZ0drYW9WU3hHa0FKdlFTVTFtX1o2TGtNOXMtVlRwM1RRbXFTSWhvYmYzZHM1dG9MVlBFNUgwd0RqSHJWYzFCOXpJQ2gxTDVrOTFwcjhHWXlqaVVfUG1DYnRYZWdEaVNBOWFBVER6b0RhM2xlRnYtck9LeU1MaEY1WmtBZ1pUbEliNlgzUXhmUjluVEY0T2RweXZkaGNjR0NfV05oc2FJR2FHdGhzMTEzMVRWR1BUTnEwbS1CR01zUmIyMUFsZzN6QTZsV0ZvTmxpRjYtS1VxNndmOFZNRktzWHp1WE5vcEJHZmRwQ0Npd2l4Ukk1N3dENXVzR1B3WVY0SFFNRGVNSjRuQ1h6M1l1ZEFsV3pBckJCZ3Z4VHJDa1pXSGQwUHVoVzBwRjR3WDZkQlhEMktZUUxlTlRTZFZSS3ZUbzdNQjNodm82Sy0xdXBfV2d3V0E4TXdESUFOQVJuZw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "578f48d8e147",
+  "u": "mo_kamalganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-29",
+  "t": "Murder reported in Kamalganj",
+  "src": "Ajker Bangladesh",
+  "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yTVNwYlU3S19KaktBU3VlUlY0dGJCSTJQckJnSmRLQnpVcnJEVjV1Rm5IeUtEZ09mbjNvTTNaMk5YV0hLNXY1aURxclNCd2FkeDFNaU9YSnFFVk03M0RDdmItTHAwN1VCX2xzSXM3dC1fNFk?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "0e9f7ed6959e",
+  "u": "mo_kamalganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-29",
+  "t": "Murder reported in Kamalganj",
+  "src": "সিলেটের ডাক",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzSG11dVN2dzYyVTFSWEtmSklDdFhwd2xhcFJwOG5LRWdpTGp3RFlpZFR2UnYzMmt2NWtiS0dFZjN6d1VKdzhVQW5sUTRGOU1vVURvcA?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "b65bee61eb96",
   "u": "su_tahirpur",
   "sev": 2,
@@ -74,6 +173,17 @@
   "t": "Assault reported in Madhabpur",
   "src": "Habiganj ExPress |",
   "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBINDlRR2FjY2NSRVlPd3FyUmtWQlB1MENZM1BlejdwVmctYi1RMVJQUmgwTG1BX0RYNW0yOGlIaVE4Xzd2SWFXTzJ1Q2QtbUJSUnJZ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "97259b63f442",
+  "u": "su_jamalganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-28",
+  "t": "Assault reported in Jamalganj",
+  "src": "দেশ রূপান্তর",
+  "l": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxPcFRoaXJ0YUV4OFVIclFoWVR1SldNaE53dl91RkxNaExqcUFDUWRXaTlnQU1wdThXSUtZVm9BajRDTXgtRVgzdHJBcEZfcnFSN1NsbDlOcGhlMDVNd1Eyc2Iwck5nUHhLU01sTUxVOGdXN0duWjMtNjNTeFpnNFFXdkZKTV96LXJ3bG5Nek9id2pOdjlDR3JPMkk5eTk4NWRvcnA0X0NMOUdXODZTOXhNVk5uOEcxZ1o5NjFuNVluQjlqTWZCUjJ6MWxnRFZLVnhHMGtacjM5S3FIVnhSX2hMTnFyYzJGTUpuN0h3NDhaa1g4NHNOaTRENXNCZmVjTHZFSjRiTHhKTWRvVy04YXJGRm5TMExXYkt6VWNuYmR2SEw3TWU2aUpuZ1N1WERtRTFfTU1sZmhsbFNBampvamlEbHphdnItcmVTLVJJcXBxNlFURzJxVF93Qm1pOWRtdzhKWHBoNU1HYzhGOXNERDNndTZKMFBDZkxrOTRPOWhXX1llb3FuM0liS0JqdFVxckw3VlNVRG5UTk41dUpUQzhTaVF6dkNBTHBtNGdoc0pFUjk4Nm5Kb0t2Z0RfNlY2UmZ4V1B3RU1iYWZVYmI2bGxYRUV5UG81enpCOGdkMy1iSnRFZDBLdFE2Z0VJakxLN2tSMmZCWHJmZjhGQdIB_wNBVV95cUxQVDlNbW5BME1JbEs1Qnk3NE56eXM4eWpCam5VNkZpMXRMLXR0VHFhNFR6c2VpZDFISUhneml6a0hpX0F5MzZIaDJpUDlnWGN1ZW5iWXRuWW9SeDVqMFc3cTJENmt1VkVyaEltMWNWOTgtQUFYRE5tYzNqeHFRWjJjSzU3aTNjNmxUQTExZkFQTmhIVTRuSkpEOXlDS0VpbHgwOEFBZkVHNm4wdGt3Nl94TWRVMm0wVGVaVnNLTW1yZUw1ZWpsaVlKX18yX1k4YWlCOXZVQnc5OTJ5bHJQUXVYY1NuRk41SlI2ZWV4dWdHUXR3UFlXOGRvWHROdkNaU1NLU0NsYlFVSTU1SF90d1lwNnkzellnYUN4d0F0eVYxSkFFVGgyQ1hOdEJkeDgzeUNaU2pEdkxEck9ZZkw2WWV5cmVTdlZzdFFKVXVsbGFEWE5WaVhzSHFrS2pQcUlRZnlILUVZVktUWm5uVklUWGlia1BjNVdaUkxhMHZpZ3NfRjVPVnJ6R2VMOXExMl9KWkFkYjM5dmNaWjU1RUVuMlZpaXNYSXBnbEx2YWctRWIyQlZNczQ2Ymg0ZGJNT2xmQTUyVi05ZXhTYnN0VHFUYkV4UFYzc3hqNDJqNXgyNm13ZEV3dFg0N0VVVHNhZGt5UUY4SjFKLTFhdmlpbVJQZXc0?oc=5",
   "status": "approved"
  },
  {
