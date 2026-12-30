@@ -1,5 +1,93 @@
 [
  {
+  "id": "aa84c23c7aa3",
+  "u": "su_chhatak",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-12-30",
+  "t": "Rape reported in Chhatak",
+  "src": "Crime Sylhet",
+  "l": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNN2VTMk9TV3FYWlFfSl9NUzFmenVBdXpRcktGWlNvb0tnUzB6cm5aMmxubXlUTXVYNXV1OVBBM094Yy04clc1VXZ2d0RLM0tHNk5VY2FWanc1WXFSUVNvNUwzcmlPWTZ5UXMzSUJSSEtzSEhQanF1RGttSGRqNmRZaldySHhKM3NMQ0l6YnZKMUhESjJnWi13bWc2czhYcnhXTlp2Z2Q1UzVIcVpYM3JXdTBtZWQ2X296V0tsMFdiMnpqbmxZdk9INE04bXVobW1uX3NURV9KSEhESVVRSVRYaThlemZyQ2hKV3Q5d2VpZHp5aWxlSHF1alEycmpnVjFfa1g0MjFKREdFSEplS3doaXhUdnAtYlhhYUkwcURjYXIzRm91aUthTnlhRktFUXlnWlFabk9kbXplbXM2S1kyeVF1Q2NVUkFzLUtfenZ0bkxBZw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "e7e3c48542f1",
+  "u": "su_jamalganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-30",
+  "t": "Assault reported in Jamalganj",
+  "src": "কালের কণ্ঠ",
+  "l": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wOHF0VG5rSUpQZXQ1QXhKZzFndWZzV09DZFdhZTd2Z3YyS1B4aGM3TmYzNEJLMHljNUlpMzl0T2xJcUF3bVd2U0JPaU82ODBTeU5SN3VjOVFPcnBYYjlKLVp5ZzlvWjJUSDBRZ2dfODJQMVMx?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "bfbdca3e1cdf",
+  "u": "su_chhatak",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-12-30",
+  "t": "Rape reported in Chhatak",
+  "src": "Daily Gonokantho",
+  "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNM0VlRDRGbW9YQldITTFDU1l6a3ZVUFc2NnNocjJCMVZjMUY1RmhKTzItVDRNbG9VclhVelp6WnpNZTVuTUl5MGRaejlHM043UnVIWENCV0lMVzJ3?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "fe3b07229201",
+  "u": "su_chhatak",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-12-30",
+  "t": "Rape reported in Chhatak",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZNWFWVnVfWjBMMi1XdGxyRGNMZVB2d1Nsd2t1TWRVaWs5NWQ2WF9SSVpoOEU2ek9BcnYwaFJaSG9ibU9URjdmNWxjR2hEQXd6Y0E?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "fa295a2639bf",
+  "u": "su_chhatak",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-12-30",
+  "t": "Rape reported in Chhatak",
+  "src": "প্রতিদিনের কাগজ",
+  "l": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9sRlN6aHl2Zjd4M25FWGZ6WXhwQWtOb2ExVHdhNVRaRmh1WEh5S0lQUVZxZEp6OHBLRmJqVHZ1WnEydlZsUlJkZmFR?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "d480d53fa0bb",
+  "u": "su_chhatak",
+  "sev": 3,
+  "cat": "Rape",
+  "d": "2026-12-30",
+  "t": "Rape reported in Chhatak",
+  "src": "Daily Manobkantha",
+  "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NVi1PVGl2MmJLd29id2t3YUYzYjA0OW5CTkc3N0pWUDZ6TU0ya0xubWNxSkp4SEpPcTFoZWpvZDhzZHNTZ081WENIOEExNGt1ZU1CbXVRNEkydw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "c08d32b0cb07",
+  "u": "ha_chunarughat",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-30",
+  "t": "Murder reported in Chunarughat",
+  "src": "বাংলাদেশ বুলেটিন",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVcGRiWld0cWpXYmhNX0NHSExfRU5WTGQ3X0RzU29xVVpPcVFYU3pyWWVobEtPVERqUlE0VGxnMnkzcU4zVkxBR1I1Ynl5LV9kWFpJ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "842dd2b9e910",
+  "u": "ha_chunarughat",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-30",
+  "t": "Murder reported in Chunarughat",
+  "src": "sangbad.net",
+  "l": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5UWWFHTzFweV9QRjBVQjVVdm9OaUltclJBV1pRQXd5aFI2eG5IQnZQek5sTDlES1hXWDl2STcxY1hzekJFQnc?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "2a435919bde4",
   "u": "gowainghat",
   "sev": 4,
@@ -151,6 +239,17 @@
   "t": "Murder reported in Kamalganj",
   "src": "খোলা কাগজ অনলাইন",
   "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjUUxoTFlUb3RrTnZROUhzZGY3YVZOUU5ZY2tEM1A2ck1RWUdNSkQySzhfM0pfMDFiWUtNZHY4cEtaUkZrMTU4dEdCYw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "cf4a9402afaa",
+  "u": "companiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-29",
+  "t": "Assault reported in Companiganj",
+  "src": "Daily Jalalabad",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nRDd6R2ljVDFmSWZLOGRaNlFpWjNHRGdIYVV4RXAtWFNFOUF0UVlycmFrTEFycy05eFZlZk11OVJtVmNYcmtIbE43RzhGR3dKdFBTNg?oc=5",
   "status": "approved"
  },
  {
