@@ -231,6 +231,61 @@
   "status": "approved"
  },
  {
+  "id": "1f029acccb0a",
+  "u": "golapganj",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-30",
+  "t": "Drugs reported in Golapganj",
+  "src": "সময়ের কণ্ঠস্বর",
+  "l": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IRGkwNGFJRVVFdlB4M1FPRnd1bndQZFRYbFJjdjh6aUwyTkVKVF9xSGpxMjlvNUR1RmFhaVNSbTlDRlN6aHp5NEhwaEZ1Y0dDLXZwaURlZDFDbDRraDJERDhLbHphaFREVmFmZzlyUQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "b252f604e8d4",
+  "u": "ha_chunarughat",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-30",
+  "t": "Murder reported in Chunarughat",
+  "src": "সিলেট ভয়েস",
+  "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHd2NYYldBM1IxS19tMEFJamI3RW44b0w0dGpJelZBNEEzS19KYUZxSmZPdmNzaWNpbDlDNzl6eFlDa2t5RzNCcjNadXRvODVhelE?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "83acbb8b0d0a",
+  "u": "ha_nabiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-30",
+  "t": "Assault reported in Nabiganj",
+  "src": "এখন টিভি",
+  "l": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LaWxsU05kQ2JmRG91YXFuZWx2WFhodVFlZFJWeWI3Vm5qZkJoSWxNUktGbVRCUE5pYVJaMVJybVdNQzdjbklaZkNxOUVtOE53a2hVdkdBeDF5ME5qQWc?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "b10118473d62",
+  "u": "ha_nabiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-30",
+  "t": "Assault reported in Nabiganj",
+  "src": "Daily Manobkantha",
+  "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yZG5QSXUwdWp2T1c3eGZuczJ6Rlk2TVdUeGpmYm1JYlJjTk5ZcDRDSDVwUnczdVRUTm5hcUpLUk5rcFhJZUpMUkxKZWV6eG0xaHlKLW9zdnBjZw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "c1655792cebf",
+  "u": "mo_kamalganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-30",
+  "t": "Murder reported in Kamalganj",
+  "src": "লাখোকণ্ঠ",
+  "l": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNMVZ0NHNsTjE3Z1dRY2VxRXRmRXZ1XzRIRVl2UHQyYi1fU3RUVGFTdU1WSmZicjA3LXg5UWxURk1VVmNtaU9TZzVxU0VmWTBKbHl1Mlc4c0pxZzJTQXFvVHhNWGpxekhUQWt6dnFOZE94aUFiUzRQNkJvRnltNkQ3cjFLc1R0Njk5WnVPR0phbmI0X1VicERlMU5NT3M2bTZpNWVVZUhhSWRPM3E5MG5hcm1Bd0I4U1ZLRWp3VU9sakJDZ3VBYmt0MXVmVVkybE5ndTNCbFJESEpaOW9nNTNaeWJrYXJIb3dvenhpMFdSR3A2OGd2a05XT2JCNVJpczJCbDNtNDJxYkFSb21EMzNfOFR4bkRFSDE3SWw5c1VXRmZ0Vi1qVm52MjNuVUlZRWFib0hCSnZpRWRrTVpsLUctVWdyUVhuQWxlY1NTM1l0ZTMyQmFaaGZfZFRkY0tFS2hXbkNoQWNKNHU?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "2a435919bde4",
   "u": "gowainghat",
   "sev": 4,
