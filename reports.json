@@ -143,6 +143,17 @@
   "status": "approved"
  },
  {
+  "id": "9cb03ea8654f",
+  "u": "mo_kamalganj",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-29",
+  "t": "Murder reported in Kamalganj",
+  "src": "খোলা কাগজ অনলাইন",
+  "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjUUxoTFlUb3RrTnZROUhzZGY3YVZOUU5ZY2tEM1A2ck1RWUdNSkQySzhfM0pfMDFiWUtNZHY4cEtaUkZrMTU4dEdCYw?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "b65bee61eb96",
   "u": "su_tahirpur",
   "sev": 2,
