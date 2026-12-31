@@ -1,5 +1,38 @@
 [
  {
+  "id": "dcf693af48d9",
+  "u": "golapganj",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-31",
+  "t": "Drugs reported in Golapganj",
+  "src": "Sylhet View 24",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBldUlXOThEeUVpZmVKazM0cThiOEVhR2o4V2xPWHlUSk1DTTkxT0pxNUZ5VDh3ZS1wZ0FtVnd4aHNrWWFPX2tGeWU1QjFUSERiVTVN?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "667e5933a4ac",
+  "u": "ha_nabiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-31",
+  "t": "Assault reported in Nabiganj",
+  "src": "Protidiner Sangbad",
+  "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MOGoyeEVFdE1PNnVQZm44Y2hkUklwbGtpeFI5TUYyWWFBaDZ2ZG0wUllycDJMN1hIMktMX1V2SWFrSXpBNFpMNGhMQmZIMUF4eUpVMHRheThSeWNRQWtFMGxUOXE?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "c4d9fe95725e",
+  "u": "ha_nabiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-31",
+  "t": "Assault reported in Nabiganj",
+  "src": "Habiganj ExPress |",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xR01kRE9FQ2p3Vk9fUUN3NS01OTZVVXJkM1h2RUJzZGd0ZU83bFNia3pCVUlLS2Q3cktDX0VBMjdhVkxwVEVRM19YSTZ5VU1fYWxJ?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "aa84c23c7aa3",
   "u": "su_chhatak",
   "sev": 3,
@@ -470,6 +503,17 @@
   "t": "Assault reported in Companiganj",
   "src": "Daily Jalalabad",
   "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nRDd6R2ljVDFmSWZLOGRaNlFpWjNHRGdIYVV4RXAtWFNFOUF0UVlycmFrTEFycy05eFZlZk11OVJtVmNYcmtIbE43RzhGR3dKdFBTNg?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "a340c4948c7b",
+  "u": "companiganj",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2026-12-29",
+  "t": "Assault reported in Companiganj",
+  "src": "খবরের কাগজ",
+  "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BdjU1S2cwbjBLVzJlU1JNSkx6RVVadGhld3NPVjhUUGl2V2ZqM2xkYlF1VWVrMlZDLTZ2NThFbzVDZXdqWVNmTjJrOGJCejRtaGxiSlh3?oc=5",
   "status": "approved"
  },
  {
