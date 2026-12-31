@@ -286,6 +286,28 @@
   "status": "approved"
  },
  {
+  "id": "dd514bafb8c5",
+  "u": "su_derai",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-30",
+  "t": "Murder reported in Derai",
+  "src": "https://www.dailysakalbela.com/",
+  "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRV81b19jUGlNeGhQOE5qQVM2cnNwZFJ6bjhYa2hLR0Rwa1JJVjhXZ0ZRN01uQWJCcnl5LUFaV1NBTXRzQ0pienJFcmdQMWYySU1NT1dEVVhuYTNZQWRGMkNuQmFsdWFBY2NCMWNZYU1DUDg4ckgwMXV1bDI5b0hTRmJ5azY1OEp1a3ZETnlySnN3RGFPNFBiMXV2bVFBZnZYUnc?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "d750b68a9b42",
+  "u": "ha_chunarughat",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2026-12-30",
+  "t": "Murder reported in Chunarughat",
+  "src": "red times",
+  "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10VGxlTXVycWRKbjF0Z0Itajc1OGFTU0hsUExIb2dXQjQxLV9mVzE5UjlWWUhONmYxdkNSOHRaeDNpa3o4MTQ2emlBdWtmSGQ0WEw3MzNoVVNNekE0?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "2a435919bde4",
   "u": "gowainghat",
   "sev": 4,
