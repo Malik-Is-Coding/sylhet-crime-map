@@ -33,6 +33,39 @@
   "status": "approved"
  },
  {
+  "id": "c2c2ec98b04d",
+  "u": "su_dharmapasha",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-31",
+  "t": "Drugs reported in Dharmapasha",
+  "src": "Gramer Kagoj News",
+  "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YRDhOc3FPVmhTY2NLcnQ0b0pPOUwyQzhtUnl3RWV4QlN3YUpQdHctWVhHNXhNQXQzaUpET3ExUXV0d1dDWDUyVk5rOC1sODcya2RybVZCVUlIYTA?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "0fef35acfa8a",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-31",
+  "t": "Drugs reported in Madhabpur",
+  "src": "Dhaka Today",
+  "l": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxQbTBPN2pCVnJHaHJLeVhiRW9LOEZYRGlIU1ZUUW44Z1Y3SHNYSDlPTC1QM0x6UUtsZG5vWlhqZzNpTXhMMkRPLXhkQlFZbml0M1Q5T0VKbGVEY2pSQmx2ek1jYUNTMWo5OTNyZFpreWNQUi1QaWQ4dW9GTkhoYnpIcHd2YXlVRDhuSk91YlIxWHFSeWhfYnNwWE5FalNkU3RGV1hHWXk0SXlwcGZtMGZUS1I2NnhMU3JNWF8yQ0tFN2NXc21zc0xwNWhlZWF6eXNCM3FjY2wtUklEclh2YVFFTklkNjk2SHJ3eUlfX1Fjd29EMzBSR2ZmaDdMLVVncmU1RFgwcko1SGZEQmY0NWNBS1QzMHBsa1oyWkFZTGFvV1IwdFpDOWp3ekppN3p0ejlTNzVpVXlUdmV4TzJDUlFRMGM1QnR5UjYxTUdraHF0MWZoNHg1Qy1wejNiNDlDNjZNTVZScFFmcUVscWgtTDd5dmVrTnFKaFBUQ3p6V0VGY21HN2JHUmczNGhpckdqeTBnd1k3RGkwNTJXampPSXhFakx1MzI0OFppZmIwNGNLbkZrWjd0TWZOMHhDSW16UzJDZW5hTVJma1RpQXdxX0VaWWlhejdOVHNEV0hyaFRsSlEydw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "b50f84e7dab1",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-31",
+  "t": "Drugs reported in Madhabpur",
+  "src": "Daily Jalalabad",
+  "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Na2VvNVl6SzBwc0VMTF9ZZnU4MGdwRl9qZHVUbmFoVTQ3WTE1ZU5NZk1KQXFPTmhjUFJid2xjTGJGZ3Z1YmF6QUtSaW9BcTJETUMtcw?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "aa84c23c7aa3",
   "u": "su_chhatak",
   "sev": 3,
