@@ -396,6 +396,17 @@
   "status": "approved"
  },
  {
+  "id": "8b61dc303313",
+  "u": "golapganj",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-30",
+  "t": "Drugs reported in Golapganj",
+  "src": "সময়ের কণ্ঠস্বর",
+  "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SY3dLRlZMMEJNVV9ENXlLc1VKOThrczRTM1RHbmlTdHQyUGlWR0RVZWJaektlMjhoT01EcDRUQTZXY3lTbXFGaTMxZ0RTOEUxdThTZm5xMlcwLTI2UW5kam9fZm0xNGJBY0N4T1pyYkpUdEl5amlCRXJSb3I?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "2a435919bde4",
   "u": "gowainghat",
   "sev": 4,
