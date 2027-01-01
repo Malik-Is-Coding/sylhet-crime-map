@@ -77,6 +77,17 @@
   "status": "approved"
  },
  {
+  "id": "12b0493873e9",
+  "u": "ha_madhabpur",
+  "sev": 2,
+  "cat": "Drugs",
+  "d": "2026-12-31",
+  "t": "Drugs reported in Madhabpur",
+  "src": "Habiganj ExPress |",
+  "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hNzVaN20xYS15SDRpZFo0endnbjQ3OXJQQ1NIbDJJUmVKWUJVVW5KcTR5OF9IUUJidk5zaW5KVWRqSm1OS1pXbTZxaXVmVDZiV040?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "aa84c23c7aa3",
   "u": "su_chhatak",
   "sev": 3,
