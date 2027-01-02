@@ -1,5 +1,38 @@
 [
  {
+  "id": "3e4cf4158720",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2027-01-02",
+  "t": "Assault reported in Chunarughat",
+  "src": "Amar Desh",
+  "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ieXRFNlFiUDduU1FaT0lPc0lCU1dJQXpFRFR5T29uYUw2QkFsN19oUEoyYXpBc3NDcVY3RnVnN2pYTDQ1bzFHTU56TjhNSmdJcmpwejFpZjZwVjNHc3dHUGZTaE12RHFGRlA1SnJn0gFzQVVfeXFMTm1KQ0pkUUhKcW1SZ1k0YnlPSUg4OFczS0J5bVZvRFNjSlUyUUtPS1dhQXljbFQ0LUJCYWE3ajNRdU0zTzVpcnNTbWhFWVNUTmdpOVg1bzFEMWFHVTI4VEFrNW5GU0FickE3dDFjdU5XbkZaYw?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "62ccafb909fd",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2027-01-02",
+  "t": "Assault reported in Chunarughat",
+  "src": "আজকের কন্ঠস্বর",
+  "l": "https://news.google.com/rss/articles/CBMickFVX3lxTE14VWRUUXJNYjdjX1I5YWRmbG4yblZaS1RwN3IxV1VmQmZrY044MU04RmpGekFnVVFFUVE1cUd1eDZIbHV5UDBtcVVlZmE3T3F3TXZicXlnY1lnVzU2WkIxVGxqZW9MUENHdmp4S0s2VmQyQQ?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "ebd4a1fe4767",
+  "u": "ha_chunarughat",
+  "sev": 2,
+  "cat": "Assault",
+  "d": "2027-01-02",
+  "t": "Assault reported in Chunarughat",
+  "src": "দৈনিক ইনকিলাব",
+  "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VdzZxM1ZHZ3d4eWZObUYtSkZwRXdROHdsMkFndkVya3dVZEZ5MGxCLWhsdGRHZXVNVWFXVmNOVkh3c1BrRDRnRmtqZ29GdHJqNzNZNHFJZENqM00?oc=5",
+  "status": "approved"
+ },
+ {
   "id": "b65b6a6897b8",
   "u": "su_dowarabazar",
   "sev": 2,
@@ -8,6 +41,17 @@
   "t": "Drugs reported in Dowarabazar",
   "src": "https://www.dailysakalbela.com/",
   "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM240d0VTcTRIQXBOZnV0OVhCMS1DSktPTWJoZG5sdFctQ0hjckZyenlqUHgwQm1aTkdpQUZpa3Y0cExEckFJWWp3d2hrNkRac0JPWVEtUDVnQ0RENlJBX1ZjakhkcDZUVERwbldwWkRyUTRXck9zSXJfaGl0aXZrQ0RkTUVvX0VQcGR6RXVR?oc=5",
+  "status": "approved"
+ },
+ {
+  "id": "ea2be517a9b8",
+  "u": "ha_chunarughat",
+  "sev": 4,
+  "cat": "Murder",
+  "d": "2027-01-01",
+  "t": "Murder reported in Chunarughat",
+  "src": "দৈনিক আগামীর সময়",
+  "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YWTNzblo2NjVLN1NlWXBqQjNERmxManJkZEYwWlJ5aWRZRE83ZDJGTlV5R25DX0xsUFJpOHB4ZXJaeUw1cTAyY1Ywek5jOV9UbTJEdHU1ZlFDWWl0?oc=5",
   "status": "approved"
  },
  {
